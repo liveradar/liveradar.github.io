@@ -3509,7 +3509,15 @@
 - canonical: Jang Wooyoung
   aliases: []
   tags_origin_default: 韓國
-# 2026-11-30 排程查證：Wednesday Waflow（女巫店 Witch House 演出頁，台北；演出者寬平Ekko 為木柵出身、53mo 介紹為台灣獨立音樂創作單位）→ 本地。Wednesday Waflow 本身的出身地未直接查到，⚠ 列入需 Max 確認。
+# 2026-11-30 Max 提供：Wednesday Waflow 為 2024 年成立的台灣新生代三人融合爵士（Fusion）樂團，成員均就讀國立臺灣師範大學 → 本地。
 - canonical: Wednesday Waflow
+  aliases: []
+  tags_origin_default: 本地
+# 2026-11-30 Max 提供陣容：Tät's Tribe 屬 Taipei Tribe 集體（台北），核心為印度吉他手 Tät、貝斯 Harrison、鼓手 Nathan（同時為台灣金屬團 Deinovore 成員）、貝斯 Han（Deinovore）→ 本地。⚠ 列入需 Max 確認（Deinovore 的國籍與 Tät 的成名地未另行查證）。
+- canonical: Tät's Tribe
+  aliases: []
+  tags_origin_default: 本地
+# 2026-11-30 Max 提供陣容：Jump !!! 為 Riff Bar 的台灣樂團陣容（靈魂寶貝固魯夫三式：李世鈞、謝宗翰、林加良 Jones Lin），日本薩克斯風手元晴為客席。標題以台灣樂團為主、場地與主辦為台灣，依此登記本地。⚠ 列入需 Max 確認（元晴為日本籍，演出者國籍混合）。
+- canonical: 靈魂寶貝固魯夫三式
   aliases: []
   tags_origin_default: 本地

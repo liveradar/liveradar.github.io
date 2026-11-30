@@ -153,15 +153,6 @@
       "reason": "non_music_noise",
       "checked_at": "2026-11-25T02:00:12.428Z"
     },
-    "KKTIX|5d8rhg": {
-      "source": "KKTIX",
-      "raw_id": "5d8rhg",
-      "title_raw": "2026黃致列夏日專輯[I LOVE SUMMER]深圳簽名會",
-      "url": "https://asiamedia-2.kktix.cc/events/5d8rhg",
-      "venue_raw": "中國深圳市 (場地另行通知)",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-23T01:58:49.392Z"
-    },
     "KKTIX|5sos-hk-2026": {
       "source": "KKTIX",
       "raw_id": "5sos-hk-2026",
@@ -494,15 +485,6 @@
       "venue_raw": "高雄流行音樂中心｜音浪塔｜高音塔4-6樓 / 高雄市鹽埕區真愛路1號",
       "reason": "non_music_noise",
       "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|psychicfever-hk-2026": {
-      "source": "KKTIX",
-      "raw_id": "psychicfever-hk-2026",
-      "title_raw": "PSYCHIC FEVER DIFFERENT MEET & GREET and LISTENING PARTY in HONG KONG",
-      "url": "https://ccyent.kktix.cc/events/psychicfever-hk-2026",
-      "venue_raw": "TIDES / Site 6, The Whampoa, 1 Tak On Street",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-23T01:58:49.387Z"
     },
     "KKTIX|pvdhongkong": {
       "source": "KKTIX",

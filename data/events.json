@@ -19821,8 +19821,12 @@
     },
     {
       "title_raw": "🤘 Tät's Tribe Rock Jam Night｜12/3 THU",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Tät's Tribe"
+      ],
+      "lineup": [
+        "Tät's Tribe"
+      ],
       "is_festival": false,
       "venue": "Riff Bar",
       "city": "台北",
@@ -19835,7 +19839,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://riffbartaipei.kktix.cc/events/rockjam1203",
       "sources": [
@@ -19846,7 +19852,7 @@
         }
       ],
       "first_seen_at": "2026-11-30T01:56:16.254Z",
-      "updated_at": "2026-11-30T01:56:16.254Z",
+      "updated_at": "2026-11-30T02:45:44.014Z",
       "id": "fb13ea31e5e8ce8e",
       "merged_ids": [
         "fb13ea31e5e8ce8e"
@@ -19854,8 +19860,12 @@
     },
     {
       "title_raw": "🎷 元晴 x 靈魂寶貝固魯夫三式｜Jump !!!｜12/4 FRI",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "靈魂寶貝固魯夫三式"
+      ],
+      "lineup": [
+        "靈魂寶貝固魯夫三式"
+      ],
       "is_festival": false,
       "venue": "Riff Bar",
       "city": "台北",
@@ -19868,7 +19878,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://riffbartaipei.kktix.cc/events/jump1204",
       "sources": [
@@ -19879,7 +19891,7 @@
         }
       ],
       "first_seen_at": "2026-11-30T01:56:16.255Z",
-      "updated_at": "2026-11-30T01:56:16.255Z",
+      "updated_at": "2026-11-30T02:45:44.015Z",
       "id": "6393be44c949bd7c",
       "merged_ids": [
         "6393be44c949bd7c"
