@@ -7,14 +7,16 @@
 
 /**
  * @param {string} name
- * @param {{ error: string|null, rawCount: number }} run
+ * @param {{ error: string|null, rawCount: number, zeroIsValid?: boolean }} run
+ *   zeroIsValid: the adapter has confirmed its page parsed cleanly, so 0 results
+ *   means "nothing on sale right now", not a broken parser (2026-11-30, kpmc 音浪塔).
  * @param {{ last_success: string|null, last_count: number }|undefined} previous
  * @returns {{
  *   entry: { name: string, last_success: string|null, last_error: string|null, last_count: number, status: "ok"|"error"|"anomaly" },
  *   anomaly: { reason: "error"|"anomaly", detail: string, lastCount: number }|null
  * }}
  */
-export function classifySourceRun(name, { error, rawCount }, previous) {
+export function classifySourceRun(name, { error, rawCount, zeroIsValid = false }, previous) {
   const previousCount = previous?.last_count ?? 0;
 
   if (error) {
@@ -29,7 +31,7 @@ export function classifySourceRun(name, { error, rawCount }, previous) {
   // FR-14/AC-14/R1: 0 results right after a previous run had some is the
   // classic "site changed HTML, parser now silently matches nothing" failure
   // — worth flagging even though fetch() didn't throw.
-  if (rawCount === 0 && previousCount > 0) {
+  if (rawCount === 0 && previousCount > 0 && !zeroIsValid) {
     return {
       entry: {
         name,

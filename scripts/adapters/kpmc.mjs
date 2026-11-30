@@ -25,6 +25,10 @@ import { logProgress } from "../progress-log.mjs";
 
 export const name = "高雄流行音樂中心";
 export const priority = 12;
+// 2026-11-30: 0 音浪塔 concerts is a normal state (the center often has only
+// 展覽/其他 listed there). fetch() throws when the page itself doesn't parse,
+// so a 0 that gets this far means "nothing on sale", not a broken parser.
+export const zeroResultsIsValid = true;
 
 const UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36";
@@ -130,7 +134,9 @@ async function getHtml(url) {
 export async function fetch() {
   const items = extractItems(await getHtml(LIST_URL));
   if (!items) throw new Error("kpmc: `var items=` not found on /program/ — page layout changed?");
-  const shows = Object.values(items).flatMap((month) => month ?? []).filter(isWaveTowerConcert);
+  const allItems = Object.values(items).flatMap((month) => month ?? []);
+  if (allItems.length === 0) throw new Error("kpmc: /program/ parsed but has no shows at all — page layout changed?");
+  const shows = allItems.filter(isWaveTowerConcert);
 
   const results = [];
   for (const item of shows) {

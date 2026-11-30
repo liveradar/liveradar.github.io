@@ -24,7 +24,7 @@ import { diff } from "./diff.mjs";
 import { resetProgressLog, logProgress } from "./progress-log.mjs";
 import { notifySourceAnomaly } from "./notify.mjs";
 import { classifySourceRun } from "./source-status.mjs";
-import { fallbackEventsForSource, fallbackReviewItemsForSource, readPrevious as readPreviousFrom } from "./source-fallback.mjs";
+import { dropPastEvents, fallbackEventsForSource, fallbackReviewItemsForSource, readPrevious as readPreviousFrom } from "./source-fallback.mjs";
 import { refreshedStatus, combineSaleSignals } from "./sale-signal.mjs";
 import { acquireRunLock } from "./run-lock.mjs";
 import { loadExclusionCache, recordExclusion, saveExclusionCache, skipIdsForSource } from "./exclusion-cache.mjs";
@@ -100,7 +100,11 @@ async function runAdapter(adapter, context) {
   logProgress(`=== finished adapter: ${adapter.name}, ${rawEvents.length} raw event(s) ===`);
 
   const previous = previousSources.find((s) => s.name === adapter.name);
-  const { entry, anomaly } = classifySourceRun(adapter.name, { error, rawCount: rawEvents.length }, previous);
+  const { entry, anomaly } = classifySourceRun(
+    adapter.name,
+    { error, rawCount: rawEvents.length, zeroIsValid: adapter.zeroResultsIsValid === true },
+    previous
+  );
   // Written into sources.json (committed), so a run on another machine — the
   // scheduled liveradar-daily-fetch — can be inspected after a git pull
   // without making any extra requests from here.
@@ -117,7 +121,8 @@ async function runAdapter(adapter, context) {
     // share of real data — reuse what it contributed last run instead.
     // rawEvents is always [] here (both the "threw" and "0 results" cases
     // leave it empty), so there's nothing from this run to lose by doing so.
-    const fallbackEvents = fallbackEventsForSource(previousEvents, adapter.name);
+    const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Taipei" });
+    const fallbackEvents = dropPastEvents(fallbackEventsForSource(previousEvents, adapter.name), today);
     const fallbackReview = fallbackReviewItemsForSource(previousNeedsReview, adapter.name);
     logProgress(
       `${adapter.name}: ${anomaly.reason}, reusing ${fallbackEvents.length} previous event(s) and ${fallbackReview.length} previous needs-review item(s)`

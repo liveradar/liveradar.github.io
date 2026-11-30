@@ -34,6 +34,17 @@ export function fallbackEventsForSource(previousEvents, sourceName, rawIds = nul
 }
 
 /**
+ * 2026-11-30: an anomaly fallback must not bring back shows that already
+ * happened. 高雄流行音樂中心 kept 11/27 and 11/29 shows alive for a day after
+ * they ended. Events without a date are kept (nothing to compare against).
+ * @param {object[]} events - output of fallbackEventsForSource()
+ * @param {string} today - "YYYY-MM-DD" in Asia/Taipei
+ */
+export function dropPastEvents(events, today) {
+  return events.filter((event) => !event.date || event.date >= today);
+}
+
+/**
  * @param {object[]} previousReviewItems - last run's data/needs-review.json `items`
  * @param {string} sourceName
  * @returns {object[]} the subset that belonged to this source
