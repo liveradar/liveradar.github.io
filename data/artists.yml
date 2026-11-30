@@ -3505,3 +3505,11 @@
 - canonical: 聲影如詩
   aliases: []
   tags_origin_default: 本地
+# 2026-11-30 排程查證：Jang Wooyoung（2PM 成員，韓國 K-pop 男團出身；allkpop、Khan Sports、Marie Claire 台灣報導其 HALF HALF 巡演與台北個人演唱會）→ 韓國。標題「Jang Wooyoung Concert in Taipei」與報導一致。
+- canonical: Jang Wooyoung
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-11-30 排程查證：Wednesday Waflow（女巫店 Witch House 演出頁，台北；演出者寬平Ekko 為木柵出身、53mo 介紹為台灣獨立音樂創作單位）→ 本地。Wednesday Waflow 本身的出身地未直接查到，⚠ 列入需 Max 確認。
+- canonical: Wednesday Waflow
+  aliases: []
+  tags_origin_default: 本地
