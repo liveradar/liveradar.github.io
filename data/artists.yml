@@ -3521,3 +3521,47 @@
 - canonical: 靈魂寶貝固魯夫三式
   aliases: []
   tags_origin_default: 本地
+# 2026-12-01 排程查證：翁杰Winjay（福建莆田說唱歌手，2022《中國好聲音》學員、2025《新說唱》走紅，成名於中國大陸綜藝）→ 亞洲其他。對照 KKTIX 售票頁（蓋婭娛樂、2027/2/28 WESTAR、《莆田才子》《城鄉》《南部Southside》）與百度百科、Apple Music 資料相符。
+- canonical: 翁杰Winjay
+  aliases: ["翁杰", "Winjay"]
+  tags_origin_default: 亞洲其他
+# 2026-12-01 排程查證：Chillin’Mother 為凝聚力音樂的金屬聖誕企劃，演出團（KARMA、Tiger Mia 老虎米亞、Aries Fall）皆為台灣團體，主辦龍虎里音樂 → 本地（多團企劃依規則判本地）。
+- canonical: Chillin’Mother
+  aliases: ["Chillin'Mother"]
+  tags_origin_default: 本地
+# 2026-12-01 排程查證：No Flaking, Just Swing 為河岸留言的系列演出，陣容為台大騷動爵士大樂團（台灣校外開放的爵士大樂團，KKTIX 頁面列名單與台灣音樂人履歷）→ 本地。
+- canonical: No Flaking, Just Swing
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-01 排程查證：BEAMS SOUND HAUS 為 BEAMS TAIWAN 50 週年音樂企劃（Romantic Office 製作），演出含日本 STUTS、台灣 9m88 與多位日台嘉賓 → 本地（多人音樂企劃依規則判本地）。⚠ 列入需 Max 確認（演出者國籍混合，STUTS 為日本籍）。
+- canonical: BEAMS SOUND HAUS
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-01 排程查證：COLOR CODE 為韓國女團（KPOPSPACE 官方公告，HYTES 師妹團），此場為首次台北公演 → 韓國。
+- canonical: COLOR CODE
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-01 排程查證：BILLBOARD COUNTDOWN 2027 跨年盛典為 Billboard Live TAIPEI（台北信義區，克麗德台灣娛樂經營）的跨年派對，無列名單一藝人 → 本地（派對品牌名登記）。⚠ 列入需 Max 確認（Billboard 品牌源自日本）。
+- canonical: BILLBOARD COUNTDOWN
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-01 排程查證：豪記40周年演唱會為豪記唱片 40 週年巡迴，25 位歌手皆為台灣歌手（新聞：青年日報、Yam、三星傳媒，2026-11 記者會）→ 本地。
+- canonical: 豪記40周年演唱會
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-01 排程查證：SUKATANI 為印尼龐克二人組（Wikipedia：Purbalingga 出身，爆紅曲〈Bayar Bayar Bayar〉）→ 亞洲其他。⚠ 列入需 Max 確認（FANSI 售票頁無法渲染，僅以團名與活動標題比對；搜尋未找到台灣巡演報導）。
+- canonical: SUKATANI
+  aliases: []
+  tags_origin_default: 亞洲其他
+# 2026-12-01 排程查證：Rain Tree 為日本女子偶像團體（ja.wikipedia；BLT、King Records 2026 新聞，2027 年將有海外單獨公演）→ 日本。標題「Live Rain Tree in Taipei」含團名。
+- canonical: Rain Tree
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-01 Max 規則／查證：杜郢POLO 為台灣說唱歌手、南極菠蘿主唱（霧台魯凱族後裔，專輯《融化奶油》2024）→ 本地。標題「杜郢POLO&口袋音樂」含名。
+- canonical: 杜郢POLO
+  aliases: ["杜郢 POLO"]
+  tags_origin_default: 本地
+# 2026-12-01 排程查證：張倚瑄 guä 為台灣創作歌手（臺藝大戲劇系、淡江金韶獎獨唱組冠軍，Apple Music 與個人頁面資料）→ 本地。標題「張倚瑄 guä 首次個人專場」含名。
+- canonical: 張倚瑄
+  aliases: []
+  tags_origin_default: 本地
