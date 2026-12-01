@@ -130,7 +130,7 @@ export function eventPage(e, image) {
 <meta property="og:url" content="${url}" />
 ${image ? `<meta property="og:image" content="${esc(image)}" />\n` : ""}<meta name="twitter:card" content="${image ? "summary_large_image" : "summary"}" />
 <script type="application/ld+json">${jsonLd(eventJsonLd(e, image))}</script>
-<style>body{font:16px/1.7 system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:1rem}dt{font-weight:600;margin-top:.6rem}dd{margin:0}img{max-width:100%;height:auto}</style>
+<style>body{font:16px/1.7 system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:1rem}h1{font-size:1.75rem;line-height:1.3;margin:1rem 0 .75rem}h2{font-size:1.25rem;margin:1.5rem 0 .5rem}dt{font-size:.85rem;font-weight:600;color:#666;margin-top:.8rem}dd{margin:0}img{max-width:100%;height:auto}</style>
 </head>
 <body>
 <nav><a href="../index.html">← LiveRadar 時間表</a> · <a href="../schedule.html">全部演出</a></nav>
@@ -189,7 +189,7 @@ export function schedulePage(events) {
 <meta property="og:url" content="${SITE}/schedule.html" />
 <meta property="og:image" content="${SITE}/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<style>body{font:16px/1.7 system-ui,sans-serif;max-width:48rem;margin:0 auto;padding:1rem}</style>
+<style>body{font:16px/1.7 system-ui,sans-serif;max-width:48rem;margin:0 auto;padding:1rem}h1{font-size:1.75rem;line-height:1.3;margin:1rem 0 .75rem}h2{font-size:1.25rem;margin:1.5rem 0 .5rem}li{font-size:.95rem}</style>
 </head>
 <body>
 <nav><a href="./index.html">← LiveRadar 時間表</a></nav>
