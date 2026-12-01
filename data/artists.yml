@@ -3533,15 +3533,15 @@
 - canonical: No Flaking, Just Swing
   aliases: []
   tags_origin_default: 本地
-# 2026-12-01 排程查證：BEAMS SOUND HAUS 為 BEAMS TAIWAN 50 週年音樂企劃（Romantic Office 製作），演出含日本 STUTS、台灣 9m88 與多位日台嘉賓 → 本地（多人音樂企劃依規則判本地）。⚠ 列入需 Max 確認（演出者國籍混合，STUTS 為日本籍）。
+# 2026-12-01 排程查證：BEAMS SOUND HAUS 為 BEAMS TAIWAN 50 週年音樂企劃（Romantic Office 製作），主打 STUTS（日本）與 9m88（台灣），嘉賓含 Chinza DOPENESS、Campanella（日本）。Max 裁定 → 日本。
 - canonical: BEAMS SOUND HAUS
   aliases: []
-  tags_origin_default: 本地
+  tags_origin_default: 日本
 # 2026-12-01 排程查證：COLOR CODE 為韓國女團（KPOPSPACE 官方公告，HYTES 師妹團），此場為首次台北公演 → 韓國。
 - canonical: COLOR CODE
   aliases: []
   tags_origin_default: 韓國
-# 2026-12-01 排程查證：BILLBOARD COUNTDOWN 2027 跨年盛典為 Billboard Live TAIPEI（台北信義區，克麗德台灣娛樂經營）的跨年派對，無列名單一藝人 → 本地（派對品牌名登記）。⚠ 列入需 Max 確認（Billboard 品牌源自日本）。
+# 2026-12-01 排程查證：BILLBOARD COUNTDOWN 2027 跨年盛典為 Billboard Live TAIPEI（台北信義區，克麗德台灣娛樂經營）的跨年派對，無列名單一藝人 → 本地（派對品牌名登記）。Max 確認本地。
 - canonical: BILLBOARD COUNTDOWN
   aliases: []
   tags_origin_default: 本地
@@ -3549,11 +3549,11 @@
 - canonical: 豪記40周年演唱會
   aliases: []
   tags_origin_default: 本地
-# 2026-12-01 排程查證：SUKATANI 為印尼龐克二人組（Wikipedia：Purbalingga 出身，爆紅曲〈Bayar Bayar Bayar〉）→ 亞洲其他。⚠ 列入需 Max 確認（FANSI 售票頁無法渲染，僅以團名與活動標題比對；搜尋未找到台灣巡演報導）。
+# 2026-12-01 排程查證：SUKATANI 為印尼龐克二人組（Wikipedia：Purbalingga 出身，爆紅曲〈Bayar Bayar Bayar〉）→ 亞洲其他。Max 提供 2027/1/8 延聲音樂演出海報（標題「SUKATANI 2027 台北 SHOW」、presented by 印尼台灣流行音樂局）與活動資訊相符。
 - canonical: SUKATANI
   aliases: []
   tags_origin_default: 亞洲其他
-# 2026-12-01 排程查證：Rain Tree 為日本女子偶像團體（ja.wikipedia；BLT、King Records 2026 新聞，2027 年將有海外單獨公演）→ 日本。標題「Live Rain Tree in Taipei」含團名。
+# 2026-12-01 排程查證：Rain Tree 為日本女子偶像團體（ja.wikipedia；BLT、King Records 2026 新聞）→ 日本。Max 提供團體介紹：秋元康綜合製作、KING RECORDS 出道，確認無誤。標題「Live Rain Tree in Taipei」含團名。
 - canonical: Rain Tree
   aliases: []
   tags_origin_default: 日本

@@ -72,33 +72,6 @@
       "reason": "non_music_noise",
       "checked_at": "2026-12-01T01:44:08.254Z"
     },
-    "KKTIX|1127jazz": {
-      "source": "KKTIX",
-      "raw_id": "1127jazz",
-      "title_raw": "【音樂解密沙龍】週五限定：一杯咖啡聽懂爵士樂！深度聆聽、體驗爵士樂",
-      "url": "https://basilica.kktix.cc/events/1127jazz",
-      "venue_raw": "Basilica 爵士藝文咖啡 / 台北市大同區迪化街一段280巷6號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-24T01:59:11.017Z"
-    },
-    "KKTIX|1128jazz": {
-      "source": "KKTIX",
-      "raw_id": "1128jazz",
-      "title_raw": "【一杯咖啡聽我彈爵士吉他】浪漫年代的抒情爵士樂：Amercian Song Book（含現場 Jam Session）",
-      "url": "https://basilica.kktix.cc/events/1128jazz",
-      "venue_raw": "Basilica 爵士藝文咖啡 / 台北市大同區迪化街一段280巷6號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-24T01:59:11.017Z"
-    },
-    "KKTIX|1129jazz": {
-      "source": "KKTIX",
-      "raw_id": "1129jazz",
-      "title_raw": "【一杯咖啡聽我彈爵士吉他】秋季特典：海風、Bossa、拉丁（含現場 Jam Session）",
-      "url": "https://basilica.kktix.cc/events/1129jazz",
-      "venue_raw": "Basilica 爵士藝文咖啡 / 台北市大同區迪化街一段280巷6號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-24T01:59:11.017Z"
-    },
     "KKTIX|1204jazz": {
       "source": "KKTIX",
       "raw_id": "1204jazz",
@@ -225,15 +198,6 @@
       "reason": "outside_taiwan",
       "checked_at": "2026-11-27T01:58:15.820Z"
     },
-    "KKTIX|angela-hk-2027": {
-      "source": "KKTIX",
-      "raw_id": "angela-hk-2027",
-      "title_raw": "angela Live 2027 ~All About StarChild?!~ in Hong Kong",
-      "url": "https://edproduction.kktix.cc/events/angela-hk-2027",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-24T01:59:11.018Z"
-    },
     "KKTIX|b7a003ec": {
       "source": "KKTIX",
       "raw_id": "b7a003ec",
@@ -306,42 +270,6 @@
       "reason": "outside_taiwan",
       "checked_at": "2026-11-25T02:00:12.435Z"
     },
-    "KKTIX|ethan0102-1": {
-      "source": "KKTIX",
-      "raw_id": "ethan0102-1",
-      "title_raw": "【01/02 15:30場】《負能6週記Live Podcast》 六週年實體活動",
-      "url": "https://comedyclub.kktix.cc/events/ethan0102-1",
-      "venue_raw": "Comedy Plus 卡米地＋ / 台北市中山區復興北路480號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-24T01:59:11.014Z"
-    },
-    "KKTIX|ethan0102-2": {
-      "source": "KKTIX",
-      "raw_id": "ethan0102-2",
-      "title_raw": "【01/02 19:00場】《負能6週記Live Podcast》 六週年實體活動",
-      "url": "https://comedyclub.kktix.cc/events/ethan0102-2",
-      "venue_raw": "Comedy Plus 卡米地＋ / 台北市中山區復興北路480號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-24T01:59:11.014Z"
-    },
-    "KKTIX|ethan0103-1": {
-      "source": "KKTIX",
-      "raw_id": "ethan0103-1",
-      "title_raw": "【01/03 15:30場】《負能6週記Live Podcast》 六週年實體活動",
-      "url": "https://comedyclub.kktix.cc/events/ethan0103-1",
-      "venue_raw": "Comedy Plus 卡米地＋ / 台北市中山區復興北路480號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-24T01:59:11.014Z"
-    },
-    "KKTIX|ethan0103-2": {
-      "source": "KKTIX",
-      "raw_id": "ethan0103-2",
-      "title_raw": "【01/03 19:00場】《負能6週記Live Podcast》 六週年實體活動",
-      "url": "https://comedyclub.kktix.cc/events/ethan0103-2",
-      "venue_raw": "Comedy Plus 卡米地＋ / 台北市中山區復興北路480號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-24T01:59:11.014Z"
-    },
     "KKTIX|fmijtaichung": {
       "source": "KKTIX",
       "raw_id": "fmijtaichung",
@@ -360,33 +288,6 @@
       "reason": "non_music_noise",
       "checked_at": "2026-11-25T02:00:12.432Z"
     },
-    "KKTIX|gk20261128": {
-      "source": "KKTIX",
-      "raw_id": "gk20261128",
-      "title_raw": "2026 台北喜劇節 | 【11/28台北】GK爸爸原創故事繪本 Live Podcast 六週年同樂會",
-      "url": "https://comedyclub.kktix.cc/events/gk20261128",
-      "venue_raw": "Comedy Plus 卡米地＋ / 北市中山區復興北路480號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-24T01:59:10.993Z"
-    },
-    "KKTIX|gk20261226": {
-      "source": "KKTIX",
-      "raw_id": "gk20261226",
-      "title_raw": "【12/26 高雄場】GK爸爸原創故事繪本 Live Podcast 六週年同樂會",
-      "url": "https://comedyclub.kktix.cc/events/gk20261226",
-      "venue_raw": "Loi了咖啡 音樂展演空間 / 高雄市新興區民主路26號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-24T01:59:11.014Z"
-    },
-    "KKTIX|gk20261227": {
-      "source": "KKTIX",
-      "raw_id": "gk20261227",
-      "title_raw": "【12/27 台中場】GK爸爸原創故事繪本 Live Podcast 六週年同樂會",
-      "url": "https://comedyclub.kktix.cc/events/gk20261227",
-      "venue_raw": "群島藝術園區 Islands Art Park / 臺中市西屯區西平里西安街277巷2號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-24T01:59:11.014Z"
-    },
     "KKTIX|guitarislit-hk-2026": {
       "source": "KKTIX",
       "raw_id": "guitarislit-hk-2026",
@@ -395,15 +296,6 @@
       "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
       "reason": "outside_taiwan",
       "checked_at": "2026-11-26T02:12:54.946Z"
-    },
-    "KKTIX|hvob-hk-2027": {
-      "source": "KKTIX",
-      "raw_id": "hvob-hk-2027",
-      "title_raw": "HVOB Asia Tour 2027 - HongKong",
-      "url": "https://miragemusic.kktix.cc/events/hvob-hk-2027",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-24T01:59:11.018Z"
     },
     "KKTIX|ito-miku-39rpm-hk": {
       "source": "KKTIX",
@@ -449,15 +341,6 @@
       "venue_raw": "亞洲國際博覽館 Arena / AsiaWorld-Arena",
       "reason": "outside_taiwan",
       "checked_at": "2026-11-25T02:00:12.432Z"
-    },
-    "KKTIX|minho-hk-2027": {
-      "source": "KKTIX",
-      "raw_id": "minho-hk-2027",
-      "title_raw": "MINHO CONCERT <MEAN : of feral> in HONG KONG",
-      "url": "https://wanxingltd.kktix.cc/events/minho-hk-2027",
-      "venue_raw": "麥花臣場館 / MacPherson Stadium",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-24T01:59:11.018Z"
     },
     "KKTIX|mixcheck-2026": {
       "source": "KKTIX",
