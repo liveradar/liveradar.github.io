@@ -24995,8 +24995,12 @@
     },
     {
       "title_raw": "白昼夢観測者 天乃絵空2027生誕祭＆1st original song release",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "天乃絵空"
+      ],
+      "lineup": [
+        "天乃絵空"
+      ],
       "is_festival": false,
       "venue": "",
       "city": "高雄",
@@ -25009,7 +25013,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://www.indievox.com/activity/detail/27_iv042902e",
       "sources": [
@@ -25020,7 +25026,7 @@
         }
       ],
       "first_seen_at": "2026-12-01T01:44:08.256Z",
-      "updated_at": "2026-12-01T02:03:29.728Z",
+      "updated_at": "2026-12-02T02:42:27.201Z",
       "id": "084931af3b3ccc27",
       "merged_ids": [
         "084931af3b3ccc27"

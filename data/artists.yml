@@ -3612,3 +3612,7 @@
 - canonical: 瞬間樂團
   aliases: []
   tags_origin_default: 本地
+# 2026-12-02 Max 說明：天乃絵空為台灣南部（高雄、台南等地）地下偶像，主要活躍於偶像演出圈 → 本地（依 Max 提供的來源地資訊登記）。
+- canonical: 天乃絵空
+  aliases: []
+  tags_origin_default: 本地
