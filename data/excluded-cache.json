@@ -90,60 +90,6 @@
       "reason": "non_music_noise",
       "checked_at": "2026-12-01T01:55:56.160Z"
     },
-    "KKTIX|20261202": {
-      "source": "KKTIX",
-      "raw_id": "20261202",
-      "title_raw": "魯特琴與歌曲，紀念道蘭逝世400週年",
-      "url": "https://nycuarts.kktix.cc/events/20261202",
-      "venue_raw": "陽明交大演藝廳（光復校區） / 300台灣新竹市東區大學路1001號 (學生活動中心2樓)",
-      "reason": "classical",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|20261210": {
-      "source": "KKTIX",
-      "raw_id": "20261210",
-      "title_raw": "蔡宇歆鋼琴演奏會",
-      "url": "https://nycuarts.kktix.cc/events/20261210",
-      "venue_raw": "陽明交大演藝廳（光復校區） / 300台灣新竹市東區大學路1001號 (學生活動中心2樓)",
-      "reason": "classical",
-      "checked_at": "2026-11-25T02:00:12.429Z"
-    },
-    "KKTIX|2026christmas-1": {
-      "source": "KKTIX",
-      "raw_id": "2026christmas-1",
-      "title_raw": "2026音契聖誕音樂會【微光】12/04 (五) 19:45",
-      "url": "https://yinqi.kktix.cc/events/2026christmas-1",
-      "venue_raw": "浸信會懷恩堂 / 台北市新生南路三段90號",
-      "reason": "classical",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|2026christmas-2": {
-      "source": "KKTIX",
-      "raw_id": "2026christmas-2",
-      "title_raw": "2026音契聖誕音樂會【微光】12/05 (六) 15:00",
-      "url": "https://yinqi.kktix.cc/events/2026christmas-2",
-      "venue_raw": "浸信會懷恩堂 / 台北市新生南路三段90號",
-      "reason": "classical",
-      "checked_at": "2026-11-25T02:00:12.429Z"
-    },
-    "KKTIX|2026christmas-3": {
-      "source": "KKTIX",
-      "raw_id": "2026christmas-3",
-      "title_raw": "2026音契聖誕音樂會【微光】12/05 (六) 19:45",
-      "url": "https://yinqi.kktix.cc/events/2026christmas-3",
-      "venue_raw": "浸信會懷恩堂 / 台北市新生南路三段90號",
-      "reason": "classical",
-      "checked_at": "2026-11-25T02:00:12.429Z"
-    },
-    "KKTIX|2026jazz": {
-      "source": "KKTIX",
-      "raw_id": "2026jazz",
-      "title_raw": "【爵士與藍調：音樂診療室】一對一諮詢示範：解開你對爵士、藍調的所有好奇與疑難雜症",
-      "url": "https://basilica.kktix.cc/events/2026jazz",
-      "venue_raw": "Basilica 爵士藝文咖啡 / 台北市大同區迪化街一段280巷6號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
     "KKTIX|5d8rhg": {
       "source": "KKTIX",
       "raw_id": "5d8rhg",
@@ -152,42 +98,6 @@
       "venue_raw": "中國深圳市 (場地另行通知)",
       "reason": "outside_taiwan",
       "checked_at": "2026-12-01T01:55:56.163Z"
-    },
-    "KKTIX|5sos-hk-2026": {
-      "source": "KKTIX",
-      "raw_id": "5sos-hk-2026",
-      "title_raw": "5 Seconds of Summer: EVERYONE'S A STAR! World Tour 2026 - Live in Hong Kong",
-      "url": "https://tix-get-go.kktix.cc/events/5sos-hk-2026",
-      "venue_raw": "AXA WONDERLAND, WestK / 西九文化區安盛竹翠公園",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|81cec3f7-copy-2": {
-      "source": "KKTIX",
-      "raw_id": "81cec3f7-copy-2",
-      "title_raw": "【免費領取】教育補助券4合1，有補助快搶！",
-      "url": "https://abconline.kktix.cc/events/81cec3f7-copy-2",
-      "venue_raw": "Online Event",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.432Z"
-    },
-    "KKTIX|aboveandbeyondhongkong": {
-      "source": "KKTIX",
-      "raw_id": "aboveandbeyondhongkong",
-      "title_raw": "Above & Beyond in Hong Kong",
-      "url": "https://livenationelectronicasia.kktix.cc/events/aboveandbeyondhongkong",
-      "venue_raw": "TIDES / Site 6, The Whampoa, 1 Tak On Street",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|aimusic": {
-      "source": "KKTIX",
-      "raw_id": "aimusic",
-      "title_raw": "1500 SOUND ACADEMY 聲量音創學院 AI音樂創作實戰班",
-      "url": "https://1500.kktix.cc/events/aimusic",
-      "venue_raw": "1500聲量音創學院 / 台北市信義區菸廠路88號5樓之8",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.428Z"
     },
     "KKTIX|alyfilahongkong": {
       "source": "KKTIX",
@@ -216,15 +126,6 @@
       "reason": "non_music_noise",
       "checked_at": "2026-11-27T01:58:15.831Z"
     },
-    "KKTIX|beforebedtime-2026": {
-      "source": "KKTIX",
-      "raw_id": "beforebedtime-2026",
-      "title_raw": "鄧小巧《Before Bedtime》音樂會",
-      "url": "https://eeghk.kktix.cc/events/beforebedtime-2026",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.429Z"
-    },
     "KKTIX|betweenyouandme-2027": {
       "source": "KKTIX",
       "raw_id": "betweenyouandme-2027",
@@ -242,42 +143,6 @@
       "venue_raw": "華山文創園區西五館 / 台北市中正區八德路一段1號",
       "reason": "non_music_noise",
       "checked_at": "2026-11-30T01:56:16.184Z"
-    },
-    "KKTIX|coshunie-2026-hk": {
-      "source": "KKTIX",
-      "raw_id": "coshunie-2026-hk",
-      "title_raw": "Cö shu Nie Live in Hong Kong ~SATURATED IN MONOCHROME~",
-      "url": "https://edproduction.kktix.cc/events/coshunie-2026-hk",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|culturalfestival2027": {
-      "source": "KKTIX",
-      "raw_id": "culturalfestival2027",
-      "title_raw": "2027亞洲身心靈文化祭",
-      "url": "https://iszn.kktix.cc/events/culturalfestival2027",
-      "venue_raw": "臺北流行音樂中心 南基地戶外空間 / 115臺北市南港區東明里市民大道八段99號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.436Z"
-    },
-    "KKTIX|dp27": {
-      "source": "KKTIX",
-      "raw_id": "dp27",
-      "title_raw": "DaguerreoPhonic‘27",
-      "url": "https://daguerreophonic.kktix.cc/events/dp27",
-      "venue_raw": "TIDES / Site 6, The Whampoa, 1 Tak On Street",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.431Z"
-    },
-    "KKTIX|error8th": {
-      "source": "KKTIX",
-      "raw_id": "error8th",
-      "title_raw": "ERROR 嚟緊就婚 捌周年 起碼影張相留念大囍宴",
-      "url": "https://themakers.kktix.cc/events/error8th",
-      "venue_raw": "TIDES / Site 6, The Whampoa, 1 Tak On Street",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.435Z"
     },
     "KKTIX|ethan0102-1": {
       "source": "KKTIX",
@@ -315,24 +180,6 @@
       "reason": "non_music_noise",
       "checked_at": "2026-12-02T01:56:31.912Z"
     },
-    "KKTIX|fmijtaichung": {
-      "source": "KKTIX",
-      "raw_id": "fmijtaichung",
-      "title_raw": "台中西屯│七期頂級商務核心│會議空間│活動場地租借│商務活動│社群交流",
-      "url": "https://fmijapantw.kktix.cc/events/fmijtaichung",
-      "venue_raw": "FMI JAPAN / 台中市西屯區市政路402號28樓E",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.432Z"
-    },
-    "KKTIX|fmijtaipei": {
-      "source": "KKTIX",
-      "raw_id": "fmijtaipei",
-      "title_raw": "台北松山｜鄰近南京復興站｜45坪商務活動空間與場地租借",
-      "url": "https://fmijapantw.kktix.cc/events/fmijtaipei",
-      "venue_raw": "FMI JAPAN / 台北市松山區敦化北路168號3樓E1",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.432Z"
-    },
     "KKTIX|gk20261226": {
       "source": "KKTIX",
       "raw_id": "gk20261226",
@@ -369,33 +216,6 @@
       "reason": "outside_taiwan",
       "checked_at": "2026-12-02T01:56:31.916Z"
     },
-    "KKTIX|ito-miku-39rpm-hk": {
-      "source": "KKTIX",
-      "raw_id": "ito-miku-39rpm-hk",
-      "title_raw": "ITO MIKU 10th ANNIVERSARY LIVE TOUR「39rpm」IN HONG KONG",
-      "url": "https://edproduction.kktix.cc/events/ito-miku-39rpm-hk",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.429Z"
-    },
-    "KKTIX|jim-beforethenightends-1127": {
-      "source": "KKTIX",
-      "raw_id": "jim-beforethenightends-1127",
-      "title_raw": "Jim Yan and before the night ends -《成田夜完前》期間限定音樂會",
-      "url": "https://kklivehk.kktix.cc/events/jim-beforethenightends-1127",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|kanho-yakushiji-10th-2026-hk": {
-      "source": "KKTIX",
-      "raw_id": "kanho-yakushiji-10th-2026-hk",
-      "title_raw": "KANHO YAKUSHIJI HEART SUTRA MUSIC 10TH ANNIVERSARY WORLD TOUR「Circle of Harmony」— HONG KONG",
-      "url": "https://mugenlive.kktix.cc/events/kanho-yakushiji-10th-2026-hk",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.434Z"
-    },
     "KKTIX|levihongkong": {
       "source": "KKTIX",
       "raw_id": "levihongkong",
@@ -404,15 +224,6 @@
       "venue_raw": "TIDES / Site 6, The Whampoa, 1 Tak On Street",
       "reason": "outside_taiwan",
       "checked_at": "2026-11-26T02:12:54.946Z"
-    },
-    "KKTIX|mikanakashima-25th": {
-      "source": "KKTIX",
-      "raw_id": "mikanakashima-25th",
-      "title_raw": "中島美嘉25週年香港專屬演唱會 MIKA NAKASHIMA 25th ANNIVERSARY CONCERT IN HONG KONG",
-      "url": "https://asiaworld-expo.kktix.cc/events/mikanakashima-25th",
-      "venue_raw": "亞洲國際博覽館 Arena / AsiaWorld-Arena",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.432Z"
     },
     "KKTIX|minho-hk-2027": {
       "source": "KKTIX",
@@ -432,51 +243,6 @@
       "reason": "outside_taiwan",
       "checked_at": "2026-11-26T02:12:54.947Z"
     },
-    "KKTIX|mla-2026": {
-      "source": "KKTIX",
-      "raw_id": "mla-2026",
-      "title_raw": "my little airport live 2026 你一定覺得我是飲醉酒",
-      "url": "https://tix-get-go.kktix.cc/events/mla-2026",
-      "venue_raw": "AXA WONDERLAND, WestK / 西九文化區安盛竹翠公園",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.429Z"
-    },
-    "KKTIX|mygo-9th-live-2027": {
-      "source": "KKTIX",
-      "raw_id": "mygo-9th-live-2027",
-      "title_raw": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」- 香港還想編 -",
-      "url": "https://asiaworld-expo.kktix.cc/events/mygo-9th-live-2027",
-      "venue_raw": "亞洲國際博覽館 5號展館 / AsiaWorld-Expo, Hall 5",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.430Z"
-    },
-    "KKTIX|myth-roid-2027-hk": {
-      "source": "KKTIX",
-      "raw_id": "myth-roid-2027-hk",
-      "title_raw": "MYTH & ROID Tour 2026-2027 “I know your fire” in Hong Kong",
-      "url": "https://edproduction.kktix.cc/events/myth-roid-2027-hk",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.431Z"
-    },
-    "KKTIX|namwoohyun-hk-2026": {
-      "source": "KKTIX",
-      "raw_id": "namwoohyun-hk-2026",
-      "title_raw": "2026 NAM WOOHYUN 10th ANNIVERSARY ASIA TOUR <植木日VI - EVER GREEN> IN HONG KONG",
-      "url": "https://tix-get-go.kktix.cc/events/namwoohyun-hk-2026",
-      "venue_raw": "AXA安盛創夢館 / AXA Dreamland",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|poppoppo2024": {
-      "source": "KKTIX",
-      "raw_id": "poppoppo2024",
-      "title_raw": "POP! POP! POP! 流行音樂互動展 ＠ 高雄流行音樂中心",
-      "url": "https://kpmc.kktix.cc/events/poppoppo2024",
-      "venue_raw": "高雄流行音樂中心｜音浪塔｜高音塔4-6樓 / 高雄市鹽埕區真愛路1號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
     "KKTIX|psychicfever-hk-2026": {
       "source": "KKTIX",
       "raw_id": "psychicfever-hk-2026",
@@ -494,105 +260,6 @@
       "venue_raw": "TIDES / Site 6, The Whampoa, 1 Tak On Street",
       "reason": "outside_taiwan",
       "checked_at": "2026-11-27T01:58:15.821Z"
-    },
-    "KKTIX|qwer-hk-2027": {
-      "source": "KKTIX",
-      "raw_id": "qwer-hk-2027",
-      "title_raw": "QWER 2nd TOUR <ROCKATION: ROCKET LAUNCH!!> IN HONG KONG",
-      "url": "https://asiaworld-expo.kktix.cc/events/qwer-hk-2027",
-      "venue_raw": "亞洲國際博覽館 10號展館 / AsiaWorld-Expo, Hall 10",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.430Z"
-    },
-    "KKTIX|runidre-2027-hk": {
-      "source": "KKTIX",
-      "raw_id": "runidre-2027-hk",
-      "title_raw": "RUNIDRE 1st OneMan Tour「Let's Live Like RUNIDRE! IN HONGKONG」",
-      "url": "https://takkiasia.kktix.cc/events/runidre-2027-hk",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.432Z"
-    },
-    "KKTIX|scxmas2601": {
-      "source": "KKTIX",
-      "raw_id": "scxmas2601",
-      "title_raw": "2026空中英語教室與天韻 聖誕音樂會-高雄場",
-      "url": "https://ortv.kktix.cc/events/scxmas2601",
-      "venue_raw": "高雄靈糧堂 / 高雄市左營區文川路157號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|scxmas2602": {
-      "source": "KKTIX",
-      "raw_id": "scxmas2602",
-      "title_raw": "2026空中英語教室與天韻 聖誕音樂會-臺南場",
-      "url": "https://ortv.kktix.cc/events/scxmas2602",
-      "venue_raw": "台南虹韻文創中心 / 台南市南區新忠路14號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.429Z"
-    },
-    "KKTIX|scxmas2603": {
-      "source": "KKTIX",
-      "raw_id": "scxmas2603",
-      "title_raw": "2026空中英語教室與天韻年度聖誕音樂會-臺北週五晚場",
-      "url": "https://ortv.kktix.cc/events/scxmas2603",
-      "venue_raw": "台北國際會議中心 / 臺北市信義區信義路五段1號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.429Z"
-    },
-    "KKTIX|scxmas2604": {
-      "source": "KKTIX",
-      "raw_id": "scxmas2604",
-      "title_raw": "2026空中英語教室與天韻年度聖誕音樂會-臺北週六午場",
-      "url": "https://ortv.kktix.cc/events/scxmas2604",
-      "venue_raw": "台北國際會議中心 / 臺北市信義區信義路五段1號",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-25T02:00:12.429Z"
-    },
-    "KKTIX|simpleplan-hk-2026": {
-      "source": "KKTIX",
-      "raw_id": "simpleplan-hk-2026",
-      "title_raw": "Simple Plan - The Bigger Than You Think! Tour - Live in Hong Kong",
-      "url": "https://tix-get-go.kktix.cc/events/simpleplan-hk-2026",
-      "venue_raw": "AXA WONDERLAND, WestK / 西九文化區安盛竹翠公園",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|victon-hk-2026": {
-      "source": "KKTIX",
-      "raw_id": "victon-hk-2026",
-      "title_raw": "2026 VICTON CONCERT [10:NOW] IN HONGKONG",
-      "url": "https://legendent.kktix.cc/events/victon-hk-2026",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|whib-hk-2026": {
-      "source": "KKTIX",
-      "raw_id": "whib-hk-2026",
-      "title_raw": "[Cancelled] 2026 WHIB FAN CONCERT [BLUE HOUR] IN HONGKONG",
-      "url": "https://legendent.kktix.cc/events/whib-hk-2026",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.428Z"
-    },
-    "KKTIX|yesung-2026-hk": {
-      "source": "KKTIX",
-      "raw_id": "yesung-2026-hk",
-      "title_raw": "2026 YESUNG 10TH ANNIVERSARY TOUR - ABOUT THE THINGS WE CALLED ORDINARY IN HONG KONG",
-      "url": "https://tix-get-go.kktix.cc/events/yesung-2026-hk",
-      "venue_raw": "AXA安盛創夢館 / AXA Dreamland",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.430Z"
-    },
-    "KKTIX|yuurihk2026": {
-      "source": "KKTIX",
-      "raw_id": "yuurihk2026",
-      "title_raw": "YUURI LIVE 2026 IN HONG KONG",
-      "url": "https://asiaworld-expo.kktix.cc/events/yuurihk2026",
-      "venue_raw": "亞洲國際博覽館 10號展館 / AsiaWorld-Expo, Hall 10",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-25T02:00:12.428Z"
     },
     "OPENTIX|2082425418452361217_1796470200000": {
       "source": "OPENTIX",

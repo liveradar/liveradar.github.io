@@ -20268,8 +20268,12 @@
     },
     {
       "title_raw": "【唱VUVU的歌6專輯講唱會plus 紀錄片影享】",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "VUVU"
+      ],
+      "lineup": [
+        "VUVU"
+      ],
       "is_festival": false,
       "venue": "河岸留言西門紅樓展演館",
       "city": "台北",
@@ -20282,7 +20286,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://riversidelivehouse.kktix.cc/events/270124-0815-b-copy-2",
       "sources": [
@@ -20293,7 +20299,7 @@
         }
       ],
       "first_seen_at": "2026-12-02T01:56:31.917Z",
-      "updated_at": "2026-12-02T01:56:31.917Z",
+      "updated_at": "2026-12-02T02:27:19.258Z",
       "id": "464bb494a024cccd",
       "merged_ids": [
         "464bb494a024cccd"
@@ -24950,8 +24956,12 @@
     },
     {
       "title_raw": "12.20 (Sun.) 黑色與深色之間Between Dark and Black",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "黑色與深色之間"
+      ],
+      "lineup": [
+        "黑色與深色之間"
+      ],
       "is_festival": false,
       "venue": "SOUND Live House",
       "city": "台中",
@@ -24964,7 +24974,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://www.indievox.com/activity/detail/26_iv043344b",
       "sources": [
@@ -24975,7 +24987,7 @@
         }
       ],
       "first_seen_at": "2026-12-02T01:44:09.377Z",
-      "updated_at": "2026-12-02T01:44:09.377Z",
+      "updated_at": "2026-12-02T02:27:19.260Z",
       "id": "0b0ce2e50f0400d9",
       "merged_ids": [
         "0b0ce2e50f0400d9"
@@ -26244,8 +26256,12 @@
     },
     {
       "title_raw": "瞬間樂團 Never Ends",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "瞬間樂團"
+      ],
+      "lineup": [
+        "瞬間樂團"
+      ],
       "is_festival": false,
       "venue": "野地方 Wild Lab",
       "city": "台北",
@@ -26258,7 +26274,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/440043",
       "sources": [
@@ -26269,7 +26287,7 @@
         }
       ],
       "first_seen_at": "2026-12-02T01:46:16.205Z",
-      "updated_at": "2026-12-02T01:46:16.205Z",
+      "updated_at": "2026-12-02T02:27:19.260Z",
       "id": "a974011466e2baf9",
       "merged_ids": [
         "a974011466e2baf9"

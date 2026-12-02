@@ -3598,3 +3598,17 @@
 - canonical: EGO EMO
   aliases: []
   tags_origin_default: 本地
+# 2026-12-02 Max 確認：Daniel Skyver → 歐美、阿沁 以 25 週年票券標題為準、EGO EMO → 本地。
+# 2026-12-02 Max 貼上票券頁資料後補登：
+# VUVU（河岸留言票券標題「唱VUVU的歌6專輯講唱會」；演出人員皆為排灣族名字與台灣原住民音樂人，專輯為泰武童謠計畫《誰在VUVU家唱歌》系列）→ 本地；
+# 黑色與深色之間（iNDIEVOX 票券：SOUND Live House 台北，三組演出臨界點 Maximum Grey、AMIMA、老虎米亞 Tiger Mia 皆為台灣團體；拼盤演出以企劃名稱登記）→ 本地；
+# 瞬間樂團（FANSI 頁面自述：「我們是瞬間樂團，來自台北的一群上班族」）→ 本地。
+- canonical: VUVU
+  aliases: []
+  tags_origin_default: 本地
+- canonical: 黑色與深色之間
+  aliases: ["Between Dark and Black"]
+  tags_origin_default: 本地
+- canonical: 瞬間樂團
+  aliases: []
+  tags_origin_default: 本地
