@@ -1,9 +1,25 @@
 {
   "items": [
     {
+      "raw_id": "270124-0815-b-copy-2",
+      "title_raw": "【唱VUVU的歌6專輯講唱會plus 紀錄片影享】",
+      "url": "https://riversidelivehouse.kktix.cc/events/270124-0815-b-copy-2",
+      "source": "KKTIX",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
       "raw_id": "26_iv043289c",
       "title_raw": "12.6 (Sun.) 什麼！這個星球禁止迴旋踢",
       "url": "https://www.indievox.com/activity/detail/26_iv043289c",
+      "source": "iNDIEVOX",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "26_iv043344b",
+      "title_raw": "12.20 (Sun.) 黑色與深色之間Between Dark and Black",
+      "url": "https://www.indievox.com/activity/detail/26_iv043344b",
       "source": "iNDIEVOX",
       "reason": "artist_unrecognized",
       "detail": null
@@ -13,6 +29,14 @@
       "title_raw": "白昼夢観測者 天乃絵空2027生誕祭＆1st original song release",
       "url": "https://www.indievox.com/activity/detail/27_iv042902e",
       "source": "iNDIEVOX",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "440043",
+      "title_raw": "瞬間樂團 Never Ends",
+      "url": "https://go.fansi.me/events/440043",
+      "source": "FANSI GO",
       "reason": "artist_unrecognized",
       "detail": null
     }

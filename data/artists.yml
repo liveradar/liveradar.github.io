@@ -3565,3 +3565,36 @@
 - canonical: 張倚瑄
   aliases: []
   tags_origin_default: 本地
+# 2026-12-02 排程查證（WebSearch + 票券頁標題對照）：
+# 溫蒂漫步（KKTIX 標題「THE HOUSE OF 溫蒂漫步 Wendy Wander … IN TAIPEI」；The News Lens、Clockenflap：台北獨立樂團，2016 年成立）→ 本地；
+# 阿沁（票券頁標題「阿沁創作25週年紀念演唱會」；NOWnews、TVBS：台灣創作歌手，《記得愛2.0》巡演報導）→ 本地（報導寫 20 週年，與票券標題的 25 週年不一致，已列入需 Max 確認抽查）；
+# 楊培安（Billboard Live 票券網址與標題「廿廿不忘－楊培安 20 週年演唱會」；GVM、TVBS：高雄出生台灣搖滾歌手）→ 本地；
+# AKMU（ibon 標題「AKMU ASIA TOUR 2027 IN TAIPEI」，場次 2027-01-16；多家媒體：Taipei Music Center）→ 韓國；
+# TOMORROW X TOGETHER / TXT（FANSI/拓元標題「TOMORROW X TOGETHER WORLD TOUR … IN KAOHSIUNG」；Kyunghyang、kpopofficial：2027 年 3 月高雄場）→ 韓國；
+# GLAY（拓元標題「GLAY Taipei LIVE 2027」；Bella：GLAY 睽違九年返台，TERU「我們台北見」）→ 日本；
+# DANIEL SKYVER（KKTIX 標題「TRANCE EUPHORIA presents DANIEL SKYVER 🇬🇧」；Viberate：英國樸茨茅斯出身 trance DJ/製作人）→ 歐美（需 Max 確認：PulsRadio 另有「Danier Skyver 法國」頁面，疑似不同拼寫或資料錯誤）；
+# EGO EMO（nuzone KKTIX 標題「EGO EMO 4.0 Ego party」，多位音樂人派對）→ 本地（派對品牌規則）。
+- canonical: 溫蒂漫步
+  aliases: ["Wendy Wander", "THE HOUSE OF 溫蒂漫步"]
+  tags_origin_default: 本地
+- canonical: 阿沁
+  aliases: ["REAL25"]
+  tags_origin_default: 本地
+- canonical: 楊培安
+  aliases: ["Roger Yang"]
+  tags_origin_default: 本地
+- canonical: AKMU
+  aliases: ["악동뮤지션", "AKDONGDEUL"]
+  tags_origin_default: 韓國
+- canonical: TOMORROW X TOGETHER
+  aliases: ["TXT"]
+  tags_origin_default: 韓國
+- canonical: GLAY
+  aliases: []
+  tags_origin_default: 日本
+- canonical: Daniel Skyver
+  aliases: ["DANIEL SKYVER"]
+  tags_origin_default: 歐美
+- canonical: EGO EMO
+  aliases: []
+  tags_origin_default: 本地
