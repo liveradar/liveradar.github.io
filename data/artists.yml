@@ -3640,3 +3640,11 @@
 - canonical: 大竹研
   aliases: []
   tags_origin_default: 日本
+# 2026-12-03 Max 提供：木石音樂藝術為台灣跨界音樂品牌，木石樂團為其演出團隊（石川為旅奧音樂家、活躍於台灣；票券標題「木石共鳴」）→ 本地。
+- canonical: 木石共鳴
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-03 Max 提供：烏野薰四重奏（KUQ）為日籍鋼琴家烏野薰領軍的台灣爵士樂團，長期在台北藍調演出 → 本地（依台灣樂壇成名判定，日籍成員不影響）。
+- canonical: 烏野薰四重奏
+  aliases: ["KUQ"]
+  tags_origin_default: 本地

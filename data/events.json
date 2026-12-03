@@ -32207,8 +32207,12 @@
     },
     {
       "title_raw": "木石共鳴 演奏會",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "木石共鳴"
+      ],
+      "lineup": [
+        "木石共鳴"
+      ],
       "is_festival": false,
       "venue": "NOKE忠泰樂生活 3樓大階梯",
       "city": "台北",
@@ -32221,7 +32225,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://www.opentix.life/event/2127967757282078721",
       "sources": [
@@ -32232,7 +32238,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T01:45:27.033Z",
-      "updated_at": "2026-12-03T01:45:27.033Z",
+      "updated_at": "2026-12-03T02:23:45.283Z",
       "id": "29bdd1989cdb8ce9",
       "merged_ids": [
         "29bdd1989cdb8ce9"
@@ -32240,8 +32246,12 @@
     },
     {
       "title_raw": "木石共鳴 演奏會",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "木石共鳴"
+      ],
+      "lineup": [
+        "木石共鳴"
+      ],
       "is_festival": false,
       "venue": "NOKE忠泰樂生活 3樓大階梯",
       "city": "台北",
@@ -32254,7 +32264,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://www.opentix.life/event/2127967757282078721",
       "sources": [
@@ -32265,7 +32277,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T01:45:27.033Z",
-      "updated_at": "2026-12-03T01:45:27.033Z",
+      "updated_at": "2026-12-03T02:23:45.285Z",
       "id": "dc8b1df815fd6ba4",
       "merged_ids": [
         "dc8b1df815fd6ba4"
@@ -34634,8 +34646,12 @@
     },
     {
       "title_raw": "台北藍調 跨年鉅獻 烏野薫四重奏 New Year's Eve with KUQ",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "烏野薰四重奏"
+      ],
+      "lineup": [
+        "烏野薰四重奏"
+      ],
       "is_festival": false,
       "venue": "Blue Note Taipei 台北藍調",
       "city": "台北",
@@ -34648,7 +34664,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-kua-nian-ju-xian-wu-ye-xun-si-zhong-zou-2",
       "sources": [
@@ -34659,7 +34677,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T01:43:17.792Z",
-      "updated_at": "2026-12-03T01:43:17.792Z",
+      "updated_at": "2026-12-03T02:23:45.285Z",
       "id": "931ba0eb176f8521",
       "merged_ids": [
         "931ba0eb176f8521"

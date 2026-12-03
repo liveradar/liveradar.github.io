@@ -189,15 +189,6 @@
       "reason": "outside_taiwan",
       "checked_at": "2026-12-03T01:56:29.462Z"
     },
-    "KKTIX|betweenyouandme-2027": {
-      "source": "KKTIX",
-      "raw_id": "betweenyouandme-2027",
-      "title_raw": "岑寧兒 & 張貝芝 《between you and me…》 小巡演- 香港站",
-      "url": "https://kklivehk.kktix.cc/events/betweenyouandme-2027",
-      "venue_raw": "TIDES / Site 6, The Whampoa, 1 Tak On Street",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-26T02:12:54.951Z"
-    },
     "KKTIX|c3a08ed4": {
       "source": "KKTIX",
       "raw_id": "c3a08ed4",
@@ -306,15 +297,6 @@
       "reason": "non_music_noise",
       "checked_at": "2026-12-02T01:56:31.911Z"
     },
-    "KKTIX|guitarislit-hk-2026": {
-      "source": "KKTIX",
-      "raw_id": "guitarislit-hk-2026",
-      "title_raw": "Teddy F x Michael C - GUITAR IS LIT",
-      "url": "https://kklivehk.kktix.cc/events/guitarislit-hk-2026",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-26T02:12:54.946Z"
-    },
     "KKTIX|hvob-hk-2027": {
       "source": "KKTIX",
       "raw_id": "hvob-hk-2027",
@@ -342,15 +324,6 @@
       "reason": "outside_taiwan",
       "checked_at": "2026-12-03T01:56:29.464Z"
     },
-    "KKTIX|levihongkong": {
-      "source": "KKTIX",
-      "raw_id": "levihongkong",
-      "title_raw": "LEVI in Hong Kong",
-      "url": "https://livenationelectronicasia.kktix.cc/events/levihongkong",
-      "venue_raw": "TIDES / Site 6, The Whampoa, 1 Tak On Street",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-26T02:12:54.946Z"
-    },
     "KKTIX|mikanakashima-25th": {
       "source": "KKTIX",
       "raw_id": "mikanakashima-25th",
@@ -368,15 +341,6 @@
       "venue_raw": "麥花臣場館 / MacPherson Stadium",
       "reason": "outside_taiwan",
       "checked_at": "2026-12-02T01:56:31.916Z"
-    },
-    "KKTIX|mixcheck-2026": {
-      "source": "KKTIX",
-      "raw_id": "mixcheck-2026",
-      "title_raw": "溫室雜草《MixCheck》專輯發片場 香港站",
-      "url": "https://kklivehk.kktix.cc/events/mixcheck-2026",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-26T02:12:54.947Z"
     },
     "KKTIX|mla-2026": {
       "source": "KKTIX",
