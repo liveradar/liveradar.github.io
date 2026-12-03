@@ -3644,6 +3644,10 @@
 - canonical: 木石共鳴
   aliases: []
   tags_origin_default: 本地
+# 2026-12-03 Max 提供：甦醒之前２０２６｜Before We Wake 的演出者為躺團 tò-tuānn（台北 3～4 人獨立樂團，微醺搖滾）。標題無團名，以系列名稱登記 → 本地。
+- canonical: 甦醒之前
+  aliases: []
+  tags_origin_default: 本地
 # 2026-12-03 Max 提供：烏野薰四重奏（KUQ）為日籍鋼琴家烏野薰領軍的台灣爵士樂團，長期在台北藍調演出 → 本地（依台灣樂壇成名判定，日籍成員不影響）。
 - canonical: 烏野薰四重奏
   aliases: ["KUQ"]

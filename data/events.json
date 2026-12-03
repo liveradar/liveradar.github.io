@@ -26242,8 +26242,12 @@
     },
     {
       "title_raw": "甦醒之前２０２６｜Before We Wake",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "甦醒之前"
+      ],
+      "lineup": [
+        "甦醒之前"
+      ],
       "is_festival": false,
       "venue": "凝聚力音樂",
       "city": "台北",
@@ -26256,7 +26260,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/1090001",
       "sources": [
@@ -26267,7 +26273,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T01:46:11.007Z",
-      "updated_at": "2026-12-03T01:46:11.007Z",
+      "updated_at": "2026-12-03T02:27:56.366Z",
       "id": "d1f92459a34ece8a",
       "merged_ids": [
         "d1f92459a34ece8a"
