@@ -3616,3 +3616,15 @@
 - canonical: 天乃絵空
   aliases: []
   tags_origin_default: 本地
+# 2026-12-03 排程查證：Hoshimachi Suisei（標題即藝人名；WebSearch 查到 hololive 官方與 l-tike 皆為日本 hololive 旗下歌手）→ 日本。
+- canonical: Hoshimachi Suisei
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-03 排程查證：曾淑勤（三立新聞報導：民歌天后、2026 父親節個人演唱會，為台灣民歌歌手）→ 本地；王瑞瑜 未能確認來源，留待查證。
+- canonical: 曾淑勤
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-03 排程查證：寫歌人的派對（SUB 系列活動，多位寫歌人參與的派對品牌）→ 本地（派對品牌規則）。
+- canonical: 寫歌人的派對
+  aliases: []
+  tags_origin_default: 本地
