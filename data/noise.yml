@@ -12,6 +12,10 @@
 # 並在上一行用註解寫下：日期、實際標題、為什麼排除。改完跑 npm test 與 npm run renormalize。
 
 noise_keywords:
+  # 2026-12-03 Max 指示移除：全州喜比食堂101店的一日店長活動（非演出，演出者不明）
+  - "喜比店長"
+  # 2026-12-03 Max 指示移除：WESTAR 韓啦互動真人秀（非演出）
+  - "今天換你應援"
   # spectator sports (tixcraft/Ticket Plus sell season/single-game tickets)
   - "例行賽"
   - "季後"

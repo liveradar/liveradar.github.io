@@ -3628,3 +3628,15 @@
 - canonical: 寫歌人的派對
   aliases: []
   tags_origin_default: 本地
+# 2026-12-03 Max 提供：曾淑勤與王瑞瑜均為台灣華語樂壇民歌／民謠歌手，2027-01-17 Legacy Taichung 聯手演唱會 → 本地。
+- canonical: 王瑞瑜
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-03 Max 提供：來自台灣的社會觀察系雙人樂團（票券自介同），本地。
+- canonical: Jondoe無名氏
+  aliases: ["Jondoe 無名氏"]
+  tags_origin_default: 本地
+# 2026-12-03 Max 提供：來自日本的吉他手（2006 起在台灣與林生祥合作）。來源地待 Max 確認，暫登日本。
+- canonical: 大竹研
+  aliases: []
+  tags_origin_default: 日本

@@ -20114,39 +20114,6 @@
       ]
     },
     {
-      "title_raw": "喜比店長12月19日_姸蓁、寧寧",
-      "headliners": [],
-      "lineup": [],
-      "is_festival": false,
-      "venue": "全州喜比食堂101店",
-      "city": "台北",
-      "date": "2026-12-19",
-      "time": "14:10",
-      "on_sale_at": null,
-      "price_min": 1730,
-      "price_max": 1730,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [],
-      "is_lottery": false,
-      "ticket_url": "https://ommm.kktix.cc/events/c3a08ed4",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://ommm.kktix.cc/events/c3a08ed4",
-          "raw_id": "c3a08ed4"
-        }
-      ],
-      "first_seen_at": "2026-12-03T01:56:29.465Z",
-      "updated_at": "2026-12-03T01:56:29.465Z",
-      "id": "3fb84ff22d623a77",
-      "merged_ids": [
-        "3fb84ff22d623a77"
-      ]
-    },
-    {
       "title_raw": "BEATASANA 003 — SANTA WANTS TECHNO YOGA",
       "headliners": [
         "BEATASANA"
@@ -26233,8 +26200,14 @@
     },
     {
       "title_raw": "【週三野孩】Jondoe無名氏Ｘ大竹研",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Jondoe無名氏",
+        "大竹研"
+      ],
+      "lineup": [
+        "Jondoe無名氏",
+        "大竹研"
+      ],
       "is_festival": false,
       "venue": "野地方 Wild Lab",
       "city": "台北",
@@ -26245,9 +26218,12 @@
       "price_max": 400,
       "status": "on_sale",
       "tags_type": [
-        "專場"
+        "拼盤"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地",
+        "日本"
+      ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/440044",
       "sources": [
@@ -26258,7 +26234,7 @@
         }
       ],
       "first_seen_at": "2026-12-03T01:46:11.006Z",
-      "updated_at": "2026-12-03T01:46:11.006Z",
+      "updated_at": "2026-12-03T02:08:51.899Z",
       "id": "9db953ca4e528107",
       "merged_ids": [
         "9db953ca4e528107"
@@ -33670,39 +33646,6 @@
       "id": "f6380c132236d334",
       "merged_ids": [
         "f6380c132236d334"
-      ]
-    },
-    {
-      "title_raw": "今天換你應援 CHEER FOR ME K-CHEER IDOL FESTIVAL韓啦限定互動真人秀",
-      "headliners": [],
-      "lineup": [],
-      "is_festival": false,
-      "venue": "WESTAR",
-      "city": "台北",
-      "date": "2027-01-17",
-      "time": "14:00",
-      "on_sale_at": null,
-      "price_min": 1999,
-      "price_max": 1999,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [],
-      "is_lottery": false,
-      "ticket_url": "https://ticket.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P1J0YDF5",
-      "sources": [
-        {
-          "name": "年代",
-          "url": "https://ticket.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P1J0YDF5",
-          "raw_id": "P1J0YDF5_202701171400"
-        }
-      ],
-      "first_seen_at": "2026-12-03T01:42:42.532Z",
-      "updated_at": "2026-12-03T01:42:42.532Z",
-      "id": "dac09b11e3d9a6c8",
-      "merged_ids": [
-        "dac09b11e3d9a6c8"
       ]
     },
     {
