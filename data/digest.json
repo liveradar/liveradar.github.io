@@ -1,46 +1,31 @@
 {
-  "generated_at": "2026-12-03T01:56:29.476Z",
+  "generated_at": "2026-12-04T01:56:15.954Z",
   "added_ids": [
-    "67e8cb84d58286c2",
-    "3fb84ff22d623a77",
-    "cc428c8ac7111c02-day-13:00",
-    "cc428c8ac7111c02-day-15:00",
-    "cc428c8ac7111c02-evening-17:00",
-    "cc428c8ac7111c02-evening-19:30",
-    "c4004d25332b9283",
-    "48dd82b320f39a26",
-    "9db953ca4e528107",
-    "d1f92459a34ece8a",
-    "43333a0e9f8e2643",
-    "21a989a3a8cf9219",
-    "29bdd1989cdb8ce9",
-    "dc8b1df815fd6ba4",
-    "dac09b11e3d9a6c8",
-    "931ba0eb176f8521"
+    "f6a03040f703fed4",
+    "fe7ba0a8380ad16c",
+    "17cb78ce67270427",
+    "69fbabdb3ef823f3",
+    "a2e0002a0ae2bf23",
+    "426c808c1a0a4e69",
+    "8f4e8f8cb00d2c0e",
+    "af9f73dce3c224a0",
+    "e078bbf1026f8766",
+    "3bd53d913d3c221b",
+    "5c266d2364855122",
+    "f0905fb237849f94"
   ],
   "updated": [
     {
-      "id": "fc1661da6a913069",
+      "id": "830e618ffdd96f95",
       "fields": [
-        "status"
+        "status",
+        "price_min"
       ]
     },
     {
-      "id": "da3f9707befdf49c",
+      "id": "558021b4722fbf7e",
       "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "e4e1293baacbff3a",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "5e7766c81196023a",
-      "fields": [
-        "status"
+        "price_min"
       ]
     },
     {
@@ -50,28 +35,24 @@
       ]
     },
     {
-      "id": "fdc3b3faf83ad42b",
-      "fields": [
-        "time"
-      ]
-    },
-    {
-      "id": "c4980bda1454a9c9",
+      "id": "2bb5a4b22108c27f",
       "fields": [
         "status",
+        "price_min",
         "price_max"
       ]
     },
     {
-      "id": "ae66d087d64143b0",
+      "id": "c840a186725805a0",
       "fields": [
         "price_max"
       ]
     },
     {
-      "id": "bc149989f04256f5",
+      "id": "5b77f1017e193928",
       "fields": [
-        "status"
+        "status",
+        "on_sale_at"
       ]
     },
     {
@@ -81,7 +62,19 @@
       ]
     },
     {
-      "id": "3267105fcb4789b6",
+      "id": "e2a53207b5ad122b",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "2f3c6a031b6385dc",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "a8b18bbdf7b530c5",
       "fields": [
         "status",
         "price_min",
@@ -89,55 +82,82 @@
       ]
     },
     {
-      "id": "3ed613c7f2c47702",
-      "fields": [
-        "status",
-        "price_min",
-        "price_max"
-      ]
-    },
-    {
-      "id": "528ee588315d42f7",
+      "id": "fda97c17cd06194e",
       "fields": [
         "status",
         "on_sale_at"
       ]
     },
     {
-      "id": "ad0ae5b6ee35b3ad",
+      "id": "4b73260ce4afb93c",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "f5a626485a279411",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "0bd9a2a32b78fdc9",
+      "id": "f37fe8c1765c08f3",
       "fields": [
         "status",
         "on_sale_at"
       ]
     },
     {
-      "id": "610b04c68d75c0b7",
+      "id": "687fcddfd833f862",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "1d0d0f35e30b1e05",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "37e08123236cabc8",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "ea9eedbd16ac66ed",
+      "id": "d1f92459a34ece8a",
       "fields": [
-        "price_min"
+        "status"
       ]
     },
     {
-      "id": "bfb87cf85bf24765",
+      "id": "1c87e7909df17b37",
       "fields": [
-        "price_max"
+        "status"
+      ]
+    },
+    {
+      "id": "1952cf3a81d851a1",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "e5dfa465ff0b2afd",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "21a989a3a8cf9219",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "45923924972dae8f",
+      "fields": [
+        "status"
       ]
     }
   ]

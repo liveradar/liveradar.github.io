@@ -3652,3 +3652,19 @@
 - canonical: 烏野薰四重奏
   aliases: ["KUQ"]
   tags_origin_default: 本地
+# 2026-12-04 排程查證（WebSearch）：FIVE O ONE＝金賢重、許永生、金奎鐘（SS501 三人，鏡週刊／自由娛樂報導；韓國男團）→ 韓國；標題「2027 FIVE O ONE 20TH ANNIVERSARY CONCERT」含團名（OAK & LIGHT 主辦，高雄流行音樂中心）。
+- canonical: FIVE O ONE
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-04 排程查證（WebSearch：Verse、Live Nation TW 售票頁「L’Arc-en-Ciel 35th L’Anniversary TOUR -BEYOND- in TAIPEI」）：日本搖滾樂團 → 日本。標題用彎引號 ’，列為 alias。
+- canonical: L'Arc-en-Ciel
+  aliases: ["L’Arc-en-Ciel", "L'Arc~en~Ciel"]
+  tags_origin_default: 日本
+# 2026-12-04 排程查證（WebSearch：kpop fandom、allkpop 2026 巡演報導；showboxpresents「2026 ONEUS World Tour: Full Moon」）：韓國男團 → 韓國。
+- canonical: ONEUS
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-04 排程查證（WebSearch：The Wall Live House KKTIX 2025 同名活動「聖誕大戰：烈鷹 vs. 王若琳」，演出者王若琳；維基百科 zh：中國台灣流行樂女歌手）→ 本地。2026 續集（聖誕大戰2）未搜到，依同系列判斷；烈鷹未查證。
+- canonical: 王若琳
+  aliases: []
+  tags_origin_default: 本地

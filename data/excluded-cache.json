@@ -25,7 +25,7 @@
       "url": "https://go.fansi.me/events/1020002",
       "venue_raw": "SUB Live / 臺北市南港區東明里市民大道八段99號",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:11.007Z"
+      "checked_at": "2026-12-04T01:46:36.596Z"
     },
     "FANSI GO|110009": {
       "source": "FANSI GO",
@@ -34,16 +34,7 @@
       "url": "https://go.fansi.me/events/110009",
       "venue_raw": "線上課程 / 線上觀看",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:11.007Z"
-    },
-    "FANSI GO|920001": {
-      "source": "FANSI GO",
-      "raw_id": "920001",
-      "title_raw": "MOB PARTY 26",
-      "url": "https://go.fansi.me/events/920001",
-      "venue_raw": "Red CNX / Fl 3, 12 Huay Kaew Rd, Tambon Chang Phueak, Mueang Chiang Mai District, Chiang Mai",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-11-27T01:45:56.713Z"
+      "checked_at": "2026-12-04T01:46:36.596Z"
     },
     "ibon|40083_202612311800": {
       "source": "ibon",
@@ -52,7 +43,7 @@
       "url": "https://ticket.ibon.com.tw/ActivityInfo/Details/40083",
       "venue_raw": "高雄流行音樂中心 海音館 / ",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:42:47.120Z"
+      "checked_at": "2026-12-04T01:43:06.605Z"
     },
     "iNDIEVOX|26_iv042892b#0": {
       "source": "iNDIEVOX",
@@ -61,7 +52,7 @@
       "url": "https://www.indievox.com/activity/detail/26_iv042892b",
       "venue_raw": "LIVE WAREHOUSE",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:43:58.281Z"
+      "checked_at": "2026-12-04T01:44:12.655Z"
     },
     "iNDIEVOX|26_iv042892b#1": {
       "source": "iNDIEVOX",
@@ -70,7 +61,7 @@
       "url": "https://www.indievox.com/activity/detail/26_iv042892b",
       "venue_raw": "LIVE WAREHOUSE",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:43:58.281Z"
+      "checked_at": "2026-12-04T01:44:12.655Z"
     },
     "KKTIX|1204jazz": {
       "source": "KKTIX",
@@ -189,6 +180,15 @@
       "reason": "outside_taiwan",
       "checked_at": "2026-12-03T01:56:29.462Z"
     },
+    "KKTIX|betweenyouandme-2027": {
+      "source": "KKTIX",
+      "raw_id": "betweenyouandme-2027",
+      "title_raw": "岑寧兒 & 張貝芝 《between you and me…》 小巡演- 香港站",
+      "url": "https://kklivehk.kktix.cc/events/betweenyouandme-2027",
+      "venue_raw": "TIDES / Site 6, The Whampoa, 1 Tak On Street",
+      "reason": "outside_taiwan",
+      "checked_at": "2026-12-04T01:56:15.936Z"
+    },
     "KKTIX|c3a08ed4": {
       "source": "KKTIX",
       "raw_id": "c3a08ed4",
@@ -297,6 +297,15 @@
       "reason": "non_music_noise",
       "checked_at": "2026-12-02T01:56:31.911Z"
     },
+    "KKTIX|guitarislit-hk-2026": {
+      "source": "KKTIX",
+      "raw_id": "guitarislit-hk-2026",
+      "title_raw": "Teddy F x Michael C - GUITAR IS LIT",
+      "url": "https://kklivehk.kktix.cc/events/guitarislit-hk-2026",
+      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
+      "reason": "outside_taiwan",
+      "checked_at": "2026-12-04T01:56:15.935Z"
+    },
     "KKTIX|hvob-hk-2027": {
       "source": "KKTIX",
       "raw_id": "hvob-hk-2027",
@@ -324,6 +333,15 @@
       "reason": "outside_taiwan",
       "checked_at": "2026-12-03T01:56:29.464Z"
     },
+    "KKTIX|levihongkong": {
+      "source": "KKTIX",
+      "raw_id": "levihongkong",
+      "title_raw": "LEVI in Hong Kong",
+      "url": "https://livenationelectronicasia.kktix.cc/events/levihongkong",
+      "venue_raw": "HALO Hong Kong / 33 Wyndham Street, Central",
+      "reason": "outside_taiwan",
+      "checked_at": "2026-12-04T01:56:15.935Z"
+    },
     "KKTIX|mikanakashima-25th": {
       "source": "KKTIX",
       "raw_id": "mikanakashima-25th",
@@ -341,6 +359,15 @@
       "venue_raw": "麥花臣場館 / MacPherson Stadium",
       "reason": "outside_taiwan",
       "checked_at": "2026-12-02T01:56:31.916Z"
+    },
+    "KKTIX|mixcheck-2026": {
+      "source": "KKTIX",
+      "raw_id": "mixcheck-2026",
+      "title_raw": "溫室雜草《MixCheck》專輯發片場 香港站",
+      "url": "https://kklivehk.kktix.cc/events/mixcheck-2026",
+      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
+      "reason": "outside_taiwan",
+      "checked_at": "2026-12-04T01:56:15.935Z"
     },
     "KKTIX|mla-2026": {
       "source": "KKTIX",
@@ -457,25 +484,7 @@
       "url": "https://www.opentix.life/event/2082425418452361217",
       "venue_raw": "國家音樂廳 / 臺北",
       "reason": "classical",
-      "checked_at": "2026-12-03T01:45:27.032Z"
-    },
-    "OPENTIX|2084197567053049856_1795847400000": {
-      "source": "OPENTIX",
-      "raw_id": "2084197567053049856_1795847400000",
-      "title_raw": "拾光－2026天狼星口琴樂團音樂會",
-      "url": "https://www.opentix.life/event/2084197567053049856",
-      "venue_raw": "國家兩廳院演奏廳 / 臺北",
-      "reason": "classical",
-      "checked_at": "2026-11-27T01:45:34.413Z"
-    },
-    "OPENTIX|2084197567053049856_1795865400000": {
-      "source": "OPENTIX",
-      "raw_id": "2084197567053049856_1795865400000",
-      "title_raw": "拾光－2026天狼星口琴樂團音樂會",
-      "url": "https://www.opentix.life/event/2084197567053049856",
-      "venue_raw": "國家兩廳院演奏廳 / 臺北",
-      "reason": "classical",
-      "checked_at": "2026-11-27T01:45:34.413Z"
+      "checked_at": "2026-12-04T01:45:37.125Z"
     },
     "OPENTIX|2096198561125683201_1796815800000": {
       "source": "OPENTIX",
@@ -484,7 +493,7 @@
       "url": "https://www.opentix.life/event/2096198561125683201",
       "venue_raw": "國家兩廳院演奏廳 / 臺北",
       "reason": "classical",
-      "checked_at": "2026-12-03T01:45:27.035Z"
+      "checked_at": "2026-12-04T01:45:37.148Z"
     },
     "OPENTIX|2099373541972262913_1797161400000": {
       "source": "OPENTIX",
@@ -493,7 +502,7 @@
       "url": "https://www.opentix.life/event/2099373541972262913",
       "venue_raw": "誠品表演廳 / 臺北",
       "reason": "classical",
-      "checked_at": "2026-12-03T01:45:27.033Z"
+      "checked_at": "2026-12-04T01:45:37.126Z"
     },
     "OPENTIX|2100491251944562689_1797420600000": {
       "source": "OPENTIX",
@@ -502,16 +511,7 @@
       "url": "https://www.opentix.life/event/2100491251944562689",
       "venue_raw": "國家音樂廳 / 臺北",
       "reason": "classical",
-      "checked_at": "2026-12-03T01:45:27.035Z"
-    },
-    "OPENTIX|2107728569117466625_1795779000000": {
-      "source": "OPENTIX",
-      "raw_id": "2107728569117466625_1795779000000",
-      "title_raw": "與世界連結——夢想啟程，跨越世代，共鳴未來",
-      "url": "https://www.opentix.life/event/2107728569117466625",
-      "venue_raw": "台北生技園區多功能廳 / 臺北",
-      "reason": "classical",
-      "checked_at": "2026-11-27T01:45:34.419Z"
+      "checked_at": "2026-12-04T01:45:37.148Z"
     },
     "OPENTIX|2115984324553142273_1798196400000": {
       "source": "OPENTIX",
@@ -520,7 +520,7 @@
       "url": "https://www.opentix.life/event/2115984324553142273",
       "venue_raw": "功學社音樂廳 / 新北",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:45:27.029Z"
+      "checked_at": "2026-12-04T01:45:37.122Z"
     },
     "OPENTIX|2116103638126772225_1799494200000": {
       "source": "OPENTIX",
@@ -529,7 +529,7 @@
       "url": "https://www.opentix.life/event/2116103638126772225",
       "venue_raw": "禾禾文化空間 / 臺北",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:45:27.034Z"
+      "checked_at": "2026-12-04T01:45:37.132Z"
     },
     "OPENTIX|2116108060006703105_1799564400000": {
       "source": "OPENTIX",
@@ -538,7 +538,7 @@
       "url": "https://www.opentix.life/event/2116108060006703105",
       "venue_raw": "禾禾文化空間 / 臺北",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:45:27.034Z"
+      "checked_at": "2026-12-04T01:45:37.147Z"
     },
     "Ticket Plus|14b8fa508474e0afd8f0f29ec01f5990_26f68ede8bb53d70ee09dca603468a46": {
       "source": "Ticket Plus",
@@ -547,7 +547,7 @@
       "url": "https://ticketplus.com.tw/activity/14b8fa508474e0afd8f0f29ec01f5990",
       "venue_raw": "台南 / 台南市新營區中山路56之3號1樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:50.939Z"
+      "checked_at": "2026-12-04T01:45:10.126Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_34232cbd446f58f16eaab9551718dca6": {
       "source": "Ticket Plus",
@@ -556,7 +556,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.196Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_38756c42e19fb8d457eebdbdc5985907": {
       "source": "Ticket Plus",
@@ -565,7 +565,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "台南 / 台南市永康區中華路144-1號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.065Z"
+      "checked_at": "2026-12-04T01:45:10.203Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_79f767ab15ec1309dbcd532939df57f7": {
       "source": "Ticket Plus",
@@ -574,7 +574,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "新竹 / 新竹市東區光復路一段270號B1(KGYM 2.0)",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.198Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_7ae03188c369a75d8c948f50975f0bf7": {
       "source": "Ticket Plus",
@@ -583,7 +583,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.202Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_9f82ed093a52bf7fb467552e18f0e2a8": {
       "source": "Ticket Plus",
@@ -592,7 +592,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "台南 / 台南市永康區中華路144-1號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.198Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_a038e250121f05d441726a2fb38331f4": {
       "source": "Ticket Plus",
@@ -601,7 +601,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "新竹 / 新竹市東區光復路一段270號B1(KGYM 2.0)",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.197Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_a3ec5646dae1792cf5cab451a34f95ec": {
       "source": "Ticket Plus",
@@ -610,7 +610,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "台中 / 台中市北屯區文心路四段936號2樓或3樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.194Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_a9e7e2edce28bce6334c78d372690b29": {
       "source": "Ticket Plus",
@@ -619,7 +619,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "台南 / 台南市永康區中華路144-1號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.202Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_aafea9fe1483296ded8b2ce6228523a1": {
       "source": "Ticket Plus",
@@ -628,7 +628,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "台中 / 台中市北屯區文心路四段936號2樓或3樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.201Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_ab4cbe2713d4d1d8060c852c3a9a9b09": {
       "source": "Ticket Plus",
@@ -637,7 +637,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "台中 / 台中市北屯區文心路四段936號2樓或3樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.202Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_d056e1cc74f1be3188f5efb07a809586": {
       "source": "Ticket Plus",
@@ -646,7 +646,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "新竹 / 新竹市東區光復路一段270號B1(KGYM 2.0)",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.063Z"
+      "checked_at": "2026-12-04T01:45:10.203Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_efbf4f80c35d9b2a58e3744bb4e1f30a": {
       "source": "Ticket Plus",
@@ -655,7 +655,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.063Z"
+      "checked_at": "2026-12-04T01:45:10.203Z"
     },
     "Ticket Plus|289cca77e9b6c78c14d295bce9a6221b_f63e04144b43647a52fae2b14eb36ff8": {
       "source": "Ticket Plus",
@@ -664,7 +664,7 @@
       "url": "https://ticketplus.com.tw/activity/289cca77e9b6c78c14d295bce9a6221b",
       "venue_raw": "台南 / 台南市永康區中華路144-1號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.192Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_012a16ec10f645aa9ece36c4e6aa4db6": {
       "source": "Ticket Plus",
@@ -673,7 +673,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台南 / 台南市永康區成功里中華路144-1號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.051Z"
+      "checked_at": "2026-12-04T01:45:10.169Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_09dd6f27ba88b09bda75ece546ead670": {
       "source": "Ticket Plus",
@@ -682,7 +682,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "新竹 / 新竹市東區關東里光復路一段270號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.050Z"
+      "checked_at": "2026-12-04T01:45:10.168Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_09fe2aab7126e6190cff755edd4e172b": {
       "source": "Ticket Plus",
@@ -691,7 +691,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台南 / 台南市永康區成功里中華路144-1號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.051Z"
+      "checked_at": "2026-12-04T01:45:10.169Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_24558710db4ddb08fbb56ee8281d99f6": {
       "source": "Ticket Plus",
@@ -700,7 +700,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": " 台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.048Z"
+      "checked_at": "2026-12-04T01:45:10.165Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_4cbe85f5d2c3b7622190990069e86ab7": {
       "source": "Ticket Plus",
@@ -709,7 +709,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.168Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_5a637a29a3f0c4b74a185dc944e5a5db": {
       "source": "Ticket Plus",
@@ -718,7 +718,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台中 / 台中市北屯區文心路四段936號2樓、3樓、4樓、5樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.168Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_6eeaa1747c28d4a056e44efad4317f33": {
       "source": "Ticket Plus",
@@ -727,7 +727,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台南 / 台南市永康區成功里中華路144-1號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.168Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_84c463d9886c8c0ecf48ecc2d5ad5edd": {
       "source": "Ticket Plus",
@@ -745,7 +745,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台中 / 台中市北屯區文心路四段936號2樓、3樓、4樓、5樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.165Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_8a4500ff08633c9c76035c795443f033": {
       "source": "Ticket Plus",
@@ -754,7 +754,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.165Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_91a8cbeca3ae8f88bd0280f9c4050f1a": {
       "source": "Ticket Plus",
@@ -763,7 +763,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "新竹 / 新竹市東區關東里光復路一段270號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.168Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_a0e7e0118b0de289f85c7ebbebb57ab0": {
       "source": "Ticket Plus",
@@ -772,7 +772,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.166Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_a1b5b988cb9a33dcc66b0517a22dfb7f": {
       "source": "Ticket Plus",
@@ -781,7 +781,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台中 / 台中市北屯區文心路四段936號2樓、3樓、4樓、5樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.051Z"
+      "checked_at": "2026-12-04T01:45:10.169Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_adb7c5d306ce11b320581709bcdb3d14": {
       "source": "Ticket Plus",
@@ -790,7 +790,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台南 / 台南市永康區成功里中華路144-1號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.165Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_baa628a36c8c65ab653857f78851593e": {
       "source": "Ticket Plus",
@@ -799,7 +799,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台南 / 台南市永康區成功里中華路144-1號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.168Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_c2388b23de4bac6456ee2343cd713e44": {
       "source": "Ticket Plus",
@@ -808,7 +808,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.168Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_c4b50da5e5f92c20f8be36a626fc3646": {
       "source": "Ticket Plus",
@@ -817,7 +817,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "新竹 / 新竹市東區關東里光復路一段270號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.048Z"
+      "checked_at": "2026-12-04T01:45:10.165Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_cb50cc3f8bed7869c50494c78b420a1c": {
       "source": "Ticket Plus",
@@ -826,7 +826,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台南 / 台南市永康區成功里中華路144-1號B1",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.048Z"
+      "checked_at": "2026-12-04T01:45:10.165Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_fb7447645d7efcaad928f1659c1a8d67": {
       "source": "Ticket Plus",
@@ -835,7 +835,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.049Z"
+      "checked_at": "2026-12-04T01:45:10.168Z"
     },
     "Ticket Plus|42d9f66ae7f509122ba00a1b45548346_fbdafcfb6cbcfb1ce2bdbea9e8b6bd00": {
       "source": "Ticket Plus",
@@ -844,7 +844,7 @@
       "url": "https://ticketplus.com.tw/activity/42d9f66ae7f509122ba00a1b45548346",
       "venue_raw": "台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.051Z"
+      "checked_at": "2026-12-04T01:45:10.169Z"
     },
     "Ticket Plus|aed80ffbe5435bbb1a98898fb288e6c8_89cc9e916a92b7e4af9673fd4b960fde": {
       "source": "Ticket Plus",
@@ -853,7 +853,7 @@
       "url": "https://ticketplus.com.tw/activity/aed80ffbe5435bbb1a98898fb288e6c8",
       "venue_raw": "台北科技大學 學生活動中心 / 106臺北市大安區八德路二段10巷41號",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.062Z"
+      "checked_at": "2026-12-04T01:45:10.189Z"
     },
     "Ticket Plus|b56ed831d1337d59c4467fce8400085b_13816052e46fafaee1bba23183ca711f": {
       "source": "Ticket Plus",
@@ -862,7 +862,7 @@
       "url": "https://ticketplus.com.tw/activity/b56ed831d1337d59c4467fce8400085b",
       "venue_raw": "華山1914文化創意業園區西一館 / 台北市中正區八德路一段一號",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.058Z"
+      "checked_at": "2026-12-04T01:45:10.179Z"
     },
     "Ticket Plus|b56ed831d1337d59c4467fce8400085b_628ed6f6aec1f2a36bb130f2480cf7fa": {
       "source": "Ticket Plus",
@@ -871,7 +871,7 @@
       "url": "https://ticketplus.com.tw/activity/b56ed831d1337d59c4467fce8400085b",
       "venue_raw": "華山1914文化創意業園區西一館 / 台北市中正區八德路一段一號",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.053Z"
+      "checked_at": "2026-12-04T01:45:10.178Z"
     },
     "Ticket Plus|c7328d186b83da82e24f71132d24726c_3d9ffe0a74c559b7c6c42bb81b6fad3b": {
       "source": "Ticket Plus",
@@ -880,7 +880,7 @@
       "url": "https://ticketplus.com.tw/activity/c7328d186b83da82e24f71132d24726c",
       "venue_raw": "光點華山電影館A Two廳 / 台北市中正區八德路一段1號",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:50.947Z"
+      "checked_at": "2026-12-04T01:45:10.130Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_0b7d9dd960ba2af6f7056af449f710f3": {
       "source": "Ticket Plus",
@@ -889,7 +889,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.163Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_19ebd746b1f4707d7999ae57784329df": {
       "source": "Ticket Plus",
@@ -898,7 +898,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.163Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_4ba778af1662b56f4f3700725f061e15": {
       "source": "Ticket Plus",
@@ -907,7 +907,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.155Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_721c5ed644acc6c81ce47c2b898a384a": {
       "source": "Ticket Plus",
@@ -916,7 +916,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.157Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_77247df58b65c0945698a215493d3f22": {
       "source": "Ticket Plus",
@@ -925,7 +925,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.152Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_7b3f15a2f349507890b6cdbc8098c15a": {
       "source": "Ticket Plus",
@@ -934,7 +934,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.163Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_7d8d8afa4993a954ae252cda88c6f261": {
       "source": "Ticket Plus",
@@ -943,7 +943,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.155Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_866e66d034f713d6a025f8df63eaf093": {
       "source": "Ticket Plus",
@@ -952,7 +952,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.151Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_8cceb7b0256ff0cb05f49dfefd656501": {
       "source": "Ticket Plus",
@@ -961,7 +961,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.162Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_982b1ac5e1cbc143bef2160fd9c21f48": {
       "source": "Ticket Plus",
@@ -970,7 +970,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.155Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_adcd7fbb37159d24dd7486cfb3e6b66f": {
       "source": "Ticket Plus",
@@ -979,7 +979,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.160Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_be98c1527f833f7ac7af424c44181552": {
       "source": "Ticket Plus",
@@ -988,7 +988,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.162Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_bffd3b7e2a46c220a41c324ca4889a53": {
       "source": "Ticket Plus",
@@ -997,7 +997,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.162Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_ce78cf84cf1cb426592c399b05b32dda": {
       "source": "Ticket Plus",
@@ -1006,7 +1006,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.162Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_cf3f96888b355b2f93c7def8573df30e": {
       "source": "Ticket Plus",
@@ -1015,7 +1015,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.162Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_d7b9e0f1afc26b5390c0e43a0915840f": {
       "source": "Ticket Plus",
@@ -1024,7 +1024,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.162Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_e268b409b1dbd43e28629983451739f4": {
       "source": "Ticket Plus",
@@ -1033,7 +1033,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.163Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_eb8fcbe5c896cfadff991f2c95e025b3": {
       "source": "Ticket Plus",
@@ -1042,7 +1042,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.164Z"
     },
     "Ticket Plus|e1e5e65dada0087b861874b5bbdfa292_eef920fd9e359099f2a1741a7cb7ef7d": {
       "source": "Ticket Plus",
@@ -1051,7 +1051,7 @@
       "url": "https://ticketplus.com.tw/activity/e1e5e65dada0087b861874b5bbdfa292",
       "venue_raw": "HANA SPACE 花樣展演空間 / 臺北市中正區仁愛路一段17號10樓",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.007Z"
+      "checked_at": "2026-12-04T01:45:10.161Z"
     },
     "Ticket Plus|e4cd0cf639ebe6488c75528d97694602_1342bcceedf821474fbe97a9de676b8d": {
       "source": "Ticket Plus",
@@ -1060,7 +1060,7 @@
       "url": "https://ticketplus.com.tw/activity/e4cd0cf639ebe6488c75528d97694602",
       "venue_raw": "空軍三重一村新北市眷村文化園區 / 241新北市三重區光輝里正義南路86巷9號",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:51.061Z"
+      "checked_at": "2026-12-04T01:45:10.188Z"
     },
     "Ticket Plus|ec532c67ae4ef37caf7beff1c3bae8e3_7a86c3dd252bb1908a4879cdbeea6fbf": {
       "source": "Ticket Plus",
@@ -1069,7 +1069,7 @@
       "url": "https://ticketplus.com.tw/activity/ec532c67ae4ef37caf7beff1c3bae8e3",
       "venue_raw": "華視大樓 / 台北市大安區光復南路116巷7號",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:50.941Z"
+      "checked_at": "2026-12-04T01:45:10.129Z"
     },
     "Ticket Plus|ec532c67ae4ef37caf7beff1c3bae8e3_dcde510f949e0e32c54f2eb2fe62ce7f": {
       "source": "Ticket Plus",
@@ -1078,7 +1078,7 @@
       "url": "https://ticketplus.com.tw/activity/ec532c67ae4ef37caf7beff1c3bae8e3",
       "venue_raw": "華視大樓 / 台北市大安區光復南路116巷7號",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:50.942Z"
+      "checked_at": "2026-12-04T01:45:10.130Z"
     },
     "Ticket Plus|ec532c67ae4ef37caf7beff1c3bae8e3_ee7e149b100b67e4d9a2def595e64a85": {
       "source": "Ticket Plus",
@@ -1087,7 +1087,7 @@
       "url": "https://ticketplus.com.tw/activity/ec532c67ae4ef37caf7beff1c3bae8e3",
       "venue_raw": "華視大樓 / 台北市大安區光復南路116巷7號",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:50.941Z"
+      "checked_at": "2026-12-04T01:45:10.129Z"
     },
     "Ticket Plus|ec532c67ae4ef37caf7beff1c3bae8e3_fbc3b060e9a758d6d92b929249fa1a10": {
       "source": "Ticket Plus",
@@ -1096,7 +1096,7 @@
       "url": "https://ticketplus.com.tw/activity/ec532c67ae4ef37caf7beff1c3bae8e3",
       "venue_raw": "華視大樓 / 台北市大安區光復南路116巷7號",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:44:50.942Z"
+      "checked_at": "2026-12-04T01:45:10.130Z"
     },
     "年代|P1J0YDF5_202701171400": {
       "source": "年代",
@@ -1114,7 +1114,7 @@
       "url": "https://tixcraft.com/activity/detail/26_busaaakh",
       "venue_raw": "【返鄉專車】指定搭車點",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.491Z"
+      "checked_at": "2026-12-04T01:46:49.326Z"
     },
     "拓元|26_busaaakh#1": {
       "source": "拓元",
@@ -1123,7 +1123,7 @@
       "url": "https://tixcraft.com/activity/detail/26_busaaakh",
       "venue_raw": "【返鄉專車】指定搭車點",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.493Z"
+      "checked_at": "2026-12-04T01:46:49.328Z"
     },
     "拓元|26_busashin": {
       "source": "拓元",
@@ -1132,7 +1132,7 @@
       "url": "https://tixcraft.com/activity/detail/26_busashin",
       "venue_raw": "【返鄉專車】指定搭車點",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.491Z"
+      "checked_at": "2026-12-04T01:46:49.326Z"
     },
     "拓元|26_busffdome": {
       "source": "拓元",
@@ -1143,24 +1143,6 @@
       "reason": "non_music_noise",
       "checked_at": "2026-12-02T01:47:10.251Z"
     },
-    "拓元|26_busffdome#0": {
-      "source": "拓元",
-      "raw_id": "26_busffdome#0",
-      "title_raw": "【歌迷返鄉專車】x F FOREVER恆星之城 臺北大巨蛋演唱會",
-      "url": "https://tixcraft.com/activity/detail/26_busffdome",
-      "venue_raw": "【返鄉專車】指定搭車點",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-27T01:47:10.558Z"
-    },
-    "拓元|26_busffdome#1": {
-      "source": "拓元",
-      "raw_id": "26_busffdome#1",
-      "title_raw": "【歌迷返鄉專車】x F FOREVER恆星之城 臺北大巨蛋演唱會",
-      "url": "https://tixcraft.com/activity/detail/26_busffdome",
-      "venue_raw": "【返鄉專車】指定搭車點",
-      "reason": "non_music_noise",
-      "checked_at": "2026-11-27T01:47:10.559Z"
-    },
     "拓元|26_busskztp": {
       "source": "拓元",
       "raw_id": "26_busskztp",
@@ -1168,7 +1150,7 @@
       "url": "https://tixcraft.com/activity/detail/26_busskztp",
       "venue_raw": "【返鄉專車】指定搭車點",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.491Z"
+      "checked_at": "2026-12-04T01:46:49.326Z"
     },
     "拓元|26_lioneers_p": {
       "source": "拓元",
@@ -1186,7 +1168,7 @@
       "url": "https://tixcraft.com/activity/detail/26_lioneers",
       "venue_raw": "新竹縣體育館",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.491Z"
+      "checked_at": "2026-12-04T01:46:49.326Z"
     },
     "拓元|26_lioneers#1": {
       "source": "拓元",
@@ -1195,7 +1177,7 @@
       "url": "https://tixcraft.com/activity/detail/26_lioneers",
       "venue_raw": "新竹縣體育館",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.493Z"
+      "checked_at": "2026-12-04T01:46:49.328Z"
     },
     "拓元|26_lioneers#2": {
       "source": "拓元",
@@ -1204,7 +1186,7 @@
       "url": "https://tixcraft.com/activity/detail/26_lioneers",
       "venue_raw": "新竹縣體育館",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.493Z"
+      "checked_at": "2026-12-04T01:46:49.328Z"
     },
     "拓元|26_lioneers#3": {
       "source": "拓元",
@@ -1213,7 +1195,7 @@
       "url": "https://tixcraft.com/activity/detail/26_lioneers",
       "venue_raw": "新竹縣體育館",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.493Z"
+      "checked_at": "2026-12-04T01:46:49.328Z"
     },
     "拓元|26_lioneers#4": {
       "source": "拓元",
@@ -1222,7 +1204,7 @@
       "url": "https://tixcraft.com/activity/detail/26_lioneers",
       "venue_raw": "新竹縣體育館",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.493Z"
+      "checked_at": "2026-12-04T01:46:49.328Z"
     },
     "拓元|26_lioneers#5": {
       "source": "拓元",
@@ -1231,7 +1213,7 @@
       "url": "https://tixcraft.com/activity/detail/26_lioneers",
       "venue_raw": "新竹縣體育館",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.493Z"
+      "checked_at": "2026-12-04T01:46:49.328Z"
     },
     "拓元|26_lioneers#6": {
       "source": "拓元",
@@ -1240,7 +1222,7 @@
       "url": "https://tixcraft.com/activity/detail/26_lioneers",
       "venue_raw": "新竹縣體育館",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-03T01:46:23.493Z"
+      "checked_at": "2026-12-04T01:46:49.328Z"
     }
   }
 }
