@@ -3668,3 +3668,7 @@
 - canonical: 王若琳
   aliases: []
   tags_origin_default: 本地
+# 2026-12-04 Max 裁定：Frieren（日本動畫原作，影音音樂會以原作為品牌）→ 日本。
+- canonical: Frieren
+  aliases: []
+  tags_origin_default: 日本

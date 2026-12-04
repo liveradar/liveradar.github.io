@@ -30632,8 +30632,12 @@
     },
     {
       "title_raw": "Frieren：Beyond Journey’s End Film Concert",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Frieren"
+      ],
+      "lineup": [
+        "Frieren"
+      ],
       "is_festival": false,
       "venue": "衛武營 歌劇院",
       "city": "高雄",
@@ -30646,7 +30650,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "日本"
+      ],
       "is_lottery": false,
       "ticket_url": "https://ticket.ibon.com.tw/ActivityInfo/Details/40089",
       "sources": [
@@ -30657,7 +30663,7 @@
         }
       ],
       "first_seen_at": "2026-12-04T01:43:06.605Z",
-      "updated_at": "2026-12-04T01:58:05.301Z",
+      "updated_at": "2026-12-04T04:29:38.899Z",
       "id": "f0905fb237849f94",
       "merged_ids": [
         "f0905fb237849f94"
