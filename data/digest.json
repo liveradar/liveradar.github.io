@@ -1,50 +1,47 @@
 {
-  "generated_at": "2026-12-04T01:56:15.954Z",
+  "generated_at": "2026-12-07T01:53:28.800Z",
   "added_ids": [
-    "f6a03040f703fed4",
-    "fe7ba0a8380ad16c",
-    "17cb78ce67270427",
-    "69fbabdb3ef823f3",
-    "a2e0002a0ae2bf23",
-    "426c808c1a0a4e69",
-    "8f4e8f8cb00d2c0e",
-    "af9f73dce3c224a0",
-    "e078bbf1026f8766",
-    "3bd53d913d3c221b",
-    "5c266d2364855122",
-    "f0905fb237849f94"
+    "9e8997709bd2411d",
+    "99a7388e2540916b",
+    "4fbe7f4245bd8529",
+    "7e8090cae8c8997f",
+    "48732d2e9666b93c",
+    "dc34a8253c23a72b",
+    "eb7e91122a6eea84",
+    "5831f5b0188fb866",
+    "c463521e625bd3b1",
+    "e166afbbd15e23b7",
+    "7a2472476419e550",
+    "33e371c7b942c6e3",
+    "4cf7e500a8f9eaa9",
+    "865e2c1178f75953",
+    "a22d8f4cc216f959",
+    "c5f379e08340afc4",
+    "97926c4eebae3ac6",
+    "6f8d8e8b52adf29f",
+    "77bd8435e60ee5b0",
+    "1bdea6f5e41e710e",
+    "2b03f79387ab1993",
+    "04acdd50e62fa3df"
   ],
   "updated": [
     {
-      "id": "830e618ffdd96f95",
-      "fields": [
-        "status",
-        "price_min"
-      ]
-    },
-    {
-      "id": "558021b4722fbf7e",
-      "fields": [
-        "price_min"
-      ]
-    },
-    {
-      "id": "91bbe1f689dcaa4e",
+      "id": "8524f51e1ff54e0f",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "2bb5a4b22108c27f",
+      "id": "af4b7b386da74dd5",
       "fields": [
         "status",
-        "price_min",
-        "price_max"
+        "on_sale_at"
       ]
     },
     {
-      "id": "c840a186725805a0",
+      "id": "c4980bda1454a9c9",
       "fields": [
+        "status",
         "price_max"
       ]
     },
@@ -56,92 +53,94 @@
       ]
     },
     {
-      "id": "9e672d01d19e8cc8",
+      "id": "9160982d76258f2c",
       "fields": [
-        "status"
+        "status",
+        "on_sale_at"
       ]
     },
     {
-      "id": "e2a53207b5ad122b",
+      "id": "07356d7c6a17bb64",
       "fields": [
-        "status"
+        "status",
+        "on_sale_at"
       ]
     },
     {
-      "id": "2f3c6a031b6385dc",
+      "id": "8f4e8f8cb00d2c0e",
       "fields": [
-        "status"
+        "status",
+        "on_sale_at"
       ]
     },
     {
-      "id": "a8b18bbdf7b530c5",
+      "id": "3d735c8190451568",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "77841b852c18b12b",
       "fields": [
         "status",
         "price_min",
-        "price_max"
-      ]
-    },
-    {
-      "id": "fda97c17cd06194e",
-      "fields": [
-        "status",
+        "price_max",
         "on_sale_at"
       ]
     },
     {
-      "id": "4b73260ce4afb93c",
+      "id": "0845cd16ce4739a1",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "f37fe8c1765c08f3",
-      "fields": [
-        "status",
-        "on_sale_at"
-      ]
-    },
-    {
-      "id": "687fcddfd833f862",
-      "fields": [
-        "status",
-        "on_sale_at"
-      ]
-    },
-    {
-      "id": "1d0d0f35e30b1e05",
-      "fields": [
-        "status",
-        "on_sale_at"
-      ]
-    },
-    {
-      "id": "37e08123236cabc8",
+      "id": "d1397491316c9935",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "d1f92459a34ece8a",
+      "id": "f9e072399a79edd8",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "1c87e7909df17b37",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "1952cf3a81d851a1",
+      "id": "f3039f6bc2b1ba6e",
       "fields": [
         "status",
         "on_sale_at"
       ]
     },
     {
-      "id": "e5dfa465ff0b2afd",
+      "id": "d0524a05acdf3baf",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "c4004d25332b9283",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "34d83b8110b525c7",
+      "fields": [
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "6cd9717ae25caa77",
+      "fields": [
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "43333a0e9f8e2643",
       "fields": [
         "status",
         "on_sale_at"
@@ -155,9 +154,88 @@
       ]
     },
     {
-      "id": "45923924972dae8f",
+      "id": "5c266d2364855122",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "204d7aa3bf2bb022-day",
       "fields": [
         "status"
+      ]
+    },
+    {
+      "id": "204d7aa3bf2bb022-evening",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "c0adcc22967c33b2",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "b2b676eb6483277b",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "02a15eced15ce088",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "16d254c539908e66-day",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "16d254c539908e66-evening",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "610b04c68d75c0b7",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "1c0369bc2c419aad",
+      "fields": [
+        "price_max"
+      ]
+    },
+    {
+      "id": "bfb87cf85bf24765",
+      "fields": [
+        "price_min",
+        "price_max"
+      ]
+    },
+    {
+      "id": "87a567b0115f6a3c",
+      "fields": [
+        "price_max"
+      ]
+    },
+    {
+      "id": "cb94a1af8498fcdb",
+      "fields": [
+        "price_min"
       ]
     }
   ]

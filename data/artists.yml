@@ -1847,7 +1847,7 @@
   aliases: []
   tags_origin_default: 日本  # 票券頁標題自述「日本」＋古典吉他五重奏團名 Twinkle；OPENTIX event/2070397407542661121 (標題本身已標明國籍，未另發 WebSearch)
 - canonical: 早稻田爵士大樂團
-  aliases: []
+  aliases: ["早稻田大學爵士大樂隊"]
   tags_origin_default: 日本  # 日本早稻田大學爵士大樂團訪臺巡迴；OPENTIX event/2096906468333096960，標題本身已標明「日本早稻田」(未另發 WebSearch)
 - canonical: Marie Louise
   aliases: []
@@ -3672,3 +3672,27 @@
 - canonical: Frieren
   aliases: []
   tags_origin_default: 日本
+# 2026-12-07 排程查證（WebSearch：ototoy／PIA 日本音樂媒體報導 kanekoayano 為日本單身創作歌手金子綾乃的樂團，2025 年出道專輯《石の糸》、2026 日本武道館公演）→ 日本。
+- canonical: kanekoayano
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-07 排程查證（WebSearch：Irish singer-songwriter Damien Rice 25th Anniversary 'O' tour 報導，Bandwagon／Korea Khan 報導；巡演名稱與票券頁「Damien Rice 'O' 25th Anniversary tour」吻合）→ 歐美。
+- canonical: Damien Rice
+  aliases: []
+  tags_origin_default: 歐美
+# 2026-12-07 排程查證（WebSearch：Marie Claire 台灣報導 2027 J.Y. PARK CONCERT〈WET〉IN TAIPEI，巡演與票務吻合；韓媒 Khan 報導「Park Jin-young」，JYP 創辦人本人）→ 韓國。
+- canonical: J.Y. Park
+  aliases: ["J.Y. PARK"]
+  tags_origin_default: 韓國
+# 2026-12-07 排程查證（未另發 WebSearch：五月天為台灣搖滾樂團，本檔阿信條目已記載其台灣背景；票券頁標題「五月天 5525 昨日重現」）→ 本地。
+- canonical: 五月天
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-07 排程查證（WebSearch：國家兩廳院典藏紀錄「羅妍婷六重奏《海拔之上》」，羅妍婷為台灣爵士歌手兼鋼琴手，於台灣 NTCH 夏日爵士演出；票券頁標題「羅妍婷《Tumbleweed from nowhere》專場」）→ 本地。Tumbleweed 專場本身未在搜尋結果中找到，僅依演出者身分判斷。
+- canonical: 羅妍婷
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-07 排程查證（WebSearch：黃小琥 2025 世界巡迴台北／高雄／台中演唱會報導，n.yam、TVBS；台灣流行歌手）→ 本地。2027 巡迴本身未在搜尋結果中找到，依演出者身分判斷。
+- canonical: 黃小琥
+  aliases: []
+  tags_origin_default: 本地

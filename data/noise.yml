@@ -182,6 +182,8 @@ noise_keywords:
   - "test1126_2"
   # 2026-11-20: 「尋找梵谷：SVR實境探索之旅」沉浸式展覽，不是演出（KKTIX kklivetw，華山西五館）
   - "尋找梵谷"
+  # 2026-12-07: Mr.Children 巡演的官方週邊商品預購（Ticket Plus 預售商品，不是演出；grep 確認只命中此筆）
+  - "官方週邊商品預購"
   # 2026-11-18 Max 指定為假資料（抽籤演唱會佔位項目，無真實演出者），排除
   - "2026抽籤演唱會"
   # 2026-10-28 daily-run batch, each checked against data/events.json to confirm a single hit:

@@ -1,10 +1,74 @@
 {
   "items": [
     {
-      "raw_id": "26_iv043289c",
-      "title_raw": "12.6 (Sun.) 什麼！這個星球禁止迴旋踢",
-      "url": "https://www.indievox.com/activity/detail/26_iv043289c",
+      "raw_id": "lidsfw",
+      "title_raw": "12.11 BCCO ASIA TOUR 2026 — TAIPEI",
+      "url": "https://lafin.kktix.cc/events/lidsfw",
+      "source": "KKTIX",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "27_iv0433786",
+      "title_raw": "2027 熱NOW忘年會-台北場",
+      "url": "https://www.indievox.com/activity/detail/27_iv0433786",
       "source": "iNDIEVOX",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "440045",
+      "title_raw": "HELENE「1996 化繭成蝶」演唱會",
+      "url": "https://go.fansi.me/events/440045",
+      "source": "FANSI GO",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "dd1e5e0bf401d155fafe287ff3d06b7e_08ff5b8fe8d256daa59a3993b09f6c53",
+      "title_raw": "【5/28晚上場】澳洲雷霆猛男秀 2027亞洲巡演 ~ 台灣台南站",
+      "url": "https://ticketplus.com.tw/activity/dd1e5e0bf401d155fafe287ff3d06b7e",
+      "source": "Ticket Plus",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "dd1e5e0bf401d155fafe287ff3d06b7e_97f05c70d422664cdb632efb22d8ecf3",
+      "title_raw": "【5/29下午場】澳洲雷霆猛男秀 2027亞洲巡演 ~ 台灣台南站",
+      "url": "https://ticketplus.com.tw/activity/dd1e5e0bf401d155fafe287ff3d06b7e",
+      "source": "Ticket Plus",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "dd1e5e0bf401d155fafe287ff3d06b7e_642bf5bb41ec18b28ea08aab5141e006",
+      "title_raw": "【5/29晚上場】澳洲雷霆猛男秀 2027亞洲巡演 ~ 台灣台南站",
+      "url": "https://ticketplus.com.tw/activity/dd1e5e0bf401d155fafe287ff3d06b7e",
+      "source": "Ticket Plus",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "dd1e5e0bf401d155fafe287ff3d06b7e_e5684cca8745569a34e39bec43908136",
+      "title_raw": "【5/30下午場】澳洲雷霆猛男秀 2027亞洲巡演 ~ 台灣台南站",
+      "url": "https://ticketplus.com.tw/activity/dd1e5e0bf401d155fafe287ff3d06b7e",
+      "source": "Ticket Plus",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "dd1e5e0bf401d155fafe287ff3d06b7e_0fa0444944070f18ffc0856707b7b349",
+      "title_raw": "【5/30晚上場】澳洲雷霆猛男秀 2027亞洲巡演 ~ 台灣台南站",
+      "url": "https://ticketplus.com.tw/activity/dd1e5e0bf401d155fafe287ff3d06b7e",
+      "source": "Ticket Plus",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "80c2ad9e-39d2-48f0-9115-87eacef715e8_202612232100",
+      "title_raw": "台北藍調 週三特演 唐寧╳陳昱潔 二重奏 | Roadtrip Playlist",
+      "url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-san-te-yan-tang-ning-chen-yu-jie-er-zhong-zou",
+      "source": "Blue Note Taipei",
       "reason": "artist_unrecognized",
       "detail": null
     }
