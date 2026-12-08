@@ -3696,3 +3696,18 @@
 - canonical: 黃小琥
   aliases: []
   tags_origin_default: 本地
+# 2026-12-07 Max 貼上票券頁內容（KKTIX lidsfw「12.11 BCCO ASIA TOUR 2026 — TAIPEI」，La Fin Taipei）：BCCO 為 2019 年起從柏林出發的地下電子音樂派對／廠牌；本場為多位音樂人同台（Viktoria Spielmann、Filtrack、Gracie、Quadcore、Milkii、M. Tone、Ewan、BCXUAN），陣容非單一國家 → 依派對規則登記品牌名 → 本地。品牌發源於柏林，若要歸歐美請更正（需 Max 確認）。
+- canonical: BCCO
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-07 Max 貼上票券頁介紹（FANSI GO 440045「HELENE「1996 化繭成蝶」演唱會」）：本名魏珍，台大畢業、律師兼音樂人，自述「站上馬來西亞的舞台」。來源地依主辦頁自述的台灣學歷與本地活動判斷 → 本地（馬來西亞演出經歷是否改變判斷，需 Max 確認）。
+- canonical: HELENE
+  aliases: ["魏珍"]
+  tags_origin_default: 本地
+# 2026-12-07 Max 貼上背景整理（引用 Blue Note 票券頁與 jazznode、FB 報導）：唐寧為鋼琴手，美國 Berklee 畢業後返台，長期活躍於台灣爵士圈與 Blue Note Taipei，並從事教學 → 本地；陳昱潔（Amy／Yu-Chieh Chen）為吉他手，活躍於台北爵士俱樂部 → 本地。票券頁標題「唐寧╳陳昱潔 二重奏」兩人同台。
+- canonical: 唐寧
+  aliases: ["Tang Ning"]
+  tags_origin_default: 本地
+- canonical: 陳昱潔
+  aliases: ["Yu-Chieh Chen"]
+  tags_origin_default: 本地

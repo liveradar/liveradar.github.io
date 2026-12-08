@@ -17580,8 +17580,12 @@
     },
     {
       "title_raw": "12.11 BCCO ASIA TOUR 2026 — TAIPEI",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "BCCO"
+      ],
+      "lineup": [
+        "BCCO"
+      ],
       "is_festival": false,
       "venue": "La Fin Taipei",
       "city": "台北",
@@ -17594,7 +17598,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://lafin.kktix.cc/events/lidsfw",
       "sources": [
@@ -17605,7 +17611,7 @@
         }
       ],
       "first_seen_at": "2026-12-07T01:53:28.791Z",
-      "updated_at": "2026-12-07T01:53:28.791Z",
+      "updated_at": "2026-12-07T02:18:35.881Z",
       "id": "48732d2e9666b93c",
       "merged_ids": [
         "48732d2e9666b93c"
@@ -23127,8 +23133,12 @@
     },
     {
       "title_raw": "HELENE「1996 化繭成蝶」演唱會",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "HELENE"
+      ],
+      "lineup": [
+        "HELENE"
+      ],
       "is_festival": false,
       "venue": "野地方 Wild Lab",
       "city": "台北",
@@ -23141,7 +23151,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/440045",
       "sources": [
@@ -23152,7 +23164,7 @@
         }
       ],
       "first_seen_at": "2026-12-07T01:46:49.248Z",
-      "updated_at": "2026-12-07T01:46:49.248Z",
+      "updated_at": "2026-12-07T02:19:03.454Z",
       "id": "33e371c7b942c6e3",
       "merged_ids": [
         "33e371c7b942c6e3"
@@ -31230,8 +31242,14 @@
     },
     {
       "title_raw": "台北藍調 週三特演 唐寧╳陳昱潔 二重奏 | Roadtrip Playlist",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "唐寧",
+        "陳昱潔"
+      ],
+      "lineup": [
+        "唐寧",
+        "陳昱潔"
+      ],
       "is_festival": false,
       "venue": "Blue Note Taipei 台北藍調",
       "city": "台北",
@@ -31242,9 +31260,11 @@
       "price_max": 550,
       "status": "on_sale",
       "tags_type": [
-        "專場"
+        "拼盤"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-san-te-yan-tang-ning-chen-yu-jie-er-zhong-zou",
       "sources": [
@@ -31255,7 +31275,7 @@
         }
       ],
       "first_seen_at": "2026-12-07T01:43:37.095Z",
-      "updated_at": "2026-12-07T01:43:37.095Z",
+      "updated_at": "2026-12-07T02:35:36.382Z",
       "id": "04acdd50e62fa3df",
       "merged_ids": [
         "04acdd50e62fa3df"
