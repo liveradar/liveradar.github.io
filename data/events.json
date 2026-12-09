@@ -31348,8 +31348,12 @@
     },
     {
       "title_raw": "4tet｜Jack Huang & Shuji Watanabe & Bomin Kim & Eunmaru Yi",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Jack Huang"
+      ],
+      "lineup": [
+        "Jack Huang"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -31362,7 +31366,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://kpmc.com.tw/program/4tet%ef%bd%9cjack-huang-shuji-watanabe-bomin-kim-eunmaru-yi/",
       "sources": [
@@ -31373,7 +31379,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:06:48.771Z",
-      "updated_at": "2026-12-08T08:06:48.771Z",
+      "updated_at": "2026-12-09T02:00:32.989Z",
       "id": "5c2a557a29a10db6",
       "merged_ids": [
         "5c2a557a29a10db6"
@@ -31537,8 +31543,12 @@
     },
     {
       "title_raw": "WiJazz Records Presents：冬夜歐陸聖誕的靜謐對話",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "冬夜歐陸聖誕的靜謐對話"
+      ],
+      "lineup": [
+        "冬夜歐陸聖誕的靜謐對話"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -31551,7 +31561,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "歐美"
+      ],
       "is_lottery": false,
       "ticket_url": "https://kpmc.com.tw/program/wijazz-records-presents%ef%bc%9a%e5%86%ac%e5%a4%9c%e6%ad%90%e9%99%b8%e8%81%96%e8%aa%95%e7%9a%84%e9%9d%9c%e8%ac%90%e5%b0%8d%e8%a9%b1/",
       "sources": [
@@ -31562,7 +31574,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:06:48.773Z",
-      "updated_at": "2026-12-08T08:06:48.773Z",
+      "updated_at": "2026-12-09T01:59:49.532Z",
       "id": "2d280da74a5e22a0",
       "merged_ids": [
         "2d280da74a5e22a0"

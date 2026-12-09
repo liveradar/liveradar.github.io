@@ -3759,3 +3759,11 @@
 - canonical: Accordion Meet Piano
   aliases: []
   tags_origin_default: 本地
+# 2026-12-09 Max 裁定：WiJazz 冬夜歐陸聖誕的靜謐對話（演出者為歐洲音樂人，歐陸主題）→ 歐美；以標題企劃名登記。
+- canonical: 冬夜歐陸聖誕的靜謐對話
+  aliases: []
+  tags_origin_default: 歐美
+# 2026-12-09 Max 裁定：4tet（黃亦翔 Jack Huang 領軍、宜蘭出身、紐約發展，台灣巡演）→ 本地（成員含日韓，依主理人與台灣巡演判定）。
+- canonical: Jack Huang
+  aliases: ["黃亦翔"]
+  tags_origin_default: 本地
