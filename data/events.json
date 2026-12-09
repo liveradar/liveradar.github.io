@@ -17912,8 +17912,12 @@
     },
     {
       "title_raw": "討海人 Aquaband｜12/12（六）",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "討海人 Aquaband"
+      ],
+      "lineup": [
+        "討海人 Aquaband"
+      ],
       "is_festival": false,
       "venue": "Riff Bar",
       "city": "台北",
@@ -17926,7 +17930,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://riffbartaipei.kktix.cc/events/taohairen1212",
       "sources": [
@@ -17937,7 +17943,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:18:31.886Z",
-      "updated_at": "2026-12-08T08:18:31.886Z",
+      "updated_at": "2026-12-09T01:28:14.922Z",
       "id": "bbf994de9fe43b50",
       "merged_ids": [
         "bbf994de9fe43b50"
@@ -18068,8 +18074,12 @@
     },
     {
       "title_raw": "【1月份】《光影餐桌 THE LOMINOUS TABLE》夢境與孤寂的邊界 The Boundary of Dreams and Solitude",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "光影餐桌"
+      ],
+      "lineup": [
+        "光影餐桌"
+      ],
       "is_festival": false,
       "venue": "eoi 極致餐飲",
       "city": "台北",
@@ -18082,7 +18092,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://eoidining.kktix.cc/events/al2etr7t",
       "sources": [
@@ -18093,7 +18105,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:18:31.889Z",
-      "updated_at": "2026-12-08T08:18:31.889Z",
+      "updated_at": "2026-12-09T01:28:14.924Z",
       "id": "4604efda643ae820",
       "merged_ids": [
         "4604efda643ae820"
@@ -18206,8 +18218,12 @@
     },
     {
       "title_raw": "江湖同道 －二O二七台南場－",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "江湖同道"
+      ],
+      "lineup": [
+        "江湖同道"
+      ],
       "is_festival": false,
       "venue": "漂丿白鷺Live House（臺南文化創意產業園區1F ）",
       "city": "台南",
@@ -18220,7 +18236,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://gavinonair.kktix.cc/events/jianghu-tongdao-2027-tainan",
       "sources": [
@@ -18231,7 +18249,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:18:31.895Z",
-      "updated_at": "2026-12-08T08:18:31.895Z",
+      "updated_at": "2026-12-09T01:28:14.925Z",
       "id": "77cfc940ca1eabf7",
       "merged_ids": [
         "77cfc940ca1eabf7"

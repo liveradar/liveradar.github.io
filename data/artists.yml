@@ -3735,3 +3735,15 @@
 - canonical: Take A Jam
   aliases: []
   tags_origin_default: 本地
+# 2026-12-09 排程查證：票券頁自述「2021 年成立」的台灣五人樂團（主唱 Xiang、吉他卡飛、鍵盤咖哩、貝斯拿鐵、鼓手港仔），Riff Bar 台北場 → 本地（票券頁自述成團脈絡，未另找外部來源）。
+- canonical: 討海人 Aquaband
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-09 排程查證：江湖同道為布袋戲歌手（蔡佳瑩、賴富正、黃鳳儀、周自從、于浩威、千翼）的台南場企劃，票券頁自述「府城」「台南出身」等脈絡，演出者均為台灣藝人 → 本地。依系列企劃名規則登記品牌名。
+- canonical: 江湖同道
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-09 排程查證：eoi 極致餐飲、台灣新媒體藝術家吳哲宇與 Monolab 團隊共同策劃，主辦皆為台灣團隊，演奏場為現場演奏 → 本地。這是餐飲展演，依系列企劃名規則登記品牌名。（需 Max 確認是否屬於音樂活動）
+- canonical: 光影餐桌
+  aliases: []
+  tags_origin_default: 本地
