@@ -3743,3 +3743,7 @@
 - canonical: 江湖同道
   aliases: []
   tags_origin_default: 本地
+# 2026-12-09 Max 裁定：澳洲不在五分類內，歸最接近的歐美（比照既有澳洲案例）。Ticket Plus 台南場 5 場，標題「澳洲雷霆猛男秀 2027亞洲巡演」。
+- canonical: 澳洲雷霆猛男秀
+  aliases: []
+  tags_origin_default: 歐美
