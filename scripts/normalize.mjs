@@ -71,6 +71,7 @@ const TYPE_KEYWORDS = [
   ["FNC BAND KINGDOM", "音樂祭"],
   ["ASIA METAL FESTIVAL", "音樂祭"],
   ["火球祭", "音樂祭"],
+  ["大港開唱", "音樂祭"], // 2026-12-09 Max: 高雄駁二兩天音樂節，標題不含音樂祭/音樂節，原被歸成專場、音樂祭篩選看不到
   ["秋夜爵醒祭", "音樂祭"],
   ["FRIENDS MEETING", "音樂祭"], // self-describes as "一場音樂節" in its own copy but the title itself never spells out 音樂祭/音樂節
   // 2026-10-02 (Max): comedy is its own 喜劇 type now, not noise (des bishop
@@ -82,6 +83,7 @@ const TYPE_KEYWORDS = [
   ["stand-up", "喜劇"],
   ["comedy", "喜劇"],
   ["des bishop", "喜劇"],
+  ["JASON CHENY", "喜劇"], // 2026-12-09 Max: 英語 stand-up（KKTIX 薩泰爾，Zepp New Taipei），標題無喜劇關鍵字，原被歸音樂專場
   ["音樂劇", "音樂劇"],
   // 2026-10-01 (Max chose option A): 巡迴/Tour no longer map to a type of
   // their own. A tour stop is still one artist's show (or a shared bill), so
