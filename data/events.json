@@ -22329,8 +22329,12 @@
     },
     {
       "title_raw": "2027 熱NOW忘年會-台北場",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "熱NOW"
+      ],
+      "lineup": [
+        "熱NOW"
+      ],
       "is_festival": false,
       "venue": "Legacy mini @ amba",
       "city": "台北",
@@ -22343,7 +22347,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://www.indievox.com/activity/detail/27_iv0433786",
       "sources": [
@@ -22354,7 +22360,7 @@
         }
       ],
       "first_seen_at": "2026-12-07T01:44:00.752Z",
-      "updated_at": "2026-12-07T01:44:00.752Z",
+      "updated_at": "2026-12-09T02:47:24.223Z",
       "id": "c463521e625bd3b1",
       "merged_ids": [
         "c463521e625bd3b1"
