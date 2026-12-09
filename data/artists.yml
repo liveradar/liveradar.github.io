@@ -3767,7 +3767,7 @@
 - canonical: Jack Huang
   aliases: ["黃亦翔"]
   tags_origin_default: 本地
-# 2026-12-09 Max 指示：熱NOW 忘年會 與 小熱唱（王彥之、王虹之，台灣 YouTube／Podcast《小熱NOW》）並列；品牌名相同，依台灣節目品牌推論 → 本地（未找到「忘年會」直接證據，需 Max 留意）。
+# 2026-12-09 Max 更正：「2027 熱NOW忘年會-台北場」是演出名稱，演出團體是小熱唱（王彥之、王虹之，台灣 YouTube／Podcast）→ 本地。標題只有演出名稱，依企劃名規則以「熱NOW」登記。
 - canonical: 熱NOW
   aliases: []
   tags_origin_default: 本地
