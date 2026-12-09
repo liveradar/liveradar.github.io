@@ -16650,8 +16650,12 @@
     },
     {
       "title_raw": "TRiDENT Yeeet! Tour 2027 in Taipei",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "TRiDENT"
+      ],
+      "lineup": [
+        "TRiDENT"
+      ],
       "is_festival": false,
       "venue": "MOONDOG",
       "city": "台北",
@@ -16664,7 +16668,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "日本"
+      ],
       "is_lottery": false,
       "ticket_url": "https://baodaorecords.kktix.cc/events/u58dse",
       "sources": [
@@ -16675,7 +16681,7 @@
         }
       ],
       "first_seen_at": "2026-12-09T01:53:31.225Z",
-      "updated_at": "2026-12-09T01:53:31.225Z",
+      "updated_at": "2026-12-09T01:57:34.499Z",
       "id": "7c7b81819983b17b",
       "merged_ids": [
         "7c7b81819983b17b"
@@ -22245,8 +22251,12 @@
     },
     {
       "title_raw": "12/11(五)龐克折返跑2026前夜祭",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "龐克折返跑 2026"
+      ],
+      "lineup": [
+        "龐克折返跑 2026"
+      ],
       "is_festival": false,
       "venue": "迴響 SOUND LIVE HOUSE",
       "city": "台中",
@@ -22259,7 +22269,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://www.indievox.com/activity/detail/26_iv043404a",
       "sources": [
@@ -22270,7 +22282,7 @@
         }
       ],
       "first_seen_at": "2026-12-09T01:44:19.469Z",
-      "updated_at": "2026-12-09T01:44:19.469Z",
+      "updated_at": "2026-12-09T01:57:34.523Z",
       "id": "326864bbf1052781",
       "merged_ids": [
         "326864bbf1052781"
@@ -22278,8 +22290,12 @@
     },
     {
       "title_raw": "ThERE small gig vol.1-秋口 / 施勁瑋",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "施勁瑋"
+      ],
+      "lineup": [
+        "施勁瑋"
+      ],
       "is_festival": false,
       "venue": "桃園ThERE音樂展演空間",
       "city": "桃園",
@@ -22292,7 +22308,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://www.indievox.com/activity/detail/27_iv04338c3",
       "sources": [
@@ -22303,7 +22321,7 @@
         }
       ],
       "first_seen_at": "2026-12-09T01:44:19.476Z",
-      "updated_at": "2026-12-09T01:44:19.476Z",
+      "updated_at": "2026-12-09T01:57:34.523Z",
       "id": "c1ebb9b3814f10be",
       "merged_ids": [
         "c1ebb9b3814f10be"
@@ -26999,8 +27017,12 @@
     },
     {
       "title_raw": "May’n All Requests Live Tour 2026「平假名 夯果醬」(高雄場)",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "May'n"
+      ],
+      "lineup": [
+        "May'n"
+      ],
       "is_festival": false,
       "venue": "LIVE WAREHOUSE",
       "city": "高雄",
@@ -27013,7 +27035,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "日本"
+      ],
       "is_lottery": false,
       "ticket_url": "https://ticketplus.com.tw/activity/3b2c627140861eaaca5e6cde9e86c8b8",
       "sources": [
@@ -27024,7 +27048,7 @@
         }
       ],
       "first_seen_at": "2026-12-09T01:45:32.015Z",
-      "updated_at": "2026-12-09T01:45:32.015Z",
+      "updated_at": "2026-12-09T01:57:34.524Z",
       "id": "eebcc3839c737fcd",
       "merged_ids": [
         "eebcc3839c737fcd"
@@ -27032,8 +27056,12 @@
     },
     {
       "title_raw": "May’n All Requests Live Tour 2026「平假名 夯果醬」(台北午場)",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "May'n"
+      ],
+      "lineup": [
+        "May'n"
+      ],
       "is_festival": false,
       "venue": "三創生活園區 CLAPPER STUDIO",
       "city": "台北",
@@ -27046,7 +27074,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "日本"
+      ],
       "is_lottery": false,
       "ticket_url": "https://ticketplus.com.tw/activity/3b2c627140861eaaca5e6cde9e86c8b8",
       "sources": [
@@ -27057,7 +27087,7 @@
         }
       ],
       "first_seen_at": "2026-12-09T01:45:32.015Z",
-      "updated_at": "2026-12-09T01:45:32.015Z",
+      "updated_at": "2026-12-09T01:57:34.525Z",
       "id": "fd118943b0e614ec",
       "merged_ids": [
         "fd118943b0e614ec"
@@ -27065,8 +27095,12 @@
     },
     {
       "title_raw": "May’n All Requests Live Tour 2026「平假名 夯果醬」(台北晚場)",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "May'n"
+      ],
+      "lineup": [
+        "May'n"
+      ],
       "is_festival": false,
       "venue": "三創生活園區 CLAPPER STUDIO",
       "city": "台北",
@@ -27079,7 +27113,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "日本"
+      ],
       "is_lottery": false,
       "ticket_url": "https://ticketplus.com.tw/activity/3b2c627140861eaaca5e6cde9e86c8b8",
       "sources": [
@@ -27090,7 +27126,7 @@
         }
       ],
       "first_seen_at": "2026-12-09T01:45:32.015Z",
-      "updated_at": "2026-12-09T01:45:32.015Z",
+      "updated_at": "2026-12-09T01:57:34.525Z",
       "id": "813c1d9416992a71",
       "merged_ids": [
         "813c1d9416992a71"
@@ -31462,8 +31498,12 @@
     },
     {
       "title_raw": "爵式聖誕・小時光 Merry Jazz’mas",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "爵式聖誕・小時光"
+      ],
+      "lineup": [
+        "爵式聖誕・小時光"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -31476,7 +31516,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://kpmc.com.tw/program/%e7%88%b5%e5%bc%8f%e8%81%96%e8%aa%95%e3%83%bb%e5%b0%8f%e6%99%82%e5%85%89-merry-jazzmas/",
       "sources": [
@@ -31487,7 +31529,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:06:48.773Z",
-      "updated_at": "2026-12-08T08:06:48.773Z",
+      "updated_at": "2026-12-09T01:57:34.527Z",
       "id": "ebe7b586d76f523d",
       "merged_ids": [
         "ebe7b586d76f523d"
@@ -31569,8 +31611,12 @@
     },
     {
       "title_raw": "陽光灑落的午后漫步 Accordion Meet Piano",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Accordion Meet Piano"
+      ],
+      "lineup": [
+        "Accordion Meet Piano"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -31583,7 +31629,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://kpmc.com.tw/program/%e9%99%bd%e5%85%89%e7%81%91%e8%90%bd%e7%9a%84%e5%8d%88%e5%90%8e%e6%bc%ab%e6%ad%a5-accordion-meet-piano/",
       "sources": [
@@ -31594,7 +31642,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:06:48.774Z",
-      "updated_at": "2026-12-08T08:06:48.774Z",
+      "updated_at": "2026-12-09T01:57:34.528Z",
       "id": "a2602224caba7771",
       "merged_ids": [
         "a2602224caba7771"

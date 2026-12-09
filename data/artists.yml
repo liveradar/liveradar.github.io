@@ -1647,7 +1647,7 @@
   aliases: []
   tags_origin_default: 韓國  # 韓國偶像（GFriend 前成員）個人歌迷會，WebSearch 確認
 - canonical: May'n
-  aliases: []
+  aliases: ["May’n"]
   tags_origin_default: 日本  # 日本歌手，動畫歌曲代表作品多，WebSearch 確認
 - canonical: 張雨生
   aliases: ["雨生60"]
@@ -3219,7 +3219,7 @@
   aliases: []
   tags_origin_default: 本地  # 2026-11-09 派對品牌（派對一律本地）；標題「11.14(六) 烙聲派對 VOL.3｜FUCK'N BEFORE THE FREEZE」
 - canonical: "龐克折返跑 2026"
-  aliases: []
+  aliases: ["龐克折返跑2026"]
   tags_origin_default: 本地  # 2026-11-09 派對品牌（派對一律本地）；標題「11.22(日) 龐克折返跑 2026 暖身派對最終場」。未用「龐克折返跑」單獨登記，因為會撞到「台灣龐克折返跑音樂節」（撞名防護測試擋下）
 - canonical: "愛無止盡慈善音樂會"
   aliases: []
@@ -3741,5 +3741,21 @@
   tags_origin_default: 本地
 # 2026-12-09 排程查證：江湖同道為布袋戲歌手（蔡佳瑩、賴富正、黃鳳儀、周自從、于浩威、千翼）的台南場企劃，票券頁自述「府城」「台南出身」等脈絡，演出者均為台灣藝人 → 本地。依系列企劃名規則登記品牌名。
 - canonical: 江湖同道
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-09 重跑排程查證：TRiDENT 為日本樂團（官方 X、trident-japan.com 日本後援會、2027 日本巡演；台北場 2027/1/24 MOONDOG，Oazis 頁面）→ 日本。
+- canonical: TRiDENT
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-09 重跑排程查證：施勁瑋為台灣創作歌手（iNDIEVOX 售票頁「ThERE small gig vol.1-秋口 / 施勁瑋」：桃園 ThERE 音樂展演空間，自述住高雄多年後搬回桃園）→ 本地。
+- canonical: 施勁瑋
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-09 重跑排程查證：KPMC 節目頁「爵式聖誕・小時光 Merry Jazz’mas」演出者 Amanda（南台灣爵士歌手）、林長志（台南藝大碩士）、Kafuu（高雄）皆台灣藝人 → 本地（系列企劃名規則）。
+- canonical: 爵式聖誕・小時光
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-09 重跑排程查證：KPMC 節目頁「陽光灑落的午后漫步 Accordion Meet Piano」演出者蔡偉靖（台灣手風琴家，製作《台灣手風琴群像》等專輯）、宋易修（2024 年底回台活躍於台灣爵士圈）→ 本地（企劃名規則）。
+- canonical: Accordion Meet Piano
   aliases: []
   tags_origin_default: 本地
