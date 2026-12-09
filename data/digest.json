@@ -1,111 +1,82 @@
 {
-  "generated_at": "2026-12-08T08:18:31.913Z",
+  "generated_at": "2026-12-09T01:53:31.247Z",
   "added_ids": [
-    "2d209613819c8ef2",
-    "a56c9befd5c48653",
-    "d9e332eb8c66dd49",
-    "af0c594b64d623f6",
-    "92b528d55e0e4259",
-    "67e8cb84d58286c2",
-    "e2d19abbe7c117eb",
-    "d1824eacc1868912",
-    "c35011f77ff96845",
-    "bbf994de9fe43b50",
-    "926e9a52a251fce7",
-    "353f81a49b150aae",
-    "4604efda643ae820",
-    "6bc261ba23c87d4f",
-    "56417362d32f703b",
-    "970abb75336705a3",
-    "77cfc940ca1eabf7",
-    "664f44db500dd86b",
-    "8318193eb21ec675",
-    "cba5626046fd0ae9",
-    "9125377802e75e69-day",
-    "9125377802e75e69-evening",
-    "66faa24b933eec16",
-    "49e5e23a7a1bafaf",
-    "243fb45b3840dded",
-    "5c2a557a29a10db6",
-    "6636fc9cc2b4f3d2",
-    "51c211fe86d2f3f0",
-    "33b99d6de0c14bc6",
-    "ebe7b586d76f523d",
-    "2d280da74a5e22a0",
-    "7e3e2a30825530b4",
-    "a2602224caba7771",
-    "423bc374f7e49c58",
-    "2ed352766a7a4301"
+    "7c7b81819983b17b",
+    "3de644f110d3ee58",
+    "326864bbf1052781",
+    "c1ebb9b3814f10be",
+    "a3e9bc96fe058077",
+    "0bee734345ac5fcb",
+    "eebcc3839c737fcd",
+    "fd118943b0e614ec",
+    "813c1d9416992a71",
+    "ad1134d678f578c9",
+    "a2edf56861473df0",
+    "e28587fe94ba0355",
+    "8a6c73c9632cafd6",
+    "01ce898cee66cbc1",
+    "e7b5a9d9af17bab4"
   ],
   "updated": [
     {
-      "id": "2276fa6d5a15458b",
+      "id": "9a742e71d0cc0bed",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "8524f51e1ff54e0f",
+      "id": "271f0656abdebd7b",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "b69fb6d14853393d-18:30",
+      "id": "c8649573be994d0f",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "45689672b7bc35e9",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "5ea63dd133f8446a",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "8318193eb21ec675",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "9125377802e75e69-day",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "9125377802e75e69-evening",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "66faa24b933eec16",
+      "fields": [
+        "status"
+      ]
+    },
+    {
+      "id": "49e5e23a7a1bafaf",
       "fields": [
         "status",
-        "price_max"
-      ]
-    },
-    {
-      "id": "77841b852c18b12b",
-      "fields": [
-        "price_max"
-      ]
-    },
-    {
-      "id": "861eff69bef9d409",
-      "fields": [
-        "price_max"
-      ]
-    },
-    {
-      "id": "4f2b57ecaf5dbc2a",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "4e3186973efd533a",
-      "fields": [
-        "status",
-        "price_min",
-        "price_max",
         "on_sale_at"
-      ]
-    },
-    {
-      "id": "610b04c68d75c0b7",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "3fd58d5f621dbc5a",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "ea9eedbd16ac66ed",
-      "fields": [
-        "price_max"
-      ]
-    },
-    {
-      "id": "2b03f79387ab1993",
-      "fields": [
-        "price_min"
       ]
     }
   ]
