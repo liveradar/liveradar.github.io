@@ -17725,7 +17725,7 @@
       "price_max": 2800,
       "status": "sold_out",
       "tags_type": [
-        "專場"
+        "喜劇"
       ],
       "tags_origin": [
         "本地"
@@ -19279,7 +19279,7 @@
       ]
     },
     {
-      "title_raw": "2027大港開唱X國泰世華銀行【國泰世華大樹套票】",
+      "title_raw": "2027大港開唱X國泰世華銀行",
       "headliners": [
         "大港開唱"
       ],
@@ -19290,19 +19290,20 @@
       "venue": "高雄駁二藝術特區",
       "city": "高雄",
       "date": "2027-03-20",
+      "date_end": "2027-03-21",
       "time": null,
       "on_sale_at": null,
-      "price_min": 59,
-      "price_max": 2027,
+      "price_min": 3200,
+      "price_max": 5400,
       "status": "on_sale",
       "tags_type": [
-        "專場"
+        "音樂祭"
       ],
       "tags_origin": [
         "本地"
       ],
       "is_lottery": false,
-      "ticket_url": "https://tixcraft.com/activity/detail/27_megaport_c",
+      "ticket_url": "https://tixcraft.com/activity/detail/27_megaport",
       "first_seen_at": "2026-11-17T01:47:13.310Z",
       "updated_at": "2026-11-18T01:59:42.169Z",
       "sources": [

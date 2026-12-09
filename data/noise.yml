@@ -98,6 +98,8 @@ noise_keywords:
   - "探戈的午後述說"
   # OPENTIX「PiaCon: TwoFold — 鋼琴 & 小提琴重奏音樂會」— classical piano/violin duo recital
   - "PiaCon: TwoFold"
+  # 2026-12-09 Max 指示移除：澳洲男性表演秀（Ticket Plus 台南場 6 場），舞蹈／表演秀非音樂演出
+  - "澳洲雷霆猛男秀"
   # 2026-09-24 batch (手動補跑排程當天發現，見 HANDOFF）：
   # a financial-professor investment seminar (FANSI GO), not a performance
   - "投資心法"

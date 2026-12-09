@@ -3743,7 +3743,3 @@
 - canonical: 江湖同道
   aliases: []
   tags_origin_default: 本地
-# 2026-12-09 排程查證：eoi 極致餐飲、台灣新媒體藝術家吳哲宇與 Monolab 團隊共同策劃，主辦皆為台灣團隊，演奏場為現場演奏 → 本地。這是餐飲展演，依系列企劃名規則登記品牌名。（需 Max 確認是否屬於音樂活動）
-- canonical: 光影餐桌
-  aliases: []
-  tags_origin_default: 本地
