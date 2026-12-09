@@ -3711,3 +3711,27 @@
 - canonical: 陳昱潔
   aliases: ["Yu-Chieh Chen"]
   tags_origin_default: 本地
+# 2026-12-09 排程查證：WONK 為日本樂團（Billboard Live TAIPEI WONK 頁面自述 2016 出道、團員含 Ayatake Ezaki 鍵盤）→ 日本。標題本身即「江﨑文武 Ayatake Ezaki」；2027 台灣巡演未在搜尋結果中找到，但藝人來源地依成名地判斷不受影響（需 Max 確認是否為個人巡演）。
+- canonical: 江﨑文武
+  aliases: ["Ayatake Ezaki"]
+  tags_origin_default: 日本
+# 2026-12-09 排程查證：Higher Brothers（成都）成員，2023 墨爾本演出評論確認；成名於中國嘻哈圈 → 亞洲其他。搜尋到的 MASIWEI 相關報導（dahepiao、hk01）皆為樂透人生巡演，與標題一致。
+- canonical: 馬思唯
+  aliases: ["MASIWEI"]
+  tags_origin_default: 亞洲其他
+# 2026-12-09 排程查證：加拿大多倫多的獨立搖滾樂團，成名於加拿大；標題「Broken Social Scene Live in Taipei 2027」與 2027 日本巡演（EX Theater Roppongi 2027/3/30）同屬一輪巡演。台北場在 Legacy Taipei 的 2027 場次未在搜尋中確認。
+- canonical: Broken Social Scene
+  aliases: []
+  tags_origin_default: 歐美
+# 2026-12-09 排程查證：AVA Trio 成立於荷蘭格羅寧根（2015），自稱 Mediterranean Avantgarde（對應「地中海前衛之聲」譯名）；成員來自義大利與土耳其，成名於歐洲 → 歐美。
+- canonical: AVA Trio
+  aliases: []
+  tags_origin_default: 歐美
+# 2026-12-09 排程查證：MusicMusicMusic 為瑞典爵士三重奏（2003 年成團，allaboutjazz 報導），同名廠牌 HOOB Records 由成員經營 → 歐美。標題「Musicmusicmusic × HOOB Records」直接對應。
+- canonical: Musicmusicmusic
+  aliases: []
+  tags_origin_default: 歐美
+# 2026-12-09 排程查證：河岸留言「Take A Jam」為多位音樂人參與的 jam 系列活動，依派對／多人參與活動規則登記品牌名 → 本地（需 Max 確認）。
+- canonical: Take A Jam
+  aliases: []
+  tags_origin_default: 本地

@@ -1,25 +1,9 @@
 {
   "items": [
     {
-      "raw_id": "bss2027",
-      "title_raw": "Broken Social Scene Live in Taipei 2027",
-      "url": "https://youngteam.kktix.cc/events/bss2027",
-      "source": "KKTIX",
-      "reason": "artist_unrecognized",
-      "detail": null
-    },
-    {
       "raw_id": "taohairen1212",
       "title_raw": "討海人 Aquaband｜12/12（六）",
       "url": "https://riffbartaipei.kktix.cc/events/taohairen1212",
-      "source": "KKTIX",
-      "reason": "artist_unrecognized",
-      "detail": null
-    },
-    {
-      "raw_id": "261224-0622-b-copy-3",
-      "title_raw": "⟡🎄河岸留言26th Take A Jam - 耶誕歐噴濺🎄⟡",
-      "url": "https://riversidelivehouse.kktix.cc/events/261224-0622-b-copy-3",
       "source": "KKTIX",
       "reason": "artist_unrecognized",
       "detail": null
@@ -61,38 +45,6 @@
       "title_raw": "2027 熱NOW忘年會-台北場",
       "url": "https://www.indievox.com/activity/detail/27_iv0433786",
       "source": "iNDIEVOX",
-      "reason": "artist_unrecognized",
-      "detail": null
-    },
-    {
-      "raw_id": "900006",
-      "title_raw": "江﨑文武 Ayatake Ezaki Taiwan Tour 2027",
-      "url": "https://go.fansi.me/events/900006",
-      "source": "FANSI GO",
-      "reason": "artist_unrecognized",
-      "detail": null
-    },
-    {
-      "raw_id": "900006_202701231900",
-      "title_raw": "江﨑文武 Ayatake Ezaki Taiwan Tour 2027",
-      "url": "https://go.fansi.me/events/900006",
-      "source": "FANSI GO",
-      "reason": "artist_unrecognized",
-      "detail": null
-    },
-    {
-      "raw_id": "900006_202701241700",
-      "title_raw": "江﨑文武 Ayatake Ezaki Taiwan Tour 2027",
-      "url": "https://go.fansi.me/events/900006",
-      "source": "FANSI GO",
-      "reason": "artist_unrecognized",
-      "detail": null
-    },
-    {
-      "raw_id": "2363589fe2ffa8ab89ece3fb0aefc3c9_37674a86aa565d0830cfab65b01f9610",
-      "title_raw": "馬思唯 MASIWEI – 樂透人生巡迴演唱會 Live in Taipei",
-      "url": "https://ticketplus.com.tw/activity/2363589fe2ffa8ab89ece3fb0aefc3c9",
-      "source": "Ticket Plus",
       "reason": "artist_unrecognized",
       "detail": null
     },
@@ -140,22 +92,6 @@
       "raw_id": "16583",
       "title_raw": "4tet｜Jack Huang & Shuji Watanabe & Bomin Kim & Eunmaru Yi",
       "url": "https://kpmc.com.tw/program/4tet%ef%bd%9cjack-huang-shuji-watanabe-bomin-kim-eunmaru-yi/",
-      "source": "高雄流行音樂中心",
-      "reason": "artist_unrecognized",
-      "detail": null
-    },
-    {
-      "raw_id": "16585",
-      "title_raw": "No rules, just fun.｜Musicmusicmusic × HOOB Records 瑞典爵士三重奏現場演出 × 獨立廠牌分享對談",
-      "url": "https://kpmc.com.tw/program/no-rules-just-fun-%ef%bd%9cmusicmusicmusic-x-hoob-records-%e7%91%9e%e5%85%b8%e7%88%b5%e5%a3%ab%e4%b8%89%e9%87%8d%e5%a5%8f%e7%8f%be%e5%a0%b4%e6%bc%94%e5%87%ba-x-%e7%8d%a8%e7%ab%8b%e5%bb%a0/",
-      "source": "高雄流行音樂中心",
-      "reason": "artist_unrecognized",
-      "detail": null
-    },
-    {
-      "raw_id": "16589",
-      "title_raw": "地中海前衛之聲 AVA Trio",
-      "url": "https://kpmc.com.tw/program/%e5%9c%b0%e4%b8%ad%e6%b5%b7%e5%89%8d%e8%a1%9b%e4%b9%8b%e8%81%b2-ava-trio/",
       "source": "高雄流行音樂中心",
       "reason": "artist_unrecognized",
       "detail": null

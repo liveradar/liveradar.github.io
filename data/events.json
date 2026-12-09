@@ -17670,8 +17670,12 @@
     },
     {
       "title_raw": "Broken Social Scene Live in Taipei 2027",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Broken Social Scene"
+      ],
+      "lineup": [
+        "Broken Social Scene"
+      ],
       "is_festival": false,
       "venue": "Legacy Taipei",
       "city": "台北",
@@ -17684,7 +17688,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "歐美"
+      ],
       "is_lottery": false,
       "ticket_url": "https://youngteam.kktix.cc/events/bss2027",
       "sources": [
@@ -17695,7 +17701,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:18:31.881Z",
-      "updated_at": "2026-12-08T08:18:31.881Z",
+      "updated_at": "2026-12-09T01:18:10.406Z",
       "id": "92b528d55e0e4259",
       "merged_ids": [
         "92b528d55e0e4259"
@@ -17978,8 +17984,12 @@
     },
     {
       "title_raw": "⟡🎄河岸留言26th Take A Jam - 耶誕歐噴濺🎄⟡",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Take A Jam"
+      ],
+      "lineup": [
+        "Take A Jam"
+      ],
       "is_festival": false,
       "venue": "河岸留言西門紅樓展演館",
       "city": "台北",
@@ -17992,7 +18002,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://riversidelivehouse.kktix.cc/events/261224-0622-b-copy-3",
       "sources": [
@@ -18003,7 +18015,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:18:31.888Z",
-      "updated_at": "2026-12-08T08:18:31.888Z",
+      "updated_at": "2026-12-09T01:18:10.410Z",
       "id": "353f81a49b150aae",
       "merged_ids": [
         "353f81a49b150aae"
@@ -23860,8 +23872,12 @@
     },
     {
       "title_raw": "江﨑文武 Ayatake Ezaki Taiwan Tour 2027",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "江﨑文武"
+      ],
+      "lineup": [
+        "江﨑文武"
+      ],
       "is_festival": false,
       "venue": "國立臺灣大學雅頌坊",
       "city": "台北",
@@ -23874,7 +23890,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "日本"
+      ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/900006",
       "sources": [
@@ -23885,7 +23903,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:10:32.411Z",
-      "updated_at": "2026-12-08T08:10:32.411Z",
+      "updated_at": "2026-12-09T01:18:10.413Z",
       "id": "9125377802e75e69-day",
       "merged_ids": [
         "9125377802e75e69-day"
@@ -23893,8 +23911,12 @@
     },
     {
       "title_raw": "江﨑文武 Ayatake Ezaki Taiwan Tour 2027",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "江﨑文武"
+      ],
+      "lineup": [
+        "江﨑文武"
+      ],
       "is_festival": false,
       "venue": "國立臺灣大學雅頌坊",
       "city": "台北",
@@ -23907,7 +23929,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "日本"
+      ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/900006",
       "sources": [
@@ -23918,7 +23942,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:10:32.412Z",
-      "updated_at": "2026-12-08T08:10:32.412Z",
+      "updated_at": "2026-12-09T01:18:10.413Z",
       "id": "9125377802e75e69-evening",
       "merged_ids": [
         "9125377802e75e69-evening"
@@ -23926,8 +23950,12 @@
     },
     {
       "title_raw": "江﨑文武 Ayatake Ezaki Taiwan Tour 2027",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "江﨑文武"
+      ],
+      "lineup": [
+        "江﨑文武"
+      ],
       "is_festival": false,
       "venue": "國立臺灣文學館",
       "city": "台南",
@@ -23940,7 +23968,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "日本"
+      ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/900006",
       "sources": [
@@ -23951,7 +23981,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:10:32.412Z",
-      "updated_at": "2026-12-08T08:10:32.412Z",
+      "updated_at": "2026-12-09T01:18:10.414Z",
       "id": "66faa24b933eec16",
       "merged_ids": [
         "66faa24b933eec16"
@@ -26557,8 +26587,12 @@
     },
     {
       "title_raw": "馬思唯 MASIWEI – 樂透人生巡迴演唱會 Live in Taipei",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "馬思唯"
+      ],
+      "lineup": [
+        "馬思唯"
+      ],
       "is_festival": false,
       "venue": "Legacy TERA",
       "city": "台北",
@@ -26571,7 +26605,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "亞洲其他"
+      ],
       "is_lottery": false,
       "ticket_url": "https://ticketplus.com.tw/activity/2363589fe2ffa8ab89ece3fb0aefc3c9",
       "sources": [
@@ -26582,7 +26618,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:08:18.707Z",
-      "updated_at": "2026-12-08T08:08:18.707Z",
+      "updated_at": "2026-12-09T01:18:10.415Z",
       "id": "49e5e23a7a1bafaf",
       "merged_ids": [
         "49e5e23a7a1bafaf"
@@ -31146,8 +31182,12 @@
     },
     {
       "title_raw": "No rules, just fun.｜Musicmusicmusic × HOOB Records 瑞典爵士三重奏現場演出 × 獨立廠牌分享對談",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Musicmusicmusic"
+      ],
+      "lineup": [
+        "Musicmusicmusic"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -31160,7 +31200,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "歐美"
+      ],
       "is_lottery": false,
       "ticket_url": "https://kpmc.com.tw/program/no-rules-just-fun-%ef%bd%9cmusicmusicmusic-x-hoob-records-%e7%91%9e%e5%85%b8%e7%88%b5%e5%a3%ab%e4%b8%89%e9%87%8d%e5%a5%8f%e7%8f%be%e5%a0%b4%e6%bc%94%e5%87%ba-x-%e7%8d%a8%e7%ab%8b%e5%bb%a0/",
       "sources": [
@@ -31171,7 +31213,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:06:48.772Z",
-      "updated_at": "2026-12-08T08:06:48.772Z",
+      "updated_at": "2026-12-09T01:18:10.418Z",
       "id": "6636fc9cc2b4f3d2",
       "merged_ids": [
         "6636fc9cc2b4f3d2"
@@ -31218,8 +31260,12 @@
     },
     {
       "title_raw": "地中海前衛之聲 AVA Trio",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "AVA Trio"
+      ],
+      "lineup": [
+        "AVA Trio"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -31232,7 +31278,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "歐美"
+      ],
       "is_lottery": false,
       "ticket_url": "https://kpmc.com.tw/program/%e5%9c%b0%e4%b8%ad%e6%b5%b7%e5%89%8d%e8%a1%9b%e4%b9%8b%e8%81%b2-ava-trio/",
       "sources": [
@@ -31243,7 +31291,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T08:06:48.773Z",
-      "updated_at": "2026-12-08T08:06:48.773Z",
+      "updated_at": "2026-12-09T01:18:10.419Z",
       "id": "33b99d6de0c14bc6",
       "merged_ids": [
         "33b99d6de0c14bc6"
