@@ -3771,3 +3771,39 @@
 - canonical: 熱NOW
   aliases: []
   tags_origin_default: 本地
+# 2026-12-10 排程查證：NTX（Wikipedia：Victory Company 旗下韓國男團，2021 年出道）→ 韓國。
+- canonical: NTX
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-10 排程查證：鏡週刊 2026-12-09、LIFE 生活網報導「美國流行天后 Tiffany 提芬妮」，80 年代出道、睽違 26 年來台（非少女時代 Tiffany Young 蒂芬妮）→ 歐美。
+- canonical: 提芬妮
+  aliases: []
+  tags_origin_default: 歐美
+# 2026-12-10 排程查證：派對品牌規則（跨年派對、多位參與者）→ 本地，以品牌名登記。
+- canonical: 七榕柱Z
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-10 排程查證：台北陪伴系另類流行樂團（indievox 年度專場《變化》、500times 報導）→ 本地。
+- canonical: 緩緩 Huan Huan
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-10 排程查證：The News Lens 報導，2025 GIMA Live 北流SUB 最佳現場表演獎（台灣獨立音樂獎活動）→ 本地。
+- canonical: 當代電影大師
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-10 排程查證：StreetVoice 樂團頁「Optical Orca 光學虎鯨」台灣樂團、Band Track EP17 → 本地。
+- canonical: 光學虎鯨
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-10 排程查證：StreetVoice 樂團頁「Posh Inverse 優雅逆轉」台北樂團（2009 年成團）→ 本地。
+- canonical: 優雅逆轉
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-10 排程查證：日本動畫／手機遊戲企劃偶像團體，官方日本巡演 VISIBLIVE "4WARD JOURNEY"（animeanime.jp、e+ 官網）→ 日本。
+- canonical: IDOLiSH7
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-10 排程查證：台灣爵士鋼琴家，2026 臺北爵士音樂節、Our Music Stage 北流台北等台北演出紀錄（jazznode）→ 本地。
+- canonical: 許郁瑛
+  aliases: []
+  tags_origin_default: 本地

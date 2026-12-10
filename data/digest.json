@@ -1,73 +1,84 @@
 {
-  "generated_at": "2026-12-09T01:53:31.247Z",
+  "generated_at": "2026-12-10T01:54:30.660Z",
   "added_ids": [
-    "7c7b81819983b17b",
-    "3de644f110d3ee58",
-    "326864bbf1052781",
-    "c1ebb9b3814f10be",
-    "a3e9bc96fe058077",
-    "0bee734345ac5fcb",
-    "eebcc3839c737fcd",
-    "fd118943b0e614ec",
-    "813c1d9416992a71",
-    "ad1134d678f578c9",
-    "a2edf56861473df0",
-    "e28587fe94ba0355",
-    "8a6c73c9632cafd6",
-    "01ce898cee66cbc1",
-    "e7b5a9d9af17bab4"
+    "7ba18da53d7ba5d5",
+    "7206b2d8bb05219d",
+    "c235c579ad432a5e",
+    "f8db8953b224ef49",
+    "2500f95f569e9f03",
+    "72fded041055adbb",
+    "e818bdd6836a80b0",
+    "210271ecee14e9dc",
+    "076da2a68b25b4e7",
+    "6bc261ba23c87d4f",
+    "56417362d32f703b",
+    "65dcece0e5e0e469-17:00",
+    "65dcece0e5e0e469-19:30",
+    "5b803b600a98cf9d",
+    "66cc1d51321067ee",
+    "49b99df7421a0904",
+    "df8eda360e0aa46a",
+    "1a6f1a65360e1554",
+    "e3682ea7ec236475",
+    "fda331d5764f9695",
+    "3dcd2acf087dbf58",
+    "4acfbbdb5a6cf4e9",
+    "477f0602798358a0",
+    "7699ef548a1dad19",
+    "71c3a58f25cb95fc-17:00",
+    "71c3a58f25cb95fc-20:00",
+    "820950c2e412d951-evening",
+    "70fe1b8173d8f6e0-day",
+    "70fe1b8173d8f6e0-evening",
+    "1134ba88722916bc"
   ],
   "updated": [
     {
-      "id": "9a742e71d0cc0bed",
+      "id": "359947b58fc179b3",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "271f0656abdebd7b",
+      "id": "07689c5d71a9be61",
+      "fields": [
+        "date_end"
+      ]
+    },
+    {
+      "id": "baa40a623337824e",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "c8649573be994d0f",
+      "id": "719645a185eb4d61",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "45689672b7bc35e9",
+      "id": "3ed613c7f2c47702",
       "fields": [
-        "status"
+        "price_max"
       ]
     },
     {
-      "id": "5ea63dd133f8446a",
+      "id": "fa4a4efa16af0377",
       "fields": [
-        "status"
+        "status",
+        "price_min"
       ]
     },
     {
-      "id": "8318193eb21ec675",
+      "id": "b3a1e0544214118b",
       "fields": [
-        "status"
+        "status",
+        "on_sale_at"
       ]
     },
     {
-      "id": "9125377802e75e69-day",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "9125377802e75e69-evening",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "66faa24b933eec16",
+      "id": "1ea96fe24909737c",
       "fields": [
         "status"
       ]
@@ -77,6 +88,19 @@
       "fields": [
         "status",
         "on_sale_at"
+      ]
+    },
+    {
+      "id": "f0905fb237849f94",
+      "fields": [
+        "status",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "449d38dab4ccc14d",
+      "fields": [
+        "status"
       ]
     }
   ]
