@@ -3834,3 +3834,7 @@
 - canonical: Punkers Three
   aliases: []
   tags_origin_default: 本地
+# 2026-12-11 Max 確認：晚熟 Late Protocol 為本地團體（碳基賦格 演出）。
+- canonical: 晚熟 Late Protocol
+  aliases: ["碳基賦格"]
+  tags_origin_default: 本地

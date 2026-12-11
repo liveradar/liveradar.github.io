@@ -1,20 +1,3 @@
 {
-  "items": [
-    {
-      "raw_id": "440046",
-      "title_raw": "碳基賦格 Fugue in C(arbon)",
-      "url": "https://go.fansi.me/events/440046",
-      "source": "FANSI GO",
-      "reason": "artist_unrecognized",
-      "detail": null
-    },
-    {
-      "raw_id": "440046_202701301930",
-      "title_raw": "碳基賦格 Fugue in C(arbon)",
-      "url": "https://go.fansi.me/events/440046",
-      "source": "FANSI GO",
-      "reason": "artist_unrecognized",
-      "detail": null
-    }
-  ]
+  "items": []
 }

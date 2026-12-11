@@ -24191,8 +24191,12 @@
     },
     {
       "title_raw": "碳基賦格 Fugue in C(arbon)",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "晚熟 Late Protocol"
+      ],
+      "lineup": [
+        "晚熟 Late Protocol"
+      ],
       "is_festival": false,
       "venue": "野地方 Wild Lab",
       "city": "台北",
@@ -24205,7 +24209,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/440046",
       "sources": [
@@ -24216,7 +24222,7 @@
         }
       ],
       "first_seen_at": "2026-12-10T01:46:42.513Z",
-      "updated_at": "2026-12-10T01:46:42.513Z",
+      "updated_at": "2026-12-11T02:08:13.442Z",
       "id": "49b99df7421a0904",
       "merged_ids": [
         "49b99df7421a0904"
@@ -24224,8 +24230,12 @@
     },
     {
       "title_raw": "碳基賦格 Fugue in C(arbon)",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "晚熟 Late Protocol"
+      ],
+      "lineup": [
+        "晚熟 Late Protocol"
+      ],
       "is_festival": false,
       "venue": "野地方 Wild Lab",
       "city": "台北",
@@ -24238,7 +24248,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/440046",
       "sources": [
@@ -24249,7 +24261,7 @@
         }
       ],
       "first_seen_at": "2026-12-10T01:46:42.513Z",
-      "updated_at": "2026-12-10T01:46:42.513Z",
+      "updated_at": "2026-12-11T02:08:13.443Z",
       "id": "df8eda360e0aa46a",
       "merged_ids": [
         "df8eda360e0aa46a"
