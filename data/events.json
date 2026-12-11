@@ -17422,8 +17422,12 @@
     },
     {
       "title_raw": "【12/29 月半窩限定場】《漫漫笑出來》漫才Open mic ✿ 喜劇 ✿即興",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Open Mic"
+      ],
+      "lineup": [
+        "Open Mic"
+      ],
       "is_festival": false,
       "venue": "月半窩",
       "city": "台北",
@@ -17436,7 +17440,9 @@
       "tags_type": [
         "喜劇"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://comedyclub.kktix.cc/events/manman1229",
       "sources": [
@@ -17447,7 +17453,7 @@
         }
       ],
       "first_seen_at": "2026-12-10T01:54:30.628Z",
-      "updated_at": "2026-12-10T01:54:30.628Z",
+      "updated_at": "2026-12-11T02:01:36.606Z",
       "category": "喜劇",
       "id": "7206b2d8bb05219d",
       "merged_ids": [
@@ -18161,8 +18167,12 @@
     },
     {
       "title_raw": "Stand-up Comedy Open Mic｜Hosted by Chloe｜中英雙語 中文 + English｜12/14 MON",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Open Mic"
+      ],
+      "lineup": [
+        "Open Mic"
+      ],
       "is_festival": false,
       "venue": "Riff Bar",
       "city": "台北",
@@ -18175,7 +18185,9 @@
       "tags_type": [
         "喜劇"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://riffbartaipei.kktix.cc/events/chloe1214",
       "sources": [
@@ -18186,49 +18198,20 @@
         }
       ],
       "first_seen_at": "2026-12-10T01:54:30.635Z",
-      "updated_at": "2026-12-10T01:54:30.635Z",
+      "updated_at": "2026-12-11T02:01:36.610Z",
       "id": "72fded041055adbb",
       "merged_ids": [
         "72fded041055adbb"
       ]
     },
     {
-      "title_raw": "樹德科技大學演出製作I《魔術心》",
-      "headliners": [],
-      "lineup": [],
-      "is_festival": false,
-      "venue": "樹德科技大學行政大樓AB208實驗劇場",
-      "city": "高雄",
-      "date": "2026-12-20",
-      "time": "18:30",
-      "on_sale_at": null,
-      "price_min": null,
-      "price_max": null,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [],
-      "is_lottery": false,
-      "ticket_url": "https://magicinmind.kktix.cc/events/2ae338a4",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://magicinmind.kktix.cc/events/2ae338a4",
-          "raw_id": "2ae338a4"
-        }
-      ],
-      "first_seen_at": "2026-12-11T01:54:28.466Z",
-      "updated_at": "2026-12-11T01:56:00.115Z",
-      "id": "b59a58740cc46d55",
-      "merged_ids": [
-        "b59a58740cc46d55"
-      ]
-    },
-    {
       "title_raw": "Punkers Three 2027",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Punkers Three"
+      ],
+      "lineup": [
+        "Punkers Three"
+      ],
       "is_festival": false,
       "venue": "SUB LIVE",
       "city": "台北",
@@ -18241,7 +18224,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://pieceofcaketaiwan.kktix.cc/events/8fef82c3",
       "sources": [
@@ -18252,7 +18237,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T01:54:28.467Z",
-      "updated_at": "2026-12-11T01:54:28.467Z",
+      "updated_at": "2026-12-11T02:01:36.611Z",
       "id": "07315000c2c54398",
       "merged_ids": [
         "07315000c2c54398"
@@ -22620,8 +22605,14 @@
     },
     {
       "title_raw": "大範大聲（tua-pan tua-siann）Vol.03 波羅密 X 綠劉海 w/Special Guest 張鈺琪",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "波羅密",
+        "綠劉海"
+      ],
+      "lineup": [
+        "波羅密",
+        "綠劉海"
+      ],
       "is_festival": false,
       "venue": "野地方",
       "city": "台北",
@@ -22632,9 +22623,11 @@
       "price_max": 1200,
       "status": "on_sale",
       "tags_type": [
-        "專場"
+        "拼盤"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://www.indievox.com/activity/detail/27_iv04341ef",
       "sources": [
@@ -22645,7 +22638,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T01:43:44.765Z",
-      "updated_at": "2026-12-11T01:43:44.765Z",
+      "updated_at": "2026-12-11T02:01:36.612Z",
       "id": "e71eac6075b3640e",
       "merged_ids": [
         "e71eac6075b3640e"
@@ -26865,45 +26858,6 @@
       ]
     },
     {
-      "title_raw": "《YOASOBI ASIA 11-CITY DOME & STADIUM TOUR 2026-2027 超惑星 “SUPER PLANET” IN TAIPEI》事前寄送預購",
-      "headliners": [
-        "YOASOBI"
-      ],
-      "lineup": [
-        "YOASOBI"
-      ],
-      "is_festival": false,
-      "venue": "預購商品",
-      "city": "未知",
-      "date": "2027-01-09",
-      "time": "18:00",
-      "on_sale_at": null,
-      "price_min": null,
-      "price_max": null,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "日本"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://ticketplus.com.tw/activity/884ff302c7182785a16acfbc4795e160",
-      "first_seen_at": "2026-12-09T01:45:31.990Z",
-      "updated_at": "2026-12-09T01:45:31.990Z",
-      "sources": [
-        {
-          "name": "Ticket Plus",
-          "url": "https://ticketplus.com.tw/activity/884ff302c7182785a16acfbc4795e160",
-          "raw_id": "884ff302c7182785a16acfbc4795e160_d9ec7a52c1306696bcc330c85c96ace7"
-        }
-      ],
-      "id": "a3e9bc96fe058077",
-      "merged_ids": [
-        "a3e9bc96fe058077"
-      ]
-    },
-    {
       "title_raw": "步行者《城市裡的後搖》漢神洲際 專場",
       "headliners": [
         "步行者"
@@ -27743,8 +27697,12 @@
     },
     {
       "title_raw": "真心話是一種大冒險：吳沛芸創作專場",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "吳沛芸"
+      ],
+      "lineup": [
+        "吳沛芸"
+      ],
       "is_festival": false,
       "venue": "女巫店",
       "city": "台北",
@@ -27757,7 +27715,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://ticketplus.com.tw/activity/ad87311001888ca37abb40bfde1400d7",
       "sources": [
@@ -27768,7 +27728,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T01:45:01.305Z",
-      "updated_at": "2026-12-11T01:45:01.305Z",
+      "updated_at": "2026-12-11T02:01:36.612Z",
       "id": "f30d85826f9c59f4",
       "merged_ids": [
         "f30d85826f9c59f4"

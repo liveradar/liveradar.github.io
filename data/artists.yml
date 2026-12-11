@@ -3815,3 +3815,22 @@
 - canonical: PiXXiE
   aliases: []
   tags_origin_default: 亞洲其他
+# 2026-12-11 Max 指示：Open Mic 類型不先公布演出者，一律歸類本地（不論主持人來源），登記品牌名為 canonical。
+- canonical: Open Mic
+  aliases: ["Open mic"]
+  tags_origin_default: 本地
+# 2026-12-11 Max 指示：波羅密、綠劉海皆為本地樂團（大範大聲 Vol.03 演出者）。
+- canonical: 波羅密
+  aliases: []
+  tags_origin_default: 本地
+- canonical: 綠劉海
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-11 Max 指示：吳沛芸為本地歌手（創作專場）。
+- canonical: 吳沛芸
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-11 依據 Max 提供的票券頁說明：三團聯名 2027 年 1/22 回歸的龐克活動，演出者為本地龐克團（滅火器、胖虎等，多位演出者 → 登記品牌名，規則判定本地）。
+- canonical: Punkers Three
+  aliases: []
+  tags_origin_default: 本地

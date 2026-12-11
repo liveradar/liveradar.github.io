@@ -81,6 +81,15 @@
       "reason": "non_music_noise",
       "checked_at": "2026-12-11T01:54:28.464Z"
     },
+    "KKTIX|2ae338a4": {
+      "source": "KKTIX",
+      "raw_id": "2ae338a4",
+      "title_raw": "樹德科技大學演出製作I《魔術心》",
+      "url": "https://magicinmind.kktix.cc/events/2ae338a4",
+      "venue_raw": "樹德科技大學行政大樓AB208實驗劇場",
+      "reason": "non_music_noise",
+      "checked_at": "2026-12-11T02:01:36.578Z"
+    },
     "KKTIX|81cec3f7-copy-2": {
       "source": "KKTIX",
       "raw_id": "81cec3f7-copy-2",
@@ -125,15 +134,6 @@
       "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
       "reason": "outside_taiwan",
       "checked_at": "2026-12-11T01:54:28.465Z"
-    },
-    "KKTIX|betweenyouandme-2027": {
-      "source": "KKTIX",
-      "raw_id": "betweenyouandme-2027",
-      "title_raw": "岑寧兒 & 張貝芝 《between you and me…》 小巡演- 香港站",
-      "url": "https://kklivehk.kktix.cc/events/betweenyouandme-2027",
-      "venue_raw": "TIDES / Site 6, The Whampoa, 1 Tak On Street",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-12-04T01:56:15.936Z"
     },
     "KKTIX|c3a08ed4": {
       "source": "KKTIX",
@@ -243,15 +243,6 @@
       "reason": "non_music_noise",
       "checked_at": "2026-12-10T01:54:30.628Z"
     },
-    "KKTIX|guitarislit-hk-2026": {
-      "source": "KKTIX",
-      "raw_id": "guitarislit-hk-2026",
-      "title_raw": "Teddy F x Michael C - GUITAR IS LIT",
-      "url": "https://kklivehk.kktix.cc/events/guitarislit-hk-2026",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-12-04T01:56:15.935Z"
-    },
     "KKTIX|hvob-hk-2027": {
       "source": "KKTIX",
       "raw_id": "hvob-hk-2027",
@@ -278,15 +269,6 @@
       "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
       "reason": "outside_taiwan",
       "checked_at": "2026-12-11T01:54:28.468Z"
-    },
-    "KKTIX|levihongkong": {
-      "source": "KKTIX",
-      "raw_id": "levihongkong",
-      "title_raw": "LEVI in Hong Kong",
-      "url": "https://livenationelectronicasia.kktix.cc/events/levihongkong",
-      "venue_raw": "HALO Hong Kong / 33 Wyndham Street, Central",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-12-04T01:56:15.935Z"
     },
     "KKTIX|livepodcast20270123-1": {
       "source": "KKTIX",
@@ -341,15 +323,6 @@
       "venue_raw": "麥花臣場館 / MacPherson Stadium",
       "reason": "outside_taiwan",
       "checked_at": "2026-12-10T01:54:30.637Z"
-    },
-    "KKTIX|mixcheck-2026": {
-      "source": "KKTIX",
-      "raw_id": "mixcheck-2026",
-      "title_raw": "溫室雜草《MixCheck》專輯發片場 香港站",
-      "url": "https://kklivehk.kktix.cc/events/mixcheck-2026",
-      "venue_raw": "PORTAL / 1/F, The Burrow, 212 Choi Hung Road",
-      "reason": "outside_taiwan",
-      "checked_at": "2026-12-04T01:56:15.935Z"
     },
     "KKTIX|mla-2026": {
       "source": "KKTIX",
@@ -818,6 +791,15 @@
       "venue_raw": "台北 / 台北市大同區長安西路29號7樓",
       "reason": "non_music_noise",
       "checked_at": "2026-12-11T01:45:01.313Z"
+    },
+    "Ticket Plus|884ff302c7182785a16acfbc4795e160_d9ec7a52c1306696bcc330c85c96ace7": {
+      "source": "Ticket Plus",
+      "raw_id": "884ff302c7182785a16acfbc4795e160_d9ec7a52c1306696bcc330c85c96ace7",
+      "title_raw": "《YOASOBI ASIA 11-CITY DOME & STADIUM TOUR 2026-2027 超惑星 “SUPER PLANET” IN TAIPEI》事前寄送預購",
+      "url": "https://ticketplus.com.tw/activity/884ff302c7182785a16acfbc4795e160",
+      "venue_raw": "預購商品",
+      "reason": "non_music_noise",
+      "checked_at": "2026-12-11T02:01:36.581Z"
     },
     "Ticket Plus|aed80ffbe5435bbb1a98898fb288e6c8_89cc9e916a92b7e4af9673fd4b960fde": {
       "source": "Ticket Plus",
