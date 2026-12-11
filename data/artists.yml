@@ -3807,3 +3807,11 @@
 - canonical: 許郁瑛
   aliases: []
   tags_origin_default: 本地
+# 2026-12-11 排程查證：美波 Minami，覆面系日本歌姬（bella.tw 報導；e+ 日本巡演售票頁：愛知、大阪、東京）→ 日本。Taipei 站票務頁 title 為 "Minami Timesick Traveler 2027"。
+- canonical: Minami
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-11 排程查證：泰國偶像團體，主辦的 PiXXiE Tales Concert 在曼谷 IMPACT Arena 舉行（tonboriday、The Beat Bangkok 報導）→ 亞洲其他。Taiwan fancon 頁面本身未能讀到，身分由團名比對。
+- canonical: PiXXiE
+  aliases: []
+  tags_origin_default: 亞洲其他
