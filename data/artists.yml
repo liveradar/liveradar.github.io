@@ -1298,12 +1298,32 @@
 - canonical: 林潔心
   aliases: []
   tags_origin_default: 本地
-# 2026-12-14 排程：俱樂部派對（The Wall 2026-to-27 跨年系列），多位演出者 → 登記品牌名，規則判定本地（待 Max 確認：搜尋查無此品牌的演出者資料，是依「派對一律本地」規則判定）
+# 2026-12-14 排程：俱樂部派對（The Wall 2026-to-27 跨年系列），多位演出者 → 登記品牌名，規則判定本地。2026-12-14 Max 確認：演出陣容（內場：普通隊長、台北夜遊、應聲倒地、blu mush、Super Napkin；走廊：倒數計時、emoment、波羅密、GUNPOINT、And After Party…）演出者皆為本地 → 本地
 - canonical: 反煙火俱樂部
   aliases: []
   tags_origin_default: 本地
-# 2026-12-14 排程：「肩膀的膀是膀胱的龐」系列派對，多位演出者（聚在這、包皮4skin、Veg Out、渣男迷幻）→ 登記系列名，規則判定本地（待 Max 確認：搜尋查無此系列資料，是依「派對一律本地」規則判定）
+# 2026-12-14 排程：「肩膀的膀是膀胱的龐」系列派對，多位演出者（聚在這、包皮4skin、Veg Out、渣男迷幻）→ 登記系列名，規則判定本地。2026-12-14 Max 確認：演出陣容（聚在這、包皮4skin、Veg Out、渣男迷幻）皆為本地 → 本地
 - canonical: 肩膀的膀是膀胱的龐
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-14 Max 指示：本地（活動介紹寫有演出陣容：脫皮可頌Fragile Croissant、深潛者Deep Ones、搖滾條碼Rock Code）→ 登記活動名稱
+- canonical: 您好，我聽一下
+  aliases: ["您好,我聽一下"]  # 標題經 NFKC 正規化後全形逗號會變半形，需登記半形別名才能比對
+  tags_origin_default: 本地
+# 2026-12-14 Max 指示：本地（POPERA 2027 為本地）
+- canonical: POPERA
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-14 Max 指示：本地（MOON DANCE RADIO SILENT NIGHT，Pipe Live House）
+- canonical: MOON DANCE RADIO SILENT NIGHT
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-14 Max 指示：本地（《Golden VTimes》今夜有光）
+- canonical: Golden VTimes
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-14 Max 指示：本地（李縉加《所有流浪的起點》首張個人EP發行巡迴演出）
+- canonical: 李縉加
   aliases: []
   tags_origin_default: 本地
 
