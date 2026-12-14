@@ -1278,6 +1278,34 @@
 - canonical: 隨性  # ⚠️ 常見詞（隨性/casual），查證是真的台語歌手（查證：nicetoseeyou.kktix.cc）
   aliases: []
   tags_origin_default: 本地
+# 2026-12-14 排程查證：標題即寫「日本迷幻搖滾樂團」；NiEW Media 藝人頁（2026 年專輯、日本全國巡演），無台灣成名紀錄 → 日本（票券頁 ibon 40158）
+- canonical: Gateballers
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-14 排程查證：TVBS 報導稱 M.O.N.T 為 K-pop 團體，首次完整體來台演唱會（Dcard 相關貼文）；票券標題「M.O.N.T PLAY-ON WINTER EDITION in TAIPEI」對得上 → 韓國（票券頁 lingchenpai.kktix.cc）
+- canonical: M.O.N.T
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-14 排程查證：EVAN（李熙承，前 ENHYPEN 成員）韓媒（Korea Times、Khan 體育、JoongAng）報導 2026 單飛、2027/1/30-31 仁川 Naver Arena 粉絲見面會；票券標題「EVAN FAN LIVE 'EVERLASTING'」對得上 → 韓國（票券頁 sports.khan.co.kr 報導對照）
+- canonical: EVAN
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-14 排程查證：tiny yawn 為日本獨立樂團，EP 由日本廠牌 Oaiko 發行，首場巡演全在日本（名古屋、東京 Shibuya WWW、大阪 Pangea；Pia 報導）；未見台灣成名紀錄 → 日本（票券頁 go.fansi.me 140018）
+- canonical: tiny yawn
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-14 排程查證：台灣選秀出身（《大嘻哈時代2》爆紅），台灣媒體（三立、TVBS、Marie Claire 台灣）報導其專輯與演出 → 本地（票券頁 tixcraft 林潔心 2nd concert）
+- canonical: 林潔心
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-14 排程：俱樂部派對（The Wall 2026-to-27 跨年系列），多位演出者 → 登記品牌名，規則判定本地（待 Max 確認：搜尋查無此品牌的演出者資料，是依「派對一律本地」規則判定）
+- canonical: 反煙火俱樂部
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-14 排程：「肩膀的膀是膀胱的龐」系列派對，多位演出者（聚在這、包皮4skin、Veg Out、渣男迷幻）→ 登記系列名，規則判定本地（待 Max 確認：搜尋查無此系列資料，是依「派對一律本地」規則判定）
+- canonical: 肩膀的膀是膀胱的龐
+  aliases: []
+  tags_origin_default: 本地
 
 # 2026-09-21 待複核清單補檔
 - canonical: 殘殺邪教
