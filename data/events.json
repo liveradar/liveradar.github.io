@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:53:12.476Z",
+  "generated_at": "2026-12-15T01:52:56.492Z",
   "events": [
     {
       "title_raw": "2027大港開唱X國泰世華銀行【身心障礙票券】",
@@ -81,7 +81,7 @@
       "on_sale_at": null,
       "price_min": 2100,
       "price_max": 2100,
-      "status": "on_sale",
+      "status": "sold_out",
       "tags_type": [
         "專場"
       ],
@@ -98,7 +98,7 @@
         }
       ],
       "first_seen_at": "2026-10-20T02:17:57.319Z",
-      "updated_at": "2026-12-11T01:54:28.480Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
       "run_key": "tixcraft:26_cosmos",
       "id": "363e34e69680288f",
       "merged_ids": [
@@ -111,7 +111,7 @@
           "time": "20:00",
           "venue": "Legacy TERA",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2026-12-18",
@@ -125,7 +125,7 @@
           "time": "20:00",
           "venue": "LIVE WAREHOUSE",
           "city": "高雄",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-01-02",
@@ -148,6 +148,9 @@
           "city": "台中",
           "status": "sold_out"
         }
+      ],
+      "updated_fields": [
+        "status"
       ]
     },
     {
@@ -843,7 +846,7 @@
           "time": "19:30",
           "venue": "臺北市藝文推廣處城市舞台",
           "city": "台北",
-          "status": "sold_out"
+          "status": "on_sale"
         },
         {
           "date": "2026-12-27",
@@ -857,7 +860,7 @@
           "time": "19:30",
           "venue": "臺北市藝文推廣處城市舞台",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-01-02",
@@ -1168,6 +1171,51 @@
       ]
     },
     {
+      "title_raw": "音樂劇《阿媽的比基尼》SHOWCASE",
+      "headliners": [],
+      "lineup": [],
+      "is_festival": false,
+      "venue": "臺北市藝文推廣處城市舞台",
+      "city": "台北",
+      "date": "2027-02-14",
+      "time": "14:30",
+      "on_sale_at": null,
+      "price_min": null,
+      "price_max": null,
+      "status": "on_sale",
+      "tags_type": [
+        "音樂劇"
+      ],
+      "tags_origin": [],
+      "is_lottery": false,
+      "ticket_url": "https://www.opentix.life/event/2127310693560922113",
+      "sources": [
+        {
+          "name": "OPENTIX",
+          "url": "https://www.opentix.life/event/2127310693560922113",
+          "raw_id": "opentix:2127310693560922113:臺北市藝文推廣處城市舞台"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:45:27.424Z",
+      "updated_at": "2026-12-15T01:45:27.424Z",
+      "category": "音樂劇",
+      "run_key": "opentix:2127310693560922113:臺北市藝文推廣處城市舞台",
+      "id": "93770d90f16545eb",
+      "merged_ids": [
+        "93770d90f16545eb"
+      ],
+      "date_end": "2027-02-14",
+      "sessions": [
+        {
+          "date": "2027-02-14",
+          "time": "14:30",
+          "venue": "臺北市藝文推廣處城市舞台",
+          "city": "台北",
+          "status": "on_sale"
+        }
+      ]
+    },
+    {
       "title_raw": "《有你的所在》人間條件音樂劇 讀劇音樂會",
       "headliners": [],
       "lineup": [],
@@ -1238,7 +1286,7 @@
       "on_sale_at": null,
       "price_min": 600,
       "price_max": 600,
-      "status": "on_sale",
+      "status": "sold_out",
       "tags_type": [
         "音樂劇"
       ],
@@ -1253,7 +1301,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T01:45:33.313Z",
-      "updated_at": "2026-12-14T01:45:33.313Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
       "category": "音樂劇",
       "run_key": "opentix:2128679150571884545:禾禾文化空間",
       "id": "52c6d0982f2cf49b",
@@ -1267,21 +1315,21 @@
           "time": "14:30",
           "venue": "禾禾文化空間",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-02-20",
           "time": "19:30",
           "venue": "禾禾文化空間",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-02-21",
           "time": "14:30",
           "venue": "禾禾文化空間",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-02-21",
@@ -1290,6 +1338,9 @@
           "city": "台北",
           "status": "sold_out"
         }
+      ],
+      "updated_fields": [
+        "status"
       ]
     },
     {
@@ -2680,7 +2731,7 @@
           "time": "17:30",
           "venue": "富岡火車站",
           "city": "桃園",
-          "status": "on_sale"
+          "status": "sold_out"
         }
       ]
     },
@@ -3137,9 +3188,6 @@
           "city": "台北",
           "status": "on_sale"
         }
-      ],
-      "updated_fields": [
-        "date_end"
       ]
     },
     {
@@ -4441,7 +4489,7 @@
           "time": "11:30",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-18",
@@ -4630,7 +4678,7 @@
           "time": "16:20",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-18",
@@ -6562,7 +6610,7 @@
           "time": "16:30",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-23",
@@ -6828,7 +6876,7 @@
           "time": "13:20",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-24",
@@ -7108,35 +7156,35 @@
           "time": "10:50",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-25",
           "time": "11:00",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-25",
           "time": "11:10",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-25",
           "time": "11:20",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-25",
           "time": "11:30",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-25",
@@ -7472,7 +7520,7 @@
           "time": "10:20",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-26",
@@ -7570,7 +7618,7 @@
           "time": "12:40",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-26",
@@ -7619,7 +7667,7 @@
           "time": "14:10",
           "venue": "國家兩廳院實驗劇場",
           "city": "台北",
-          "status": "on_sale"
+          "status": "sold_out"
         },
         {
           "date": "2027-03-26",
@@ -8737,6 +8785,72 @@
       ]
     },
     {
+      "title_raw": "島嶼解離首部曲《搞丟了！》",
+      "headliners": [],
+      "lineup": [],
+      "is_festival": false,
+      "venue": "駁二正港小劇場",
+      "city": "高雄",
+      "date": "2027-04-16",
+      "time": "19:30",
+      "on_sale_at": null,
+      "price_min": 600,
+      "price_max": 1000,
+      "status": "on_sale",
+      "tags_type": [
+        "舞台劇"
+      ],
+      "tags_origin": [],
+      "is_lottery": false,
+      "ticket_url": "https://www.opentix.life/event/2128784466206797825",
+      "sources": [
+        {
+          "name": "OPENTIX",
+          "url": "https://www.opentix.life/event/2128784466206797825",
+          "raw_id": "opentix:2128784466206797825:駁二正港小劇場"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:45:27.570Z",
+      "updated_at": "2026-12-15T01:45:27.570Z",
+      "category": "舞台劇",
+      "run_key": "opentix:2128784466206797825:駁二正港小劇場",
+      "id": "5e0a924b833c9ee1",
+      "merged_ids": [
+        "5e0a924b833c9ee1"
+      ],
+      "date_end": "2027-04-18",
+      "sessions": [
+        {
+          "date": "2027-04-16",
+          "time": "19:30",
+          "venue": "駁二正港小劇場",
+          "city": "高雄",
+          "status": "on_sale"
+        },
+        {
+          "date": "2027-04-17",
+          "time": "14:30",
+          "venue": "駁二正港小劇場",
+          "city": "高雄",
+          "status": "on_sale"
+        },
+        {
+          "date": "2027-04-17",
+          "time": "19:30",
+          "venue": "駁二正港小劇場",
+          "city": "高雄",
+          "status": "on_sale"
+        },
+        {
+          "date": "2027-04-18",
+          "time": "14:30",
+          "venue": "駁二正港小劇場",
+          "city": "高雄",
+          "status": "on_sale"
+        }
+      ]
+    },
+    {
       "title_raw": "2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》",
       "headliners": [],
       "lineup": [],
@@ -8863,6 +8977,310 @@
           "time": "14:30",
           "venue": "水源劇場",
           "city": "台北",
+          "status": "on_sale"
+        }
+      ]
+    },
+    {
+      "title_raw": "【相聲瓦舍】《嘿名單》",
+      "headliners": [
+        "相聲瓦舍"
+      ],
+      "lineup": [
+        "相聲瓦舍"
+      ],
+      "is_festival": false,
+      "venue": "臺北市政大樓親子劇場",
+      "city": "台北",
+      "date": "2027-04-16",
+      "time": "19:30",
+      "on_sale_at": null,
+      "price_min": 600,
+      "price_max": 2000,
+      "status": "on_sale",
+      "tags_type": [
+        "舞台劇"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.opentix.life/event/2120101429201674241",
+      "sources": [
+        {
+          "name": "OPENTIX",
+          "url": "https://www.opentix.life/event/2120101429201674241",
+          "raw_id": "opentix:2120101429201674241:臺北市政大樓親子劇場"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:45:27.573Z",
+      "updated_at": "2026-12-15T01:45:27.573Z",
+      "category": "舞台劇",
+      "run_key": "opentix:2120101429201674241:臺北市政大樓親子劇場",
+      "id": "efde55aa30f55012",
+      "merged_ids": [
+        "efde55aa30f55012"
+      ],
+      "date_end": "2027-04-18",
+      "sessions": [
+        {
+          "date": "2027-04-16",
+          "time": "19:30",
+          "venue": "臺北市政大樓親子劇場",
+          "city": "台北",
+          "status": "on_sale"
+        },
+        {
+          "date": "2027-04-17",
+          "time": "14:30",
+          "venue": "臺北市政大樓親子劇場",
+          "city": "台北",
+          "status": "on_sale"
+        },
+        {
+          "date": "2027-04-17",
+          "time": "19:30",
+          "venue": "臺北市政大樓親子劇場",
+          "city": "台北",
+          "status": "on_sale"
+        },
+        {
+          "date": "2027-04-18",
+          "time": "14:30",
+          "venue": "臺北市政大樓親子劇場",
+          "city": "台北",
+          "status": "on_sale"
+        }
+      ]
+    },
+    {
+      "title_raw": "【相聲瓦舍】《嘿名單》",
+      "headliners": [
+        "相聲瓦舍"
+      ],
+      "lineup": [
+        "相聲瓦舍"
+      ],
+      "is_festival": false,
+      "venue": "基隆表演藝術中心演藝廳",
+      "city": "基隆",
+      "date": "2027-05-08",
+      "time": "14:30",
+      "on_sale_at": null,
+      "price_min": 400,
+      "price_max": 1500,
+      "status": "on_sale",
+      "tags_type": [
+        "舞台劇"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.opentix.life/event/2120101429201674241",
+      "sources": [
+        {
+          "name": "OPENTIX",
+          "url": "https://www.opentix.life/event/2120101429201674241",
+          "raw_id": "opentix:2120101429201674241:基隆表演藝術中心演藝廳"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:45:27.574Z",
+      "updated_at": "2026-12-15T01:45:27.574Z",
+      "category": "舞台劇",
+      "run_key": "opentix:2120101429201674241:基隆表演藝術中心演藝廳",
+      "id": "5dec5bfdebe8488a",
+      "merged_ids": [
+        "5dec5bfdebe8488a"
+      ],
+      "date_end": "2027-05-08",
+      "sessions": [
+        {
+          "date": "2027-05-08",
+          "time": "14:30",
+          "venue": "基隆表演藝術中心演藝廳",
+          "city": "基隆",
+          "status": "on_sale"
+        }
+      ]
+    },
+    {
+      "title_raw": "【相聲瓦舍】《嘿名單》",
+      "headliners": [
+        "相聲瓦舍"
+      ],
+      "lineup": [
+        "相聲瓦舍"
+      ],
+      "is_festival": false,
+      "venue": "中壢藝術館音樂廳",
+      "city": "桃園",
+      "date": "2027-05-15",
+      "time": "14:30",
+      "on_sale_at": null,
+      "price_min": 600,
+      "price_max": 2000,
+      "status": "on_sale",
+      "tags_type": [
+        "舞台劇"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.opentix.life/event/2120101429201674241",
+      "sources": [
+        {
+          "name": "OPENTIX",
+          "url": "https://www.opentix.life/event/2120101429201674241",
+          "raw_id": "opentix:2120101429201674241:中壢藝術館音樂廳"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:45:27.574Z",
+      "updated_at": "2026-12-15T01:45:27.574Z",
+      "category": "舞台劇",
+      "run_key": "opentix:2120101429201674241:中壢藝術館音樂廳",
+      "id": "0d87068a38ed162c",
+      "merged_ids": [
+        "0d87068a38ed162c"
+      ],
+      "date_end": "2027-05-15",
+      "sessions": [
+        {
+          "date": "2027-05-15",
+          "time": "14:30",
+          "venue": "中壢藝術館音樂廳",
+          "city": "桃園",
+          "status": "on_sale"
+        },
+        {
+          "date": "2027-05-15",
+          "time": "19:30",
+          "venue": "中壢藝術館音樂廳",
+          "city": "桃園",
+          "status": "on_sale"
+        }
+      ]
+    },
+    {
+      "title_raw": "【相聲瓦舍】《嘿名單》",
+      "headliners": [
+        "相聲瓦舍"
+      ],
+      "lineup": [
+        "相聲瓦舍"
+      ],
+      "is_festival": false,
+      "venue": "衛武營國家藝術文化中心戲劇院",
+      "city": "高雄",
+      "date": "2027-05-22",
+      "time": "14:30",
+      "on_sale_at": null,
+      "price_min": 600,
+      "price_max": 2000,
+      "status": "on_sale",
+      "tags_type": [
+        "舞台劇"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.opentix.life/event/2120101429201674241",
+      "sources": [
+        {
+          "name": "OPENTIX",
+          "url": "https://www.opentix.life/event/2120101429201674241",
+          "raw_id": "opentix:2120101429201674241:衛武營國家藝術文化中心戲劇院"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:45:27.574Z",
+      "updated_at": "2026-12-15T01:45:27.574Z",
+      "category": "舞台劇",
+      "run_key": "opentix:2120101429201674241:衛武營國家藝術文化中心戲劇院",
+      "id": "7bf5247b88bd3e28",
+      "merged_ids": [
+        "7bf5247b88bd3e28"
+      ],
+      "date_end": "2027-05-23",
+      "sessions": [
+        {
+          "date": "2027-05-22",
+          "time": "14:30",
+          "venue": "衛武營國家藝術文化中心戲劇院",
+          "city": "高雄",
+          "status": "on_sale"
+        },
+        {
+          "date": "2027-05-23",
+          "time": "14:30",
+          "venue": "衛武營國家藝術文化中心戲劇院",
+          "city": "高雄",
+          "status": "on_sale"
+        }
+      ]
+    },
+    {
+      "title_raw": "【相聲瓦舍】《嘿名單》",
+      "headliners": [
+        "相聲瓦舍"
+      ],
+      "lineup": [
+        "相聲瓦舍"
+      ],
+      "is_festival": false,
+      "venue": "臺中國家歌劇院中劇院",
+      "city": "台中",
+      "date": "2027-05-29",
+      "time": "14:30",
+      "on_sale_at": null,
+      "price_min": 600,
+      "price_max": 2000,
+      "status": "on_sale",
+      "tags_type": [
+        "舞台劇"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.opentix.life/event/2120101429201674241",
+      "sources": [
+        {
+          "name": "OPENTIX",
+          "url": "https://www.opentix.life/event/2120101429201674241",
+          "raw_id": "opentix:2120101429201674241:臺中國家歌劇院中劇院"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:45:27.575Z",
+      "updated_at": "2026-12-15T01:45:27.575Z",
+      "category": "舞台劇",
+      "run_key": "opentix:2120101429201674241:臺中國家歌劇院中劇院",
+      "id": "9f842060f4d70741",
+      "merged_ids": [
+        "9f842060f4d70741"
+      ],
+      "date_end": "2027-05-30",
+      "sessions": [
+        {
+          "date": "2027-05-29",
+          "time": "14:30",
+          "venue": "臺中國家歌劇院中劇院",
+          "city": "台中",
+          "status": "on_sale"
+        },
+        {
+          "date": "2027-05-29",
+          "time": "19:30",
+          "venue": "臺中國家歌劇院中劇院",
+          "city": "台中",
+          "status": "on_sale"
+        },
+        {
+          "date": "2027-05-30",
+          "time": "14:30",
+          "venue": "臺中國家歌劇院中劇院",
+          "city": "台中",
           "status": "on_sale"
         }
       ]
@@ -9648,7 +10066,7 @@
       "on_sale_at": null,
       "price_min": 1200,
       "price_max": 2500,
-      "status": "sold_out",
+      "status": "on_sale",
       "tags_type": [
         "喜劇"
       ],
@@ -9663,7 +10081,7 @@
         }
       ],
       "first_seen_at": "2026-11-13T01:45:54.140Z",
-      "updated_at": "2026-12-08T08:18:31.913Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
       "category": "喜劇",
       "run_key": "opentix:2119686746614915073:Zepp New Taipei",
       "id": "8524f51e1ff54e0f",
@@ -9684,54 +10102,18 @@
           "time": "14:30",
           "venue": "Zepp New Taipei",
           "city": "新北",
-          "status": "sold_out"
+          "status": "on_sale"
         },
         {
           "date": "2026-12-26",
           "time": "19:30",
           "venue": "Zepp New Taipei",
           "city": "新北",
-          "status": "sold_out"
-        }
-      ]
-    },
-    {
-      "title_raw": "go!go!vanillas Asia Tour 2026 in Taipei",
-      "headliners": [
-        "go!go!vanillas"
-      ],
-      "lineup": [
-        "go!go!vanillas"
-      ],
-      "is_festival": false,
-      "venue": "The Wall Live House",
-      "city": "台北",
-      "date": "2026-12-14",
-      "time": "20:00",
-      "on_sale_at": null,
-      "price_min": 1000,
-      "price_max": 1780,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "日本"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://emergelivehouse2.kktix.cc/events/uhdry",
-      "first_seen_at": "2026-09-22T06:17:14.690Z",
-      "updated_at": "2026-09-23T02:25:20.119Z",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://emergelivehouse2.kktix.cc/events/uhdry",
-          "raw_id": "uhdry"
+          "status": "on_sale"
         }
       ],
-      "id": "a0ba83e23ee58a57",
-      "merged_ids": [
-        "a0ba83e23ee58a57"
+      "updated_fields": [
+        "status"
       ]
     },
     {
@@ -10234,11 +10616,6 @@
           "name": "KKTIX",
           "url": "https://createwonderfullife.kktix.cc/events/5688d9b2",
           "raw_id": "5688d9b2"
-        },
-        {
-          "name": "KKTIX",
-          "url": "https://createwonderfullife.kktix.cc/events/339d88a-a01",
-          "raw_id": "339d88a-a01"
         }
       ],
       "id": "d389bbfeceee62b2",
@@ -11156,11 +11533,6 @@
           "name": "KKTIX",
           "url": "https://binliveco.kktix.cc/events/sbgr02",
           "raw_id": "sbgr02"
-        },
-        {
-          "name": "KKTIX",
-          "url": "https://binliveco.kktix.cc/events/sbgr01",
-          "raw_id": "sbgr01"
         }
       ],
       "id": "53ae1d35733f55da",
@@ -11395,6 +11767,11 @@
           "name": "KKTIX",
           "url": "https://spaceport.kktix.cc/events/tgx2027-a01",
           "raw_id": "tgx2027-a01"
+        },
+        {
+          "name": "KKTIX",
+          "url": "https://spaceport.kktix.cc/events/tgx2027-a02",
+          "raw_id": "tgx2027-a02"
         }
       ],
       "id": "62a4031bd4e8caac",
@@ -11553,11 +11930,6 @@
           "name": "KKTIX",
           "url": "https://rockrecords.kktix.cc/events/ai3fr4m",
           "raw_id": "ai3fr4m"
-        },
-        {
-          "name": "KKTIX",
-          "url": "https://rockrecords.kktix.cc/events/br6fe6n",
-          "raw_id": "br6fe6n"
         }
       ],
       "id": "0a15bc85217aa102",
@@ -11597,11 +11969,6 @@
           "name": "KKTIX",
           "url": "https://asiamedia-2.kktix.cc/events/vretar01",
           "raw_id": "vretar01"
-        },
-        {
-          "name": "KKTIX",
-          "url": "https://asiamedia-2.kktix.cc/events/vretar02",
-          "raw_id": "vretar02"
         }
       ],
       "id": "be4ac0e698d6ff97",
@@ -11797,6 +12164,11 @@
           "name": "KKTIX",
           "url": "https://yourunproduction.kktix.cc/events/hc88d09e",
           "raw_id": "hc88d09e"
+        },
+        {
+          "name": "KKTIX",
+          "url": "https://yourunproduction.kktix.cc/events/mfe957d3",
+          "raw_id": "mfe957d3"
         }
       ],
       "id": "c82c9717bcdb9bbb",
@@ -11836,50 +12208,16 @@
           "name": "KKTIX",
           "url": "https://yourunproduction.kktix.cc/events/27c89790",
           "raw_id": "27c89790"
+        },
+        {
+          "name": "KKTIX",
+          "url": "https://yourunproduction.kktix.cc/events/f2355521",
+          "raw_id": "f2355521"
         }
       ],
       "id": "6ac622ee8e466898",
       "merged_ids": [
         "6ac622ee8e466898"
-      ]
-    },
-    {
-      "title_raw": "Romantic Theater invites “ 曽我部惠一 ” w/謝明諺",
-      "headliners": [
-        "謝明諺"
-      ],
-      "lineup": [
-        "謝明諺"
-      ],
-      "is_festival": false,
-      "venue": "玉成戲院錄音室",
-      "city": "台北",
-      "date": "2026-12-14",
-      "time": "20:00",
-      "on_sale_at": null,
-      "price_min": 800,
-      "price_max": 1600,
-      "status": "sold_out",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "本地"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://romanticoffice.kktix.cc/events/keiichisokabe2026",
-      "first_seen_at": "2026-11-11T02:00:26.966Z",
-      "updated_at": "2026-11-11T02:00:26.966Z",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://romanticoffice.kktix.cc/events/keiichisokabe2026",
-          "raw_id": "keiichisokabe2026"
-        }
-      ],
-      "id": "dcb720ed42861583",
-      "merged_ids": [
-        "dcb720ed42861583"
       ]
     },
     {
@@ -12070,11 +12408,6 @@
           "name": "KKTIX",
           "url": "https://emergelivehouse2.kktix.cc/events/242f178e",
           "raw_id": "242f178e"
-        },
-        {
-          "name": "KKTIX",
-          "url": "https://emergelivehouse2.kktix.cc/events/73954364",
-          "raw_id": "73954364"
         }
       ],
       "id": "264bc6f6fb9eda0e",
@@ -13221,11 +13554,6 @@
           "name": "KKTIX",
           "url": "https://spaceport.kktix.cc/events/bobbynopeace01",
           "raw_id": "bobbynopeace01"
-        },
-        {
-          "name": "KKTIX",
-          "url": "https://spaceport.kktix.cc/events/bobbynopeace02",
-          "raw_id": "bobbynopeace02"
         }
       ],
       "id": "f2a84edf5ad1f55d",
@@ -14494,56 +14822,11 @@
           "name": "KKTIX",
           "url": "https://spaceport.kktix.cc/events/winjay-02",
           "raw_id": "winjay-02"
-        },
-        {
-          "name": "KKTIX",
-          "url": "https://spaceport.kktix.cc/events/winjay-01",
-          "raw_id": "winjay-01"
         }
       ],
       "id": "77841b852c18b12b",
       "merged_ids": [
         "77841b852c18b12b"
-      ]
-    },
-    {
-      "title_raw": "【16:00】LIVE IN ASIA JASON CHENY TAIPEI 2027",
-      "headliners": [
-        "JASON CHENY"
-      ],
-      "lineup": [
-        "JASON CHENY"
-      ],
-      "is_festival": false,
-      "venue": "Zepp New Taipei",
-      "city": "新北",
-      "date": "2027-05-29",
-      "time": "16:00",
-      "on_sale_at": null,
-      "price_min": 1100,
-      "price_max": 2800,
-      "status": "sold_out",
-      "tags_type": [
-        "專場",
-        "喜劇"
-      ],
-      "tags_origin": [
-        "本地"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://strnetwork.kktix.cc/events/6a09f87d",
-      "first_seen_at": "2026-12-08T08:18:31.882Z",
-      "updated_at": "2026-12-08T08:18:31.882Z",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://strnetwork.kktix.cc/events/6a09f87d",
-          "raw_id": "6a09f87d"
-        }
-      ],
-      "id": "67e8cb84d58286c2",
-      "merged_ids": [
-        "67e8cb84d58286c2"
       ]
     },
     {
@@ -14899,84 +15182,6 @@
       ]
     },
     {
-      "title_raw": "Stand-up Comedy Open Mic｜Hosted by Chloe｜中英雙語 中文 + English｜12/14 MON",
-      "headliners": [
-        "Open Mic"
-      ],
-      "lineup": [
-        "Open Mic"
-      ],
-      "is_festival": false,
-      "venue": "Riff Bar",
-      "city": "台北",
-      "date": "2026-12-14",
-      "time": "20:00",
-      "on_sale_at": null,
-      "price_min": null,
-      "price_max": null,
-      "status": "on_sale",
-      "tags_type": [
-        "喜劇"
-      ],
-      "tags_origin": [
-        "本地"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://riffbartaipei.kktix.cc/events/chloe1214",
-      "first_seen_at": "2026-12-10T01:54:30.635Z",
-      "updated_at": "2026-12-11T02:01:36.610Z",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://riffbartaipei.kktix.cc/events/chloe1214",
-          "raw_id": "chloe1214"
-        }
-      ],
-      "id": "72fded041055adbb",
-      "merged_ids": [
-        "72fded041055adbb"
-      ]
-    },
-    {
-      "title_raw": "Punkers Three 2027",
-      "headliners": [
-        "Punkers Three"
-      ],
-      "lineup": [
-        "Punkers Three"
-      ],
-      "is_festival": false,
-      "venue": "SUB LIVE",
-      "city": "台北",
-      "date": "2027-01-22",
-      "time": "19:30",
-      "on_sale_at": "2026-12-14T12:00:00+08:00",
-      "price_min": 600,
-      "price_max": 1200,
-      "status": "announced",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "本地"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://pieceofcaketaiwan.kktix.cc/events/8fef82c3",
-      "first_seen_at": "2026-12-11T01:54:28.467Z",
-      "updated_at": "2026-12-11T02:01:36.611Z",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://pieceofcaketaiwan.kktix.cc/events/8fef82c3",
-          "raw_id": "8fef82c3"
-        }
-      ],
-      "id": "07315000c2c54398",
-      "merged_ids": [
-        "07315000c2c54398"
-      ]
-    },
-    {
       "title_raw": "《亂世巨星Vol.2》Asia All Star : 台北嘻哈派對",
       "headliners": [
         "亂世巨星"
@@ -15040,6 +15245,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://thewalllivehouse.kktix.cc/events/thewall2026to27",
+      "first_seen_at": "2026-12-14T01:53:12.442Z",
+      "updated_at": "2026-12-14T01:54:56.110Z",
       "sources": [
         {
           "name": "KKTIX",
@@ -15047,8 +15254,6 @@
           "raw_id": "thewall2026to27"
         }
       ],
-      "first_seen_at": "2026-12-14T01:53:12.442Z",
-      "updated_at": "2026-12-14T01:54:56.110Z",
       "id": "61f93bf9ad8809fd",
       "merged_ids": [
         "61f93bf9ad8809fd"
@@ -15079,6 +15284,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://baodaorecords.kktix.cc/events/u58dse",
+      "first_seen_at": "2026-12-09T01:53:31.225Z",
+      "updated_at": "2026-12-14T01:53:12.475Z",
       "sources": [
         {
           "name": "KKTIX",
@@ -15086,17 +15293,407 @@
           "raw_id": "u58dse"
         }
       ],
-      "first_seen_at": "2026-12-09T01:53:31.225Z",
-      "updated_at": "2026-12-14T01:53:12.475Z",
       "id": "7c7b81819983b17b",
       "merged_ids": [
         "7c7b81819983b17b"
+      ]
+    },
+    {
+      "title_raw": "Broken Social Scene Live in Taipei 2027",
+      "headliners": [
+        "Broken Social Scene"
+      ],
+      "lineup": [
+        "Broken Social Scene"
+      ],
+      "is_festival": false,
+      "venue": "Legacy Taipei",
+      "city": "台北",
+      "date": "2027-03-28",
+      "time": "19:00",
+      "on_sale_at": null,
+      "price_min": 1090,
+      "price_max": 2180,
+      "status": "sold_out",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "歐美"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://youngteam.kktix.cc/events/bss2027",
+      "first_seen_at": "2026-12-08T08:18:31.881Z",
+      "updated_at": "2026-12-14T01:53:12.475Z",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://youngteam.kktix.cc/events/bss2027",
+          "raw_id": "bss2027"
+        }
+      ],
+      "id": "92b528d55e0e4259",
+      "merged_ids": [
+        "92b528d55e0e4259"
+      ]
+    },
+    {
+      "title_raw": "2027 熱NOW忘年會 高雄場",
+      "headliners": [
+        "熱NOW"
+      ],
+      "lineup": [
+        "熱NOW"
+      ],
+      "is_festival": false,
+      "venue": "海邊的卡夫卡-高流店",
+      "city": "高雄",
+      "date": "2027-01-09",
+      "time": "14:00",
+      "on_sale_at": null,
+      "price_min": 1380,
+      "price_max": 1380,
+      "status": "sold_out",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://thelittlesong.kktix.cc/events/gfts2027kh",
+      "first_seen_at": "2026-12-10T01:54:30.635Z",
+      "updated_at": "2026-12-14T01:53:12.475Z",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://thelittlesong.kktix.cc/events/gfts2027kh",
+          "raw_id": "gfts2027kh"
+        }
+      ],
+      "id": "2500f95f569e9f03",
+      "merged_ids": [
+        "2500f95f569e9f03"
+      ]
+    },
+    {
+      "title_raw": "[13:00場]【2026 NTX ASIA TOUR: FAN CONCERT IN TAIPEI】",
+      "headliners": [
+        "NTX"
+      ],
+      "lineup": [
+        "NTX"
+      ],
+      "is_festival": false,
+      "venue": "花漾展演空間",
+      "city": "台北",
+      "date": "2026-12-20",
+      "time": "13:00",
+      "on_sale_at": null,
+      "price_min": 1740,
+      "price_max": 3480,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "韓國"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://lingchenpai.kktix.cc/events/b8adb008",
+      "first_seen_at": "2026-12-10T01:54:30.635Z",
+      "updated_at": "2026-12-14T01:53:12.475Z",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://lingchenpai.kktix.cc/events/b8adb008",
+          "raw_id": "b8adb008"
+        }
+      ],
+      "id": "e818bdd6836a80b0",
+      "merged_ids": [
+        "e818bdd6836a80b0"
+      ]
+    },
+    {
+      "title_raw": "[18:00場]【2026 NTX ASIA TOUR: FAN CONCERT IN TAIPEI】",
+      "headliners": [
+        "NTX"
+      ],
+      "lineup": [
+        "NTX"
+      ],
+      "is_festival": false,
+      "venue": "花漾展演空間",
+      "city": "台北",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "on_sale_at": null,
+      "price_min": 1740,
+      "price_max": 3480,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "韓國"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://lingchenpai.kktix.cc/events/cd57dffb",
+      "first_seen_at": "2026-12-10T01:54:30.636Z",
+      "updated_at": "2026-12-14T01:53:12.475Z",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://lingchenpai.kktix.cc/events/cd57dffb",
+          "raw_id": "cd57dffb"
+        }
+      ],
+      "id": "210271ecee14e9dc",
+      "merged_ids": [
+        "210271ecee14e9dc"
+      ]
+    },
+    {
+      "title_raw": "活俠傳錄音室專輯CD首賣會",
+      "headliners": [
+        "活俠傳"
+      ],
+      "lineup": [
+        "活俠傳"
+      ],
+      "is_festival": false,
+      "venue": "花博流行館",
+      "city": "台北",
+      "date": "2026-12-20",
+      "time": "13:00",
+      "on_sale_at": null,
+      "price_min": 600,
+      "price_max": 600,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://kuroko.kktix.cc/events/8160c02b",
+      "first_seen_at": "2026-12-14T01:53:12.456Z",
+      "updated_at": "2026-12-14T01:53:12.456Z",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://kuroko.kktix.cc/events/8160c02b",
+          "raw_id": "8160c02b"
+        }
+      ],
+      "id": "fb1c0171cefceca4",
+      "merged_ids": [
+        "fb1c0171cefceca4"
+      ]
+    },
+    {
+      "title_raw": "CLASSy 2nd LIVE in TAIPEI",
+      "headliners": [
+        "CLASSy"
+      ],
+      "lineup": [
+        "CLASSy"
+      ],
+      "is_festival": false,
+      "venue": "杰克音樂 Jack's studio",
+      "city": "台北",
+      "date": "2027-01-14",
+      "time": "19:00",
+      "on_sale_at": null,
+      "price_min": null,
+      "price_max": null,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "韓國"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://jackartzone.kktix.cc/events/classy2ndtaipei2027",
+      "first_seen_at": "2026-12-04T01:56:15.936Z",
+      "updated_at": "2026-12-14T01:53:12.475Z",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://jackartzone.kktix.cc/events/classy2ndtaipei2027",
+          "raw_id": "classy2ndtaipei2027"
+        }
+      ],
+      "id": "426c808c1a0a4e69",
+      "merged_ids": [
+        "426c808c1a0a4e69"
+      ]
+    },
+    {
+      "title_raw": "POPERA 2027",
+      "headliners": [
+        "POPERA"
+      ],
+      "lineup": [
+        "POPERA"
+      ],
+      "is_festival": false,
+      "venue": "NUZONE",
+      "city": "台北",
+      "date": "2027-01-16",
+      "time": "18:00",
+      "on_sale_at": "2026-12-16T12:00:00+08:00",
+      "price_min": 1440,
+      "price_max": 3880,
+      "status": "announced",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://xinzhuan.kktix.cc/events/3fcd68af",
+      "first_seen_at": "2026-12-14T01:53:12.459Z",
+      "updated_at": "2026-12-14T02:00:24.017Z",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://xinzhuan.kktix.cc/events/3fcd68af",
+          "raw_id": "3fcd68af"
+        }
+      ],
+      "id": "173bf44957cb826a",
+      "merged_ids": [
+        "173bf44957cb826a"
+      ]
+    },
+    {
+      "title_raw": "【門票】提芬妮 40週年精選金曲台北演唱會",
+      "headliners": [
+        "提芬妮"
+      ],
+      "lineup": [
+        "提芬妮"
+      ],
+      "is_festival": false,
+      "venue": "WESTAR",
+      "city": "台北",
+      "date": "2027-02-21",
+      "time": "19:00",
+      "on_sale_at": null,
+      "price_min": 300,
+      "price_max": 3900,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "歐美"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://createwonderfullife.kktix.cc/events/67e3b8a7",
+      "first_seen_at": "2026-12-10T01:54:30.637Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://createwonderfullife.kktix.cc/events/67e3b8a7",
+          "raw_id": "67e3b8a7"
+        },
+        {
+          "name": "KKTIX",
+          "url": "https://createwonderfullife.kktix.cc/events/83db0fee",
+          "raw_id": "83db0fee"
+        }
+      ],
+      "id": "6bc261ba23c87d4f",
+      "merged_ids": [
+        "6bc261ba23c87d4f"
       ],
       "updated_fields": [
-        "status",
-        "price_min",
-        "price_max",
-        "on_sale_at"
+        "price_min"
+      ]
+    },
+    {
+      "title_raw": "【13:00】【M.O.N.T PLAY-ON WINTER EDITION in TAIPEI】",
+      "headliners": [
+        "M.O.N.T"
+      ],
+      "lineup": [
+        "M.O.N.T"
+      ],
+      "is_festival": false,
+      "venue": "臺北流行音樂中心 Live House D",
+      "city": "台北",
+      "date": "2026-12-27",
+      "time": "13:00",
+      "on_sale_at": "2026-12-16T12:00:00+08:00",
+      "price_min": 1840,
+      "price_max": 3680,
+      "status": "announced",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "韓國"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://lingchenpai.kktix.cc/events/a0d6fwlop",
+      "first_seen_at": "2026-12-14T01:53:12.462Z",
+      "updated_at": "2026-12-14T01:54:56.119Z",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://lingchenpai.kktix.cc/events/a0d6fwlop",
+          "raw_id": "a0d6fwlop"
+        }
+      ],
+      "id": "5be47ee41b7bbb40",
+      "merged_ids": [
+        "5be47ee41b7bbb40"
+      ]
+    },
+    {
+      "title_raw": "【18:00】【M.O.N.T PLAY-ON WINTER EDITION in TAIPEI】",
+      "headliners": [
+        "M.O.N.T"
+      ],
+      "lineup": [
+        "M.O.N.T"
+      ],
+      "is_festival": false,
+      "venue": "臺北流行音樂中心 Live House D",
+      "city": "台北",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "on_sale_at": "2026-12-16T12:00:00+08:00",
+      "price_min": 1840,
+      "price_max": 3680,
+      "status": "announced",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "韓國"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://lingchenpai.kktix.cc/events/b3nrvy45b",
+      "first_seen_at": "2026-12-14T01:53:12.462Z",
+      "updated_at": "2026-12-14T01:54:56.120Z",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://lingchenpai.kktix.cc/events/b3nrvy45b",
+          "raw_id": "b3nrvy45b"
+        }
+      ],
+      "id": "29656aefafba8324",
+      "merged_ids": [
+        "29656aefafba8324"
       ]
     },
     {
@@ -15179,7 +15776,7 @@
       "on_sale_at": null,
       "price_min": 345,
       "price_max": 690,
-      "status": "on_sale",
+      "status": "sold_out",
       "tags_type": [
         "喜劇"
       ],
@@ -15194,11 +15791,14 @@
         }
       ],
       "first_seen_at": "2026-10-28T02:33:24.355Z",
-      "updated_at": "2026-10-28T02:33:24.355Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
       "category": "喜劇",
       "id": "c473d48bd6e84547",
       "merged_ids": [
         "c473d48bd6e84547"
+      ],
+      "updated_fields": [
+        "status"
       ]
     },
     {
@@ -15927,7 +16527,7 @@
       "on_sale_at": null,
       "price_min": 1499,
       "price_max": 1999,
-      "status": "sold_out",
+      "status": "on_sale",
       "tags_type": [
         "喜劇"
       ],
@@ -15942,11 +16542,14 @@
         }
       ],
       "first_seen_at": "2026-10-12T02:35:01.317Z",
-      "updated_at": "2026-10-20T02:32:37.533Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
       "category": "喜劇",
       "id": "7c8a7be32537141c",
       "merged_ids": [
         "7c8a7be32537141c"
+      ],
+      "updated_fields": [
+        "status"
       ]
     },
     {
@@ -16185,11 +16788,6 @@
       "id": "a2ae740450fa7744",
       "merged_ids": [
         "a2ae740450fa7744"
-      ],
-      "updated_fields": [
-        "status",
-        "price_min",
-        "price_max"
       ]
     },
     {
@@ -16363,334 +16961,81 @@
       ]
     },
     {
-      "title_raw": "Broken Social Scene Live in Taipei 2027",
+      "title_raw": "DOGO live in Taipei w/ Debloop",
       "headliners": [
-        "Broken Social Scene"
+        "DOGO"
       ],
       "lineup": [
-        "Broken Social Scene"
+        "DOGO"
       ],
       "is_festival": false,
-      "venue": "Legacy Taipei",
+      "venue": "Revolver",
       "city": "台北",
-      "date": "2027-03-28",
-      "time": "19:00",
-      "on_sale_at": null,
-      "price_min": 1090,
-      "price_max": 2180,
-      "status": "sold_out",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "歐美"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://youngteam.kktix.cc/events/bss2027",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://youngteam.kktix.cc/events/bss2027",
-          "raw_id": "bss2027"
-        }
-      ],
-      "first_seen_at": "2026-12-08T08:18:31.881Z",
-      "updated_at": "2026-12-14T01:53:12.475Z",
-      "id": "92b528d55e0e4259",
-      "merged_ids": [
-        "92b528d55e0e4259"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
-      ]
-    },
-    {
-      "title_raw": "2027 熱NOW忘年會 高雄場",
-      "headliners": [
-        "熱NOW"
-      ],
-      "lineup": [
-        "熱NOW"
-      ],
-      "is_festival": false,
-      "venue": "海邊的卡夫卡-高流店",
-      "city": "高雄",
-      "date": "2027-01-09",
-      "time": "14:00",
-      "on_sale_at": null,
-      "price_min": 1380,
-      "price_max": 1380,
-      "status": "sold_out",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "本地"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://thelittlesong.kktix.cc/events/gfts2027kh",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://thelittlesong.kktix.cc/events/gfts2027kh",
-          "raw_id": "gfts2027kh"
-        }
-      ],
-      "first_seen_at": "2026-12-10T01:54:30.635Z",
-      "updated_at": "2026-12-14T01:53:12.475Z",
-      "id": "2500f95f569e9f03",
-      "merged_ids": [
-        "2500f95f569e9f03"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
-      ]
-    },
-    {
-      "title_raw": "[13:00場]【2026 NTX ASIA TOUR: FAN CONCERT IN TAIPEI】",
-      "headliners": [
-        "NTX"
-      ],
-      "lineup": [
-        "NTX"
-      ],
-      "is_festival": false,
-      "venue": "花漾展演空間",
-      "city": "台北",
-      "date": "2026-12-20",
-      "time": "13:00",
-      "on_sale_at": null,
-      "price_min": 1740,
-      "price_max": 3480,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "韓國"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://lingchenpai.kktix.cc/events/b8adb008",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://lingchenpai.kktix.cc/events/b8adb008",
-          "raw_id": "b8adb008"
-        }
-      ],
-      "first_seen_at": "2026-12-10T01:54:30.635Z",
-      "updated_at": "2026-12-14T01:53:12.475Z",
-      "id": "e818bdd6836a80b0",
-      "merged_ids": [
-        "e818bdd6836a80b0"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
-      ]
-    },
-    {
-      "title_raw": "[18:00場]【2026 NTX ASIA TOUR: FAN CONCERT IN TAIPEI】",
-      "headliners": [
-        "NTX"
-      ],
-      "lineup": [
-        "NTX"
-      ],
-      "is_festival": false,
-      "venue": "花漾展演空間",
-      "city": "台北",
-      "date": "2026-12-20",
-      "time": "18:00",
-      "on_sale_at": null,
-      "price_min": 1740,
-      "price_max": 3480,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "韓國"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://lingchenpai.kktix.cc/events/cd57dffb",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://lingchenpai.kktix.cc/events/cd57dffb",
-          "raw_id": "cd57dffb"
-        }
-      ],
-      "first_seen_at": "2026-12-10T01:54:30.636Z",
-      "updated_at": "2026-12-14T01:53:12.475Z",
-      "id": "210271ecee14e9dc",
-      "merged_ids": [
-        "210271ecee14e9dc"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
-      ]
-    },
-    {
-      "title_raw": "活俠傳錄音室專輯CD首賣會",
-      "headliners": [
-        "活俠傳"
-      ],
-      "lineup": [
-        "活俠傳"
-      ],
-      "is_festival": false,
-      "venue": "花博流行館",
-      "city": "台北",
-      "date": "2026-12-20",
-      "time": "13:00",
-      "on_sale_at": null,
-      "price_min": 600,
-      "price_max": 600,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "本地"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://kuroko.kktix.cc/events/8160c02b",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://kuroko.kktix.cc/events/8160c02b",
-          "raw_id": "8160c02b"
-        }
-      ],
-      "first_seen_at": "2026-12-14T01:53:12.456Z",
-      "updated_at": "2026-12-14T01:53:12.456Z",
-      "id": "fb1c0171cefceca4",
-      "merged_ids": [
-        "fb1c0171cefceca4"
-      ]
-    },
-    {
-      "title_raw": "CLASSy 2nd LIVE in TAIPEI",
-      "headliners": [
-        "CLASSy"
-      ],
-      "lineup": [
-        "CLASSy"
-      ],
-      "is_festival": false,
-      "venue": "杰克音樂 Jack's studio",
-      "city": "台北",
-      "date": "2027-01-14",
-      "time": "19:00",
-      "on_sale_at": null,
-      "price_min": null,
-      "price_max": null,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "韓國"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://jackartzone.kktix.cc/events/classy2ndtaipei2027",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://jackartzone.kktix.cc/events/classy2ndtaipei2027",
-          "raw_id": "classy2ndtaipei2027"
-        }
-      ],
-      "first_seen_at": "2026-12-04T01:56:15.936Z",
-      "updated_at": "2026-12-14T01:53:12.475Z",
-      "id": "426c808c1a0a4e69",
-      "merged_ids": [
-        "426c808c1a0a4e69"
-      ],
-      "updated_fields": [
-        "status"
-      ]
-    },
-    {
-      "title_raw": "POPERA 2027",
-      "headliners": [
-        "POPERA"
-      ],
-      "lineup": [
-        "POPERA"
-      ],
-      "is_festival": false,
-      "venue": "NUZONE",
-      "city": "台北",
-      "date": "2027-01-16",
-      "time": "18:00",
-      "on_sale_at": "2026-12-16T12:00:00+08:00",
-      "price_min": 1440,
-      "price_max": 3880,
+      "date": "2027-01-21",
+      "time": "20:00",
+      "on_sale_at": "2026-12-15T12:00:00+08:00",
+      "price_min": 500,
+      "price_max": 1000,
       "status": "announced",
       "tags_type": [
         "專場"
       ],
       "tags_origin": [
-        "本地"
+        "日本"
       ],
       "is_lottery": false,
-      "ticket_url": "https://xinzhuan.kktix.cc/events/3fcd68af",
+      "ticket_url": "https://romanticoffice.kktix.cc/events/dogo",
       "sources": [
         {
           "name": "KKTIX",
-          "url": "https://xinzhuan.kktix.cc/events/3fcd68af",
-          "raw_id": "3fcd68af"
+          "url": "https://romanticoffice.kktix.cc/events/dogo",
+          "raw_id": "dogo"
         }
       ],
-      "first_seen_at": "2026-12-14T01:53:12.459Z",
-      "updated_at": "2026-12-14T02:00:24.017Z",
-      "id": "173bf44957cb826a",
+      "first_seen_at": "2026-12-15T01:52:56.478Z",
+      "updated_at": "2026-12-15T01:55:13.390Z",
+      "id": "8524fd2d9a96d932",
       "merged_ids": [
-        "173bf44957cb826a"
+        "8524fd2d9a96d932"
       ]
     },
     {
-      "title_raw": "【門票】提芬妮 40週年精選金曲台北演唱會",
+      "title_raw": "Punkers Three 2027",
       "headliners": [
-        "提芬妮"
+        "Punkers Three"
       ],
       "lineup": [
-        "提芬妮"
+        "Punkers Three"
       ],
       "is_festival": false,
-      "venue": "WESTAR",
+      "venue": "SUB LIVE",
       "city": "台北",
-      "date": "2027-02-21",
-      "time": "19:00",
+      "date": "2027-01-22",
+      "time": "19:30",
       "on_sale_at": null,
-      "price_min": 2900,
-      "price_max": 3900,
+      "price_min": 1200,
+      "price_max": 1200,
       "status": "on_sale",
       "tags_type": [
         "專場"
       ],
       "tags_origin": [
-        "歐美"
+        "本地"
       ],
       "is_lottery": false,
-      "ticket_url": "https://createwonderfullife.kktix.cc/events/67e3b8a7",
+      "ticket_url": "https://pieceofcaketaiwan.kktix.cc/events/8fef82c3",
       "sources": [
         {
           "name": "KKTIX",
-          "url": "https://createwonderfullife.kktix.cc/events/67e3b8a7",
-          "raw_id": "67e3b8a7"
+          "url": "https://pieceofcaketaiwan.kktix.cc/events/8fef82c3",
+          "raw_id": "8fef82c3"
         }
       ],
-      "first_seen_at": "2026-12-10T01:54:30.637Z",
-      "updated_at": "2026-12-14T01:53:12.475Z",
-      "id": "6bc261ba23c87d4f",
+      "first_seen_at": "2026-12-11T01:54:28.467Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
+      "id": "07315000c2c54398",
       "merged_ids": [
-        "6bc261ba23c87d4f"
+        "07315000c2c54398"
       ],
       "updated_fields": [
         "status",
@@ -16699,81 +17044,278 @@
       ]
     },
     {
-      "title_raw": "【13:00】【M.O.N.T PLAY-ON WINTER EDITION in TAIPEI】",
+      "title_raw": "Jam人派對 Jam Party｜12/16（三）",
       "headliners": [
-        "M.O.N.T"
+        "Jam人派對"
       ],
       "lineup": [
-        "M.O.N.T"
+        "Jam人派對"
       ],
       "is_festival": false,
-      "venue": "臺北流行音樂中心 Live House D",
+      "venue": "Riff Bar",
       "city": "台北",
-      "date": "2026-12-27",
-      "time": "13:00",
-      "on_sale_at": "2026-12-16T12:00:00+08:00",
-      "price_min": 1840,
-      "price_max": 3680,
-      "status": "announced",
+      "date": "2026-12-16",
+      "time": "21:00",
+      "on_sale_at": null,
+      "price_min": null,
+      "price_max": null,
+      "status": "on_sale",
       "tags_type": [
         "專場"
       ],
       "tags_origin": [
-        "韓國"
+        "本地"
       ],
       "is_lottery": false,
-      "ticket_url": "https://lingchenpai.kktix.cc/events/a0d6fwlop",
+      "ticket_url": "https://riffbartaipei.kktix.cc/events/jamparty1216",
       "sources": [
         {
           "name": "KKTIX",
-          "url": "https://lingchenpai.kktix.cc/events/a0d6fwlop",
-          "raw_id": "a0d6fwlop"
+          "url": "https://riffbartaipei.kktix.cc/events/jamparty1216",
+          "raw_id": "jamparty1216"
         }
       ],
-      "first_seen_at": "2026-12-14T01:53:12.462Z",
-      "updated_at": "2026-12-14T01:54:56.119Z",
-      "id": "5be47ee41b7bbb40",
+      "first_seen_at": "2026-12-15T01:52:56.479Z",
+      "updated_at": "2026-12-15T01:52:56.479Z",
+      "id": "9a4dfd4f2f4ddfaf",
       "merged_ids": [
-        "5be47ee41b7bbb40"
+        "9a4dfd4f2f4ddfaf"
       ]
     },
     {
-      "title_raw": "【18:00】【M.O.N.T PLAY-ON WINTER EDITION in TAIPEI】",
+      "title_raw": "Jones Project feat. 李福海 Lee5｜12/18（五）",
       "headliners": [
-        "M.O.N.T"
+        "Jones Project",
+        "李福海"
       ],
       "lineup": [
-        "M.O.N.T"
+        "Jones Project",
+        "李福海"
       ],
       "is_festival": false,
-      "venue": "臺北流行音樂中心 Live House D",
+      "venue": "Riff Bar",
       "city": "台北",
-      "date": "2026-12-27",
-      "time": "18:00",
-      "on_sale_at": "2026-12-16T12:00:00+08:00",
-      "price_min": 1840,
-      "price_max": 3680,
-      "status": "announced",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "on_sale_at": null,
+      "price_min": null,
+      "price_max": null,
+      "status": "on_sale",
       "tags_type": [
         "專場"
       ],
       "tags_origin": [
-        "韓國"
+        "本地"
       ],
       "is_lottery": false,
-      "ticket_url": "https://lingchenpai.kktix.cc/events/b3nrvy45b",
+      "ticket_url": "https://riffbartaipei.kktix.cc/events/jonesproject1218",
       "sources": [
         {
           "name": "KKTIX",
-          "url": "https://lingchenpai.kktix.cc/events/b3nrvy45b",
-          "raw_id": "b3nrvy45b"
+          "url": "https://riffbartaipei.kktix.cc/events/jonesproject1218",
+          "raw_id": "jonesproject1218"
         }
       ],
-      "first_seen_at": "2026-12-14T01:53:12.462Z",
-      "updated_at": "2026-12-14T01:54:56.120Z",
-      "id": "29656aefafba8324",
+      "first_seen_at": "2026-12-15T01:52:56.479Z",
+      "updated_at": "2026-12-15T01:52:56.479Z",
+      "id": "e301d1599a96e7df",
       "merged_ids": [
-        "29656aefafba8324"
+        "e301d1599a96e7df"
+      ]
+    },
+    {
+      "title_raw": "【一杯咖啡聽我們的爵士樂】聖誕爵士樂：X'Mas Jazz Song（含現場 Jam Session）",
+      "headliners": [
+        "一杯咖啡聽我們的爵士樂"
+      ],
+      "lineup": [
+        "一杯咖啡聽我們的爵士樂"
+      ],
+      "is_festival": false,
+      "venue": "Basilica 爵士藝文咖啡",
+      "city": "台北",
+      "date": "2026-12-19",
+      "time": "16:30",
+      "on_sale_at": null,
+      "price_min": null,
+      "price_max": null,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://basilica.kktix.cc/events/1219jazz",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://basilica.kktix.cc/events/1219jazz",
+          "raw_id": "1219jazz"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:52:56.480Z",
+      "updated_at": "2026-12-15T01:55:13.391Z",
+      "id": "1816067367404d36",
+      "merged_ids": [
+        "1816067367404d36"
+      ]
+    },
+    {
+      "title_raw": "高雄12/31電影包場 : 五月天5525 昨日重現",
+      "headliners": [
+        "五月天"
+      ],
+      "lineup": [
+        "五月天"
+      ],
+      "is_festival": false,
+      "venue": "高雄夢時代秀泰影城",
+      "city": "高雄",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "on_sale_at": null,
+      "price_min": 640,
+      "price_max": 640,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://gdsti55555.kktix.cc/events/mayday55251231kh",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://gdsti55555.kktix.cc/events/mayday55251231kh",
+          "raw_id": "mayday55251231kh"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:52:56.481Z",
+      "updated_at": "2026-12-15T01:52:56.481Z",
+      "id": "e49fe9d2b4eff95d",
+      "merged_ids": [
+        "e49fe9d2b4eff95d"
+      ]
+    },
+    {
+      "title_raw": "台北12/31電影包場 : 五月天5525 昨日重現",
+      "headliners": [
+        "五月天"
+      ],
+      "lineup": [
+        "五月天"
+      ],
+      "is_festival": false,
+      "venue": "大巨蛋秀泰影城",
+      "city": "台北",
+      "date": "2026-12-31",
+      "time": "22:45",
+      "on_sale_at": null,
+      "price_min": 850,
+      "price_max": 850,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://gdsti55555.kktix.cc/events/mayday55251231tp",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://gdsti55555.kktix.cc/events/mayday55251231tp",
+          "raw_id": "mayday55251231tp"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:52:56.481Z",
+      "updated_at": "2026-12-15T01:52:56.481Z",
+      "id": "e3a10690c65185e5",
+      "merged_ids": [
+        "e3a10690c65185e5"
+      ]
+    },
+    {
+      "title_raw": "台中1/1電影包場 : 五月天5525 昨日重現",
+      "headliners": [
+        "五月天"
+      ],
+      "lineup": [
+        "五月天"
+      ],
+      "is_festival": false,
+      "venue": "台中文心秀泰影城",
+      "city": "台中",
+      "date": "2027-01-01",
+      "time": "12:30",
+      "on_sale_at": null,
+      "price_min": 640,
+      "price_max": 640,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://gdsti55555.kktix.cc/events/mayday55250101tc",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://gdsti55555.kktix.cc/events/mayday55250101tc",
+          "raw_id": "mayday55250101tc"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:52:56.482Z",
+      "updated_at": "2026-12-15T01:52:56.482Z",
+      "id": "b967d125ee41baf2",
+      "merged_ids": [
+        "b967d125ee41baf2"
+      ]
+    },
+    {
+      "title_raw": "高雄1/1電影包場 : 五月天5525 昨日重現",
+      "headliners": [
+        "五月天"
+      ],
+      "lineup": [
+        "五月天"
+      ],
+      "is_festival": false,
+      "venue": "高雄夢時代秀泰影城",
+      "city": "高雄",
+      "date": "2027-01-01",
+      "time": "15:00",
+      "on_sale_at": null,
+      "price_min": 850,
+      "price_max": 850,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://gdsti55555.kktix.cc/events/mayday55250101kh",
+      "sources": [
+        {
+          "name": "KKTIX",
+          "url": "https://gdsti55555.kktix.cc/events/mayday55250101kh",
+          "raw_id": "mayday55250101kh"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:52:56.482Z",
+      "updated_at": "2026-12-15T01:52:56.482Z",
+      "id": "32e061731ac7139c",
+      "merged_ids": [
+        "32e061731ac7139c"
       ]
     },
     {
@@ -17008,9 +17550,6 @@
       "id": "05ec5fee324ec4c9",
       "merged_ids": [
         "05ec5fee324ec4c9"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -17166,11 +17705,6 @@
           "name": "拓元",
           "url": "https://tixcraft.com/activity/detail/27_freyaskye",
           "raw_id": "27_freyaskye"
-        },
-        {
-          "name": "拓元",
-          "url": "https://tixcraft.com/activity/detail/27_freyaskye_v",
-          "raw_id": "27_freyaskye_v"
         }
       ],
       "id": "ce7f8ee906daf936",
@@ -17600,6 +18134,11 @@
           "name": "拓元",
           "url": "https://tixcraft.com/activity/detail/27_kard_v",
           "raw_id": "27_kard_v"
+        },
+        {
+          "name": "拓元",
+          "url": "https://tixcraft.com/activity/detail/27_kard",
+          "raw_id": "27_kard"
         }
       ],
       "id": "15558f226a8afb9d",
@@ -17757,11 +18296,6 @@
           "name": "拓元",
           "url": "https://tixcraft.com/activity/detail/27_megaport_c",
           "raw_id": "27_megaport_c"
-        },
-        {
-          "name": "拓元",
-          "url": "https://tixcraft.com/activity/detail/27_megaport",
-          "raw_id": "27_megaport"
         }
       ],
       "id": "a724fc883f7a24e9",
@@ -17801,11 +18335,6 @@
           "name": "拓元",
           "url": "https://tixcraft.com/activity/detail/27_artms_v",
           "raw_id": "27_artms_v"
-        },
-        {
-          "name": "拓元",
-          "url": "https://tixcraft.com/activity/detail/27_artms",
-          "raw_id": "27_artms"
         }
       ],
       "id": "179078de12a51b34",
@@ -17967,10 +18496,6 @@
       "id": "a77b23cc075dfe49",
       "merged_ids": [
         "a77b23cc075dfe49"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
       ]
     },
     {
@@ -18010,10 +18535,6 @@
       "id": "af9f73dce3c224a0",
       "merged_ids": [
         "af9f73dce3c224a0"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
       ]
     },
     {
@@ -18092,10 +18613,6 @@
       "id": "eb7e91122a6eea84",
       "merged_ids": [
         "eb7e91122a6eea84"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
       ]
     },
     {
@@ -18162,6 +18679,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://tixcraft.com/activity/detail/27_ddkogi88",
+      "first_seen_at": "2026-12-14T01:47:14.566Z",
+      "updated_at": "2026-12-14T01:54:56.120Z",
       "sources": [
         {
           "name": "拓元",
@@ -18169,8 +18688,6 @@
           "raw_id": "27_ddkogi88"
         }
       ],
-      "first_seen_at": "2026-12-14T01:47:14.566Z",
-      "updated_at": "2026-12-14T01:54:56.120Z",
       "id": "6f5d7ca730e6a38f",
       "merged_ids": [
         "6f5d7ca730e6a38f"
@@ -18201,6 +18718,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://tixcraft.com/activity/detail/27_evan",
+      "first_seen_at": "2026-12-14T01:47:14.568Z",
+      "updated_at": "2026-12-14T01:54:56.121Z",
       "sources": [
         {
           "name": "拓元",
@@ -18208,8 +18727,6 @@
           "raw_id": "27_evan"
         }
       ],
-      "first_seen_at": "2026-12-14T01:47:14.568Z",
-      "updated_at": "2026-12-14T01:54:56.121Z",
       "id": "33918eac13cf2c3c",
       "merged_ids": [
         "33918eac13cf2c3c"
@@ -20679,11 +21196,6 @@
           "name": "iNDIEVOX",
           "url": "https://www.indievox.com/activity/detail/27_iv04311bf",
           "raw_id": "27_iv04311bf"
-        },
-        {
-          "name": "iNDIEVOX",
-          "url": "https://www.indievox.com/activity/detail/27_iv0431080",
-          "raw_id": "27_iv0431080"
         }
       ],
       "id": "8318193eb21ec675",
@@ -20767,10 +21279,6 @@
       "id": "c463521e625bd3b1",
       "merged_ids": [
         "c463521e625bd3b1"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
       ]
     },
     {
@@ -20839,6 +21347,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://www.indievox.com/activity/detail/26_iv0434298",
+      "first_seen_at": "2026-12-14T01:44:10.122Z",
+      "updated_at": "2026-12-14T02:00:58.287Z",
       "sources": [
         {
           "name": "iNDIEVOX",
@@ -20846,11 +21356,87 @@
           "raw_id": "26_iv0434298"
         }
       ],
-      "first_seen_at": "2026-12-14T01:44:10.122Z",
-      "updated_at": "2026-12-14T02:00:58.287Z",
       "id": "5dcf69bf905c1bdb",
       "merged_ids": [
         "5dcf69bf905c1bdb"
+      ]
+    },
+    {
+      "title_raw": "Legacy Presents【2026都市女聲】鄭怡〈坦白說，我的過去有幾分很像你〉-台中場",
+      "headliners": [
+        "鄭怡"
+      ],
+      "lineup": [
+        "鄭怡"
+      ],
+      "is_festival": false,
+      "venue": "Legacy Taichung 音樂展演空間",
+      "city": "台中",
+      "date": "2027-02-12",
+      "time": "20:00",
+      "on_sale_at": "2026-12-17T12:00:00+08:00",
+      "price_min": 2000,
+      "price_max": 2300,
+      "status": "announced",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.indievox.com/activity/detail/27_iv04343e7",
+      "sources": [
+        {
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/27_iv04343e7",
+          "raw_id": "27_iv04343e7"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:43:52.925Z",
+      "updated_at": "2026-12-15T01:55:13.391Z",
+      "id": "7a3a2de7e5e3516f",
+      "merged_ids": [
+        "7a3a2de7e5e3516f"
+      ]
+    },
+    {
+      "title_raw": "Legacy Presents【2026都市女聲】鄭怡〈坦白說，我的過去有幾分很像你〉-台北場",
+      "headliners": [
+        "鄭怡"
+      ],
+      "lineup": [
+        "鄭怡"
+      ],
+      "is_festival": false,
+      "venue": "Legacy Taipei 音樂展演空間",
+      "city": "台北",
+      "date": "2027-02-14",
+      "time": "19:00",
+      "on_sale_at": "2026-12-17T12:00:00+08:00",
+      "price_min": 2000,
+      "price_max": 2300,
+      "status": "announced",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.indievox.com/activity/detail/27_iv04344fb",
+      "sources": [
+        {
+          "name": "iNDIEVOX",
+          "url": "https://www.indievox.com/activity/detail/27_iv04344fb",
+          "raw_id": "27_iv04344fb"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:43:52.926Z",
+      "updated_at": "2026-12-15T01:55:13.392Z",
+      "id": "251d5913123dd89c",
+      "merged_ids": [
+        "251d5913123dd89c"
       ]
     },
     {
@@ -20970,9 +21556,6 @@
       "id": "7512261dea2605f1",
       "merged_ids": [
         "7512261dea2605f1"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -21289,45 +21872,6 @@
       "id": "ab8b342451ee5060",
       "merged_ids": [
         "ab8b342451ee5060"
-      ]
-    },
-    {
-      "title_raw": "yeti let you notice - 2026 Live in Taipei",
-      "headliners": [
-        "yeti"
-      ],
-      "lineup": [
-        "yeti"
-      ],
-      "is_festival": false,
-      "venue": "CLASH NEW TAIPEI",
-      "city": "新北",
-      "date": "2027-05-01",
-      "time": "19:00",
-      "on_sale_at": null,
-      "price_min": 1100,
-      "price_max": 2100,
-      "status": "sold_out",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "本地"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://go.fansi.me/events/140015",
-      "first_seen_at": "2026-10-28T02:17:07.625Z",
-      "updated_at": "2026-10-29T01:59:50.199Z",
-      "sources": [
-        {
-          "name": "FANSI GO",
-          "url": "https://go.fansi.me/events/140015",
-          "raw_id": "140015"
-        }
-      ],
-      "id": "72db978887025aa0",
-      "merged_ids": [
-        "72db978887025aa0"
       ]
     },
     {
@@ -21788,7 +22332,7 @@
       "on_sale_at": null,
       "price_min": 888,
       "price_max": 999,
-      "status": "on_sale",
+      "status": "sold_out",
       "tags_type": [
         "專場"
       ],
@@ -21798,7 +22342,7 @@
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/100137",
       "first_seen_at": "2026-12-04T01:46:36.596Z",
-      "updated_at": "2026-12-04T01:57:50.689Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
       "sources": [
         {
           "name": "FANSI GO",
@@ -21809,6 +22353,9 @@
       "id": "e078bbf1026f8766",
       "merged_ids": [
         "e078bbf1026f8766"
+      ],
+      "updated_fields": [
+        "status"
       ]
     },
     {
@@ -22004,9 +22551,6 @@
       "id": "9125377802e75e69-day",
       "merged_ids": [
         "9125377802e75e69-day"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -22046,9 +22590,6 @@
       "id": "9125377802e75e69-evening",
       "merged_ids": [
         "9125377802e75e69-evening"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -22088,9 +22629,6 @@
       "id": "66faa24b933eec16",
       "merged_ids": [
         "66faa24b933eec16"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -22237,6 +22775,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/1080001",
+      "first_seen_at": "2026-12-14T01:46:57.363Z",
+      "updated_at": "2026-12-14T01:46:57.363Z",
       "sources": [
         {
           "name": "FANSI GO",
@@ -22244,8 +22784,6 @@
           "raw_id": "1080001"
         }
       ],
-      "first_seen_at": "2026-12-14T01:46:57.363Z",
-      "updated_at": "2026-12-14T01:46:57.363Z",
       "id": "c542640cd7df7ab9",
       "merged_ids": [
         "c542640cd7df7ab9"
@@ -22276,6 +22814,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/100142",
+      "first_seen_at": "2026-12-14T01:46:57.364Z",
+      "updated_at": "2026-12-14T02:00:24.019Z",
       "sources": [
         {
           "name": "FANSI GO",
@@ -22283,8 +22823,6 @@
           "raw_id": "100142"
         }
       ],
-      "first_seen_at": "2026-12-14T01:46:57.364Z",
-      "updated_at": "2026-12-14T02:00:24.019Z",
       "id": "2f6dabed3da5c2c2",
       "merged_ids": [
         "2f6dabed3da5c2c2"
@@ -22315,6 +22853,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/100140",
+      "first_seen_at": "2026-12-14T01:46:57.365Z",
+      "updated_at": "2026-12-14T01:54:56.122Z",
       "sources": [
         {
           "name": "FANSI GO",
@@ -22322,8 +22862,6 @@
           "raw_id": "100140"
         }
       ],
-      "first_seen_at": "2026-12-14T01:46:57.365Z",
-      "updated_at": "2026-12-14T01:54:56.122Z",
       "id": "551f3506fa0818a0",
       "merged_ids": [
         "551f3506fa0818a0"
@@ -22354,6 +22892,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/140018",
+      "first_seen_at": "2026-12-14T01:46:57.366Z",
+      "updated_at": "2026-12-14T01:54:56.122Z",
       "sources": [
         {
           "name": "FANSI GO",
@@ -22361,8 +22901,6 @@
           "raw_id": "140018"
         }
       ],
-      "first_seen_at": "2026-12-14T01:46:57.366Z",
-      "updated_at": "2026-12-14T01:54:56.122Z",
       "id": "0f376eebb2c13f92",
       "merged_ids": [
         "0f376eebb2c13f92"
@@ -22393,6 +22931,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://go.fansi.me/events/630003",
+      "first_seen_at": "2026-12-14T01:46:57.367Z",
+      "updated_at": "2026-12-14T02:00:24.019Z",
       "sources": [
         {
           "name": "FANSI GO",
@@ -22400,8 +22940,6 @@
           "raw_id": "630003"
         }
       ],
-      "first_seen_at": "2026-12-14T01:46:57.367Z",
-      "updated_at": "2026-12-14T02:00:24.019Z",
       "id": "327b7286e799e7fd",
       "merged_ids": [
         "327b7286e799e7fd"
@@ -22439,14 +22977,16 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/af2bd66d8fe65d78963cbb5bdc85771c",
           "raw_id": "af2bd66d8fe65d78963cbb5bdc85771c_c2dea0f7d2826e50da58b304bdfd47ef"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/afaf206f48c75998345655952851c853",
+          "raw_id": "afaf206f48c75998345655952851c853_0fdd506e23007767cd1642b6bd30f25c"
         }
       ],
       "id": "67f4049e90b124a8",
       "merged_ids": [
         "67f4049e90b124a8"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -22481,14 +23021,16 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/af2bd66d8fe65d78963cbb5bdc85771c",
           "raw_id": "af2bd66d8fe65d78963cbb5bdc85771c_85b4b97704223ce85e10b10e07575968"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/afaf206f48c75998345655952851c853",
+          "raw_id": "afaf206f48c75998345655952851c853_aa8888aed7938d17a914fc2e7a1e6011"
         }
       ],
       "id": "728131fc22e017c6",
       "merged_ids": [
         "728131fc22e017c6"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -22523,6 +23065,11 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/af2bd66d8fe65d78963cbb5bdc85771c",
           "raw_id": "af2bd66d8fe65d78963cbb5bdc85771c_95f23e400e61052b487387acfb7b1a89"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/afaf206f48c75998345655952851c853",
+          "raw_id": "afaf206f48c75998345655952851c853_09831f0e9fd68e2cd0ec2049be491d4a"
         }
       ],
       "id": "7ad76bdcd9499299",
@@ -22562,6 +23109,11 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/af2bd66d8fe65d78963cbb5bdc85771c",
           "raw_id": "af2bd66d8fe65d78963cbb5bdc85771c_99c520edfa9ddb81ad598b3fad1687cc"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/afaf206f48c75998345655952851c853",
+          "raw_id": "afaf206f48c75998345655952851c853_a55da4c517f1a40d2e421b2ba3edc7e1"
         }
       ],
       "id": "524128fe06602b52",
@@ -22601,6 +23153,11 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/af2bd66d8fe65d78963cbb5bdc85771c",
           "raw_id": "af2bd66d8fe65d78963cbb5bdc85771c_d042e17d71c0dc8bb3e43f08ecbc50b6"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/afaf206f48c75998345655952851c853",
+          "raw_id": "afaf206f48c75998345655952851c853_eadd61eabed9d1c7153774fccceb94ba"
         }
       ],
       "id": "5c304b7044de74c2",
@@ -22640,6 +23197,11 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/af2bd66d8fe65d78963cbb5bdc85771c",
           "raw_id": "af2bd66d8fe65d78963cbb5bdc85771c_5f56e43c4c02a92b92a701ad89f88784"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/afaf206f48c75998345655952851c853",
+          "raw_id": "afaf206f48c75998345655952851c853_b791c8ca881d6c506f4fd0a594ce3c50"
         }
       ],
       "id": "eb6e4f753a3d8caa",
@@ -22679,11 +23241,6 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/89a002cbf38b2110c7bbf94e788af178",
           "raw_id": "89a002cbf38b2110c7bbf94e788af178_207bef911fc708d91f236093405304c6"
-        },
-        {
-          "name": "Ticket Plus",
-          "url": "https://ticketplus.com.tw/activity/f4185f9df5d5b1830829db91f3d73ba4",
-          "raw_id": "f4185f9df5d5b1830829db91f3d73ba4_f0e1116cf2cfc9e2374546c5684470bd"
         }
       ],
       "id": "84fe2eed00884790",
@@ -22723,11 +23280,6 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/89a002cbf38b2110c7bbf94e788af178",
           "raw_id": "89a002cbf38b2110c7bbf94e788af178_2a52da753806b451e63a0af09e100ec3"
-        },
-        {
-          "name": "Ticket Plus",
-          "url": "https://ticketplus.com.tw/activity/f4185f9df5d5b1830829db91f3d73ba4",
-          "raw_id": "f4185f9df5d5b1830829db91f3d73ba4_bdaf7b754926876bfa91fdda5c116b4d"
         }
       ],
       "id": "343c1669680d4854",
@@ -22845,6 +23397,11 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/73ed24f36dd62ca2b67a8b266c23df7f",
           "raw_id": "73ed24f36dd62ca2b67a8b266c23df7f_962dcfaabd7039d8936f09ab26975b7d"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/b198888767747ce4f4fa722f8c183e11",
+          "raw_id": "b198888767747ce4f4fa722f8c183e11_17659f7c3854bb2ed312b6720280be63"
         }
       ],
       "id": "7b5989e9d2306422",
@@ -22884,6 +23441,11 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/73ed24f36dd62ca2b67a8b266c23df7f",
           "raw_id": "73ed24f36dd62ca2b67a8b266c23df7f_6a353dee2373795e5f22d367d8357311"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/b198888767747ce4f4fa722f8c183e11",
+          "raw_id": "b198888767747ce4f4fa722f8c183e11_52803f20f23398268734ae0fdd8ef551"
         }
       ],
       "id": "7a16095b5f4dceb0",
@@ -23123,9 +23685,6 @@
       "id": "44c511b5ac2a0aa5",
       "merged_ids": [
         "44c511b5ac2a0aa5"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -24344,6 +24903,11 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/3d5d38b9c874254a8ff2e64f43a66be0",
           "raw_id": "3d5d38b9c874254a8ff2e64f43a66be0_534c28c5f43cf89566897f25158fd681"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/59aee460d49399a56ca0e0157f059985",
+          "raw_id": "59aee460d49399a56ca0e0157f059985_05caa6cce4132e6631c3a0e15210a6d4"
         }
       ],
       "id": "34d83b8110b525c7",
@@ -24383,6 +24947,11 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/3d5d38b9c874254a8ff2e64f43a66be0",
           "raw_id": "3d5d38b9c874254a8ff2e64f43a66be0_cdc3c6a0a03c3725bda7a36f4912ca4c"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/59aee460d49399a56ca0e0157f059985",
+          "raw_id": "59aee460d49399a56ca0e0157f059985_a0101436101cc89e19b59df2ab622fe4"
         }
       ],
       "id": "6cd9717ae25caa77",
@@ -24817,10 +25386,6 @@
       "id": "5c266d2364855122",
       "merged_ids": [
         "5c266d2364855122"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
       ]
     },
     {
@@ -24933,6 +25498,11 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/017266f1d31197001346497774e29b64",
           "raw_id": "017266f1d31197001346497774e29b64_4cd3875aba2365f8e95036b93f8e9306"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/c3dc337da337c035c92bb65268f10986",
+          "raw_id": "c3dc337da337c035c92bb65268f10986_65958c4579118ea187082e582e1b63f6"
         }
       ],
       "id": "a2edf56861473df0",
@@ -24972,6 +25542,11 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/017266f1d31197001346497774e29b64",
           "raw_id": "017266f1d31197001346497774e29b64_6bee681a8d035ccde5696995580aba9f"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/c3dc337da337c035c92bb65268f10986",
+          "raw_id": "c3dc337da337c035c92bb65268f10986_663e87046a34e1cf19cd483a71ebee7c"
         }
       ],
       "id": "e28587fe94ba0355",
@@ -25050,6 +25625,16 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/2f6431aac30afb722f615b9b95aabb0e",
           "raw_id": "2f6431aac30afb722f615b9b95aabb0e_13e6b5882dde571ca565921867223617"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/69bc76ae2f280748cd8cd8f7d7444008",
+          "raw_id": "69bc76ae2f280748cd8cd8f7d7444008_53c44e15c26f6c54552dfa9918fa5ae7"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/a22262dab0ab7f83a1f8e9a918bd9eb6",
+          "raw_id": "a22262dab0ab7f83a1f8e9a918bd9eb6_d5cce01fdf654bd24c702eace4d1b024"
         }
       ],
       "id": "01ce898cee66cbc1",
@@ -25089,6 +25674,16 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/2f6431aac30afb722f615b9b95aabb0e",
           "raw_id": "2f6431aac30afb722f615b9b95aabb0e_2b20b3f078a21b7d5206f4ee9d32d5da"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/69bc76ae2f280748cd8cd8f7d7444008",
+          "raw_id": "69bc76ae2f280748cd8cd8f7d7444008_8922d4bb11f3a3f81ce7b2281e6da83f"
+        },
+        {
+          "name": "Ticket Plus",
+          "url": "https://ticketplus.com.tw/activity/a22262dab0ab7f83a1f8e9a918bd9eb6",
+          "raw_id": "a22262dab0ab7f83a1f8e9a918bd9eb6_9f2ad37da5bd95116e3072515f6c0229"
         }
       ],
       "id": "e7b5a9d9af17bab4",
@@ -25172,10 +25767,6 @@
       "id": "1a6f1a65360e1554",
       "merged_ids": [
         "1a6f1a65360e1554"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
       ]
     },
     {
@@ -25210,11 +25801,6 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/2ad3ca0f9fd5a63e0bff0889b12457ea",
           "raw_id": "2ad3ca0f9fd5a63e0bff0889b12457ea_892f1d9ab010849c07e326a2e68017fb"
-        },
-        {
-          "name": "Ticket Plus",
-          "url": "https://ticketplus.com.tw/activity/032981c587736fb2fd1b3701dc9909ff",
-          "raw_id": "032981c587736fb2fd1b3701dc9909ff_5f9ca3f636980e6e9186a15f5d2ab426"
         }
       ],
       "id": "e3682ea7ec236475",
@@ -25254,11 +25840,6 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/2ad3ca0f9fd5a63e0bff0889b12457ea",
           "raw_id": "2ad3ca0f9fd5a63e0bff0889b12457ea_20dd183e7a0f7aae51923d77cd820773"
-        },
-        {
-          "name": "Ticket Plus",
-          "url": "https://ticketplus.com.tw/activity/032981c587736fb2fd1b3701dc9909ff",
-          "raw_id": "032981c587736fb2fd1b3701dc9909ff_a56a0a44282bc6030552fa339e668349"
         }
       ],
       "id": "fda331d5764f9695",
@@ -25298,11 +25879,6 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/2ad3ca0f9fd5a63e0bff0889b12457ea",
           "raw_id": "2ad3ca0f9fd5a63e0bff0889b12457ea_cc09997df63d4ae63cb8036a005d976a"
-        },
-        {
-          "name": "Ticket Plus",
-          "url": "https://ticketplus.com.tw/activity/032981c587736fb2fd1b3701dc9909ff",
-          "raw_id": "032981c587736fb2fd1b3701dc9909ff_e9a3b708c26a22f11e1a11fb109babe5"
         }
       ],
       "id": "3dcd2acf087dbf58",
@@ -25342,11 +25918,6 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/2ad3ca0f9fd5a63e0bff0889b12457ea",
           "raw_id": "2ad3ca0f9fd5a63e0bff0889b12457ea_076095116929c0113ec2d0a74be7aaba"
-        },
-        {
-          "name": "Ticket Plus",
-          "url": "https://ticketplus.com.tw/activity/032981c587736fb2fd1b3701dc9909ff",
-          "raw_id": "032981c587736fb2fd1b3701dc9909ff_a1aac65eeb97775354ce923c8c26ef02"
         }
       ],
       "id": "4acfbbdb5a6cf4e9",
@@ -25386,11 +25957,6 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/2ad3ca0f9fd5a63e0bff0889b12457ea",
           "raw_id": "2ad3ca0f9fd5a63e0bff0889b12457ea_214f22e8fdd7136b88c6ae1a41abbbf4"
-        },
-        {
-          "name": "Ticket Plus",
-          "url": "https://ticketplus.com.tw/activity/032981c587736fb2fd1b3701dc9909ff",
-          "raw_id": "032981c587736fb2fd1b3701dc9909ff_6f8f267a4ec15e7425074a6111a3fd3a"
         }
       ],
       "id": "477f0602798358a0",
@@ -25430,11 +25996,6 @@
           "name": "Ticket Plus",
           "url": "https://ticketplus.com.tw/activity/2ad3ca0f9fd5a63e0bff0889b12457ea",
           "raw_id": "2ad3ca0f9fd5a63e0bff0889b12457ea_e1e90550883160cac14f41379d89679b"
-        },
-        {
-          "name": "Ticket Plus",
-          "url": "https://ticketplus.com.tw/activity/032981c587736fb2fd1b3701dc9909ff",
-          "raw_id": "032981c587736fb2fd1b3701dc9909ff_58f2e1866c360ea7ed29358f6f44c800"
         }
       ],
       "id": "7699ef548a1dad19",
@@ -25518,10 +26079,6 @@
       "id": "be0663c4229892e1",
       "merged_ids": [
         "be0663c4229892e1"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
       ]
     },
     {
@@ -25549,6 +26106,8 @@
       ],
       "is_lottery": false,
       "ticket_url": "https://ticketplus.com.tw/activity/cc220839e4e7a4c79d0c9c30c8dd43a5",
+      "first_seen_at": "2026-12-14T01:45:05.491Z",
+      "updated_at": "2026-12-14T02:00:24.019Z",
       "sources": [
         {
           "name": "Ticket Plus",
@@ -25556,8 +26115,6 @@
           "raw_id": "cc220839e4e7a4c79d0c9c30c8dd43a5_b3ef39b8ae55f7b6b9f9acf5f5ffdf10"
         }
       ],
-      "first_seen_at": "2026-12-14T01:45:05.491Z",
-      "updated_at": "2026-12-14T02:00:24.019Z",
       "id": "4052a52798aaf204",
       "merged_ids": [
         "4052a52798aaf204"
@@ -25756,9 +26313,6 @@
       "id": "b466385bd7996f54-17:00",
       "merged_ids": [
         "b466385bd7996f54-17:00"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -25798,9 +26352,6 @@
       "id": "b466385bd7996f54-20:00",
       "merged_ids": [
         "b466385bd7996f54-20:00"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -25840,9 +26391,6 @@
       "id": "8fc2fd0a3722a3b1-day",
       "merged_ids": [
         "8fc2fd0a3722a3b1-day"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -25882,9 +26430,6 @@
       "id": "8fc2fd0a3722a3b1-evening",
       "merged_ids": [
         "8fc2fd0a3722a3b1-evening"
-      ],
-      "updated_fields": [
-        "status"
       ]
     },
     {
@@ -26243,6 +26788,45 @@
       ]
     },
     {
+      "title_raw": "AKMU ASIA TOUR 2027［AKDONGDEUL］IN TAIPEI",
+      "headliners": [
+        "AKMU"
+      ],
+      "lineup": [
+        "AKMU"
+      ],
+      "is_festival": false,
+      "venue": "臺北流行音樂中心 表演廳",
+      "city": "台北",
+      "date": "2027-01-17",
+      "time": "17:00",
+      "on_sale_at": "2026-12-18T12:00:00+08:00",
+      "price_min": 3200,
+      "price_max": 6400,
+      "status": "announced",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "韓國"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://ticket.ibon.com.tw/ActivityInfo/Details/40093",
+      "sources": [
+        {
+          "name": "ibon",
+          "url": "https://ticket.ibon.com.tw/ActivityInfo/Details/40093",
+          "raw_id": "40093_202701171700"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:42:50.314Z",
+      "updated_at": "2026-12-15T01:42:50.314Z",
+      "id": "3ca2909c055bbf3c",
+      "merged_ids": [
+        "3ca2909c055bbf3c"
+      ]
+    },
+    {
       "title_raw": "Frieren：Beyond Journey’s End Film Concert",
       "headliners": [
         "Frieren"
@@ -26318,10 +26902,6 @@
       "id": "820950c2e412d951-evening",
       "merged_ids": [
         "820950c2e412d951-evening"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
       ]
     },
     {
@@ -27159,7 +27739,7 @@
       "on_sale_at": null,
       "price_min": 600,
       "price_max": 2800,
-      "status": "sold_out",
+      "status": "on_sale",
       "tags_type": [
         "專場"
       ],
@@ -27176,10 +27756,13 @@
         }
       ],
       "first_seen_at": "2026-09-29T03:25:46.107Z",
-      "updated_at": "2026-12-08T08:18:31.913Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
       "id": "610b04c68d75c0b7",
       "merged_ids": [
         "610b04c68d75c0b7"
+      ],
+      "updated_fields": [
+        "status"
       ]
     },
     {
@@ -27378,45 +27961,6 @@
       ]
     },
     {
-      "title_raw": "2027TIFA 聲影如詩－侯孝賢的音樂紀行",
-      "headliners": [
-        "聲影如詩"
-      ],
-      "lineup": [
-        "聲影如詩"
-      ],
-      "is_festival": false,
-      "venue": "國家音樂廳",
-      "city": "台北",
-      "date": "2027-03-27",
-      "time": "19:30",
-      "on_sale_at": null,
-      "price_min": 600,
-      "price_max": 2500,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "本地"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://www.opentix.life/event/2107079727252262913",
-      "sources": [
-        {
-          "name": "OPENTIX",
-          "url": "https://www.opentix.life/event/2107079727252262913",
-          "raw_id": "2107079727252262913_1806147000000"
-        }
-      ],
-      "first_seen_at": "2026-12-01T01:45:33.316Z",
-      "updated_at": "2026-12-01T01:45:33.316Z",
-      "id": "eed7342e469495c8",
-      "merged_ids": [
-        "eed7342e469495c8"
-      ]
-    },
-    {
       "title_raw": "2027 NTT Arts NOVA Max Cooper 3D/AV沉浸音像《Feeling Is Structure》",
       "headliners": [
         "Max Cooper"
@@ -27453,6 +27997,45 @@
       "id": "5b1b1b8f72cf7c0e",
       "merged_ids": [
         "5b1b1b8f72cf7c0e"
+      ]
+    },
+    {
+      "title_raw": "2027TIFA 聲影如詩－侯孝賢的音樂紀行",
+      "headliners": [
+        "聲影如詩"
+      ],
+      "lineup": [
+        "聲影如詩"
+      ],
+      "is_festival": false,
+      "venue": "國家音樂廳",
+      "city": "台北",
+      "date": "2027-03-27",
+      "time": "19:30",
+      "on_sale_at": null,
+      "price_min": 600,
+      "price_max": 2500,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.opentix.life/event/2107079727252262913",
+      "sources": [
+        {
+          "name": "OPENTIX",
+          "url": "https://www.opentix.life/event/2107079727252262913",
+          "raw_id": "2107079727252262913_1806147000000"
+        }
+      ],
+      "first_seen_at": "2026-12-01T01:45:33.316Z",
+      "updated_at": "2026-12-01T01:45:33.316Z",
+      "id": "eed7342e469495c8",
+      "merged_ids": [
+        "eed7342e469495c8"
       ]
     },
     {
@@ -28199,6 +28782,45 @@
       ]
     },
     {
+      "title_raw": "《探戈小酒館》阿根廷探戈音樂 X 舞蹈",
+      "headliners": [
+        "探戈小酒館"
+      ],
+      "lineup": [
+        "探戈小酒館"
+      ],
+      "is_festival": false,
+      "venue": "臺北市客家音樂戲劇中心二樓劇場",
+      "city": "台北",
+      "date": "2027-03-20",
+      "time": "19:30",
+      "on_sale_at": null,
+      "price_min": 1000,
+      "price_max": 2000,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.opentix.life/event/2130140036444590080",
+      "sources": [
+        {
+          "name": "OPENTIX",
+          "url": "https://www.opentix.life/event/2130140036444590080",
+          "raw_id": "2130140036444590080_1805542200000"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:45:27.592Z",
+      "updated_at": "2026-12-15T01:55:13.392Z",
+      "id": "7edc6204803d1ca4",
+      "merged_ids": [
+        "7edc6204803d1ca4"
+      ]
+    },
+    {
       "title_raw": "2027TIFA 科拉琴大師索娜．喬巴特音樂會",
       "headliners": [
         "索娜．喬巴特"
@@ -28355,6 +28977,45 @@
       ]
     },
     {
+      "title_raw": "【2/26場次】BIGBANG 2026-2027 WORLD TOUR〈XX：COSMOS〉IN KAOHSIUNG",
+      "headliners": [
+        "BIGBANG"
+      ],
+      "lineup": [
+        "BIGBANG"
+      ],
+      "is_festival": false,
+      "venue": "高雄國家體育場",
+      "city": "高雄",
+      "date": "2027-02-26",
+      "time": "18:30",
+      "on_sale_at": null,
+      "price_min": 2980,
+      "price_max": 9430,
+      "status": "sold_out",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "韓國"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://kham.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P1FR3RBV",
+      "sources": [
+        {
+          "name": "寬宏",
+          "url": "https://kham.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P1FR3RBV",
+          "raw_id": "P1FR3RBV_202702261830"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:42:45.552Z",
+      "updated_at": "2026-12-15T01:42:45.552Z",
+      "id": "f35277aef56e59b8",
+      "merged_ids": [
+        "f35277aef56e59b8"
+      ]
+    },
+    {
       "title_raw": "IDOLiSH7 VISIBLIVE TOUR \"4WARD JOURNEY\" in TAIPEI",
       "headliners": [
         "IDOLiSH7"
@@ -28408,7 +29069,7 @@
       "time": "19:30",
       "on_sale_at": null,
       "price_min": 1280,
-      "price_max": 3280,
+      "price_max": 2880,
       "status": "on_sale",
       "tags_type": [
         "專場"
@@ -28426,7 +29087,7 @@
         }
       ],
       "first_seen_at": "2026-12-10T01:42:43.346Z",
-      "updated_at": "2026-12-14T01:53:12.475Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
       "id": "70fe1b8173d8f6e0-evening",
       "merged_ids": [
         "70fe1b8173d8f6e0-evening"
@@ -28605,7 +29266,7 @@
       "date": "2027-02-27",
       "time": "17:00",
       "on_sale_at": null,
-      "price_min": 2880,
+      "price_min": 3480,
       "price_max": 4680,
       "status": "on_sale",
       "tags_type": [
@@ -28624,10 +29285,13 @@
         }
       ],
       "first_seen_at": "2026-11-17T01:42:57.083Z",
-      "updated_at": "2026-11-18T01:59:42.169Z",
+      "updated_at": "2026-12-15T01:52:56.491Z",
       "id": "7c5809a63e769444",
       "merged_ids": [
         "7c5809a63e769444"
+      ],
+      "updated_fields": [
+        "price_min"
       ]
     },
     {
@@ -28667,9 +29331,6 @@
       "id": "ea9eedbd16ac66ed",
       "merged_ids": [
         "ea9eedbd16ac66ed"
-      ],
-      "updated_fields": [
-        "price_min"
       ]
     },
     {
@@ -29656,45 +30317,6 @@
       "id": "423bc374f7e49c58",
       "merged_ids": [
         "423bc374f7e49c58"
-      ]
-    },
-    {
-      "title_raw": "台北藍調 週一特演 他⌁她們眼中的世界 Through the Eyes of Jazz Songwriters",
-      "headliners": [
-        "台北藍調 週一特演"
-      ],
-      "lineup": [
-        "台北藍調 週一特演"
-      ],
-      "is_festival": false,
-      "venue": "Blue Note Taipei 台北藍調",
-      "city": "台北",
-      "date": "2026-12-14",
-      "time": "21:00",
-      "on_sale_at": null,
-      "price_min": 580,
-      "price_max": 580,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [
-        "本地"
-      ],
-      "is_lottery": false,
-      "ticket_url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-yi-te-yan-ta-ta-men-yan-zhong-de-shi-jie",
-      "sources": [
-        {
-          "name": "Blue Note Taipei",
-          "url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-yi-te-yan-ta-ta-men-yan-zhong-de-shi-jie",
-          "raw_id": "9f39f67f-e6f4-413b-9430-1912481e29a1_202612142100"
-        }
-      ],
-      "first_seen_at": "2026-11-26T01:57:24.083Z",
-      "updated_at": "2026-11-26T02:18:54.100Z",
-      "id": "6d851f449ede4065",
-      "merged_ids": [
-        "6d851f449ede4065"
       ]
     },
     {
@@ -30715,6 +31337,240 @@
       "id": "585e6499297ae769",
       "merged_ids": [
         "585e6499297ae769"
+      ]
+    },
+    {
+      "title_raw": "台北藍調 週五特演 變形蟲爵士樂團 JMB | Every Friday",
+      "headliners": [
+        "變形蟲爵士樂團"
+      ],
+      "lineup": [
+        "變形蟲爵士樂團"
+      ],
+      "is_festival": false,
+      "venue": "Blue Note Taipei 台北藍調",
+      "city": "台北",
+      "date": "2027-02-12",
+      "time": "21:30",
+      "on_sale_at": null,
+      "price_min": 580,
+      "price_max": 580,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-02-12-21-30",
+      "sources": [
+        {
+          "name": "Blue Note Taipei",
+          "url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-02-12-21-30",
+          "raw_id": "a6c019b8-2317-4747-ba60-e3b2e834b59d_202702122130"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:43:44.768Z",
+      "updated_at": "2026-12-15T01:43:44.768Z",
+      "id": "aa2537776457a6a7",
+      "merged_ids": [
+        "aa2537776457a6a7"
+      ]
+    },
+    {
+      "title_raw": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
+      "headliners": [
+        "烏野薰"
+      ],
+      "lineup": [
+        "烏野薰"
+      ],
+      "is_festival": false,
+      "venue": "Blue Note Taipei 台北藍調",
+      "city": "台北",
+      "date": "2027-02-13",
+      "time": "21:30",
+      "on_sale_at": null,
+      "price_min": 580,
+      "price_max": 580,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-02-13-21-30",
+      "sources": [
+        {
+          "name": "Blue Note Taipei",
+          "url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-02-13-21-30",
+          "raw_id": "9e1ab4e3-8b8a-4427-832c-288ea31d89e3_202702132130"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:43:44.769Z",
+      "updated_at": "2026-12-15T01:43:44.769Z",
+      "id": "d7e8042557853ced",
+      "merged_ids": [
+        "d7e8042557853ced"
+      ]
+    },
+    {
+      "title_raw": "台北藍調 週五特演 變形蟲爵士樂團 JMB | Every Friday",
+      "headliners": [
+        "變形蟲爵士樂團"
+      ],
+      "lineup": [
+        "變形蟲爵士樂團"
+      ],
+      "is_festival": false,
+      "venue": "Blue Note Taipei 台北藍調",
+      "city": "台北",
+      "date": "2027-02-19",
+      "time": "21:30",
+      "on_sale_at": null,
+      "price_min": 580,
+      "price_max": 580,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-02-19-21-30",
+      "sources": [
+        {
+          "name": "Blue Note Taipei",
+          "url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-02-19-21-30",
+          "raw_id": "183fd9f3-b5eb-4f03-86d1-9e261830f079_202702192130"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:43:44.769Z",
+      "updated_at": "2026-12-15T01:43:44.769Z",
+      "id": "1b86e0c8de01e452",
+      "merged_ids": [
+        "1b86e0c8de01e452"
+      ]
+    },
+    {
+      "title_raw": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
+      "headliners": [
+        "烏野薰"
+      ],
+      "lineup": [
+        "烏野薰"
+      ],
+      "is_festival": false,
+      "venue": "Blue Note Taipei 台北藍調",
+      "city": "台北",
+      "date": "2027-02-20",
+      "time": "21:30",
+      "on_sale_at": null,
+      "price_min": 580,
+      "price_max": 580,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-02-20-21-30",
+      "sources": [
+        {
+          "name": "Blue Note Taipei",
+          "url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-02-20-21-30",
+          "raw_id": "0b34b2a2-8d09-4b06-a5f7-2e59383167d8_202702202130"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:43:44.770Z",
+      "updated_at": "2026-12-15T01:43:44.770Z",
+      "id": "8d06569e5e686c4b",
+      "merged_ids": [
+        "8d06569e5e686c4b"
+      ]
+    },
+    {
+      "title_raw": "台北藍調 週五特演 變形蟲爵士樂團 JMB | Every Friday",
+      "headliners": [
+        "變形蟲爵士樂團"
+      ],
+      "lineup": [
+        "變形蟲爵士樂團"
+      ],
+      "is_festival": false,
+      "venue": "Blue Note Taipei 台北藍調",
+      "city": "台北",
+      "date": "2027-02-26",
+      "time": "21:30",
+      "on_sale_at": null,
+      "price_min": 580,
+      "price_max": 580,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-02-26-21-30",
+      "sources": [
+        {
+          "name": "Blue Note Taipei",
+          "url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-wu-te-yan-bian-xing-chong-jue-shi-le-tuan-2027-02-26-21-30",
+          "raw_id": "fa51574f-f825-4082-8e52-104fc01b9835_202702262130"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:43:44.770Z",
+      "updated_at": "2026-12-15T01:43:44.770Z",
+      "id": "0aa9bfdbeb086963",
+      "merged_ids": [
+        "0aa9bfdbeb086963"
+      ]
+    },
+    {
+      "title_raw": "台北藍調 週六特演 烏野薰四重奏 KUQ | Every Saturday",
+      "headliners": [
+        "烏野薰"
+      ],
+      "lineup": [
+        "烏野薰"
+      ],
+      "is_festival": false,
+      "venue": "Blue Note Taipei 台北藍調",
+      "city": "台北",
+      "date": "2027-02-27",
+      "time": "21:30",
+      "on_sale_at": null,
+      "price_min": 580,
+      "price_max": 580,
+      "status": "on_sale",
+      "tags_type": [
+        "專場"
+      ],
+      "tags_origin": [
+        "本地"
+      ],
+      "is_lottery": false,
+      "ticket_url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-02-27-21-30",
+      "sources": [
+        {
+          "name": "Blue Note Taipei",
+          "url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-liu-te-yan-wu-ye-xun-si-zhong-zou-2027-02-27-21-30",
+          "raw_id": "a137024a-6359-4186-a4bf-3e8b814e6a65_202702272130"
+        }
+      ],
+      "first_seen_at": "2026-12-15T01:43:44.771Z",
+      "updated_at": "2026-12-15T01:43:44.771Z",
+      "id": "024a62ddb65f9208",
+      "merged_ids": [
+        "024a62ddb65f9208"
       ]
     }
   ]

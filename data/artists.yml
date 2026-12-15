@@ -3886,3 +3886,19 @@
 - canonical: 晚熟 Late Protocol
   aliases: ["碳基賦格"]
   tags_origin_default: 本地
+# 2026-12-15 排程查證：KKTIX 活動頁（romanticoffice.kktix.cc/events/dogo）「日本一團，台灣一團」，DOGO 為東京地下場景樂團（橫山竹麿等），Debloop 為台灣共演團；setlist.fm 有 DOGO 日本演出紀錄（Fuji Rock '25、SYNCHRONICITY '26）。登記為日本。
+- canonical: DOGO
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-15 排程查證：Legacy 票務頁（indievox 27_iv04343e7）演出者鄭怡，場地 Legacy Taichung；歌曲〈月琴〉為其 20 歲出道作，vocus 專訪／mirrormedia 報導描述其為台灣民歌手轉都會女子情歌歌手。登記為本地。
+- canonical: 鄭怡
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-15 排程查證：OPENTIX 節目頁（event/2130140036444590080）標題即系列名稱《探戈小酒館》，主辦艾瑪探戈樂團（台灣探戈樂團，2018 成軍）；演出者含台灣樂手與香港籍舞者，非單一國家陣容。系列名稱直接登記，規則判定本地。
+- canonical: 探戈小酒館
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-15 排程查證：KKTIX 票務頁（basilica.kktix.cc/events/1219jazz）主辦「巴西利卡藝文生活工作室」，地點台北大同區 Basilica 爵士藝文咖啡；標題系列名稱直接登記，規則判定本地。
+- canonical: 一杯咖啡聽我們的爵士樂
+  aliases: []
+  tags_origin_default: 本地
