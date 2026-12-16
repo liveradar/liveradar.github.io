@@ -3902,3 +3902,32 @@
 - canonical: 一杯咖啡聽我們的爵士樂
   aliases: []
   tags_origin_default: 本地
+# 2026-12-16 排程查證（WebSearch 對照票券頁標題與外部來源）：
+# TAEYEON（WebSearch：bella.tw、Korea Khan 報導，F.L.Y. 巡演 2027 台北大巨蛋；韓國女歌手）→ 韓國；
+# YASUHARU TAKANASHI（WebSearch：日本大使館英國活動頁、JRock News 報導；日本吉他手／作曲家，FAR EAST GROOVE 計畫）→ 日本；
+# 土屋安娜（WebSearch：t.media 報導，土屋安娜 BLVCKPHOENIX，日本搖滾歌手；票券標題「土屋安娜2027世界巡迴演唱會-台北站」）→ 日本；
+# Flawed Mangoes（WebSearch：Shazam、Apple Music 等，美國紐約羅徹斯特 Evan Lo 個人音樂計畫）→ 歐美；
+# 黃瑞豐（WebSearch：n.yam.com 2024 臺北爵士音樂節陣容，稱「臺灣鼓王」；Blue Note Taipei 票券標題「黃瑞豐四重奏」）→ 本地；
+# 一人一首成名曲（多位華語歌手的系列演出品牌，依多位演出者活動規則登記品牌名）→ 本地；
+# 小Case（Riverside Live House 頁面：台北五人樂團，爵士／搖滾／ska／funk 混搭）→ 本地。
+- canonical: TAEYEON
+  aliases: []
+  tags_origin_default: 韓國
+- canonical: YASUHARU TAKANASHI
+  aliases: ["高梨康治"]
+  tags_origin_default: 日本
+- canonical: 土屋安娜
+  aliases: ["Anna Tsuchiya"]
+  tags_origin_default: 日本
+- canonical: Flawed Mangoes
+  aliases: []
+  tags_origin_default: 歐美
+- canonical: 黃瑞豐
+  aliases: ["Rich Huang"]
+  tags_origin_default: 本地
+- canonical: 一人一首成名曲
+  aliases: []
+  tags_origin_default: 本地
+- canonical: 小Case
+  aliases: ["XiaoCase"]
+  tags_origin_default: 本地

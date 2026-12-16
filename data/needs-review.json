@@ -1,3 +1,44 @@
 {
-  "items": []
+  "items": [
+    {
+      "raw_id": "f3029aaa",
+      "title_raw": "MIRAI STUDIO 1st ANNIVERSARY 未来への序章 ～我們的故事，才正要開始。～",
+      "url": "https://mirai20260102.kktix.cc/events/f3029aaa",
+      "source": "KKTIX",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "3fd2t03b",
+      "title_raw": "KOLOR WE ARE YOU TOUR 2027  in TAIPEI",
+      "url": "https://wandlive.kktix.cc/events/3fd2t03b",
+      "source": "KKTIX",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "99273ef9",
+      "title_raw": "《親愛的愛麗絲們：Parallel 》",
+      "url": "https://forallthealices.kktix.cc/events/99273ef9",
+      "source": "KKTIX",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "al2etr7t",
+      "title_raw": "【1月份】《光影餐桌 THE LUMINOUS TABLE》夢境與孤寂的邊界 The Boundary of Dreams and Solitude",
+      "url": "https://eoidining.kktix.cc/events/al2etr7t",
+      "source": "KKTIX",
+      "reason": "artist_unrecognized",
+      "detail": null
+    },
+    {
+      "raw_id": "bd51a8d8d164e7959050860935071715_a52ca74f348ad422fe1f7c685acd8c5d",
+      "title_raw": "henÿ 《 兜 The Tinÿ Things 》",
+      "url": "https://ticketplus.com.tw/activity/bd51a8d8d164e7959050860935071715",
+      "source": "Ticket Plus",
+      "reason": "artist_unrecognized",
+      "detail": null
+    }
+  ]
 }

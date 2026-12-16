@@ -20,6 +20,8 @@ noise_keywords:
   - "喜比店長"
   # 2026-12-03 Max 指示移除：WESTAR 韓啦互動真人秀（非演出）
   - "今天換你應援"
+  # 2026-12-16 排程：Mr.Children 演唱會官方週邊商品的預約取貨（商品不是演出，無場館，城市未知）
+  - "週邊商品 預約取貨"
   # spectator sports (tixcraft/Ticket Plus sell season/single-game tickets)
   - "例行賽"
   - "季後"
