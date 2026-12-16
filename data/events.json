@@ -17310,8 +17310,12 @@
     },
     {
       "title_raw": "MIRAI STUDIO 1st ANNIVERSARY 未来への序章 ～我們的故事，才正要開始。～",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "MIRAI STUDIO"
+      ],
+      "lineup": [
+        "MIRAI STUDIO"
+      ],
       "is_festival": false,
       "venue": "Legacy",
       "city": "台北",
@@ -17324,7 +17328,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://mirai20260102.kktix.cc/events/f3029aaa",
       "sources": [
@@ -17335,7 +17341,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T01:53:58.389Z",
-      "updated_at": "2026-12-16T01:53:58.389Z",
+      "updated_at": "2026-12-16T02:36:11.651Z",
       "id": "e14fc016ea6db866",
       "merged_ids": [
         "e14fc016ea6db866"
@@ -17617,76 +17623,6 @@
       "id": "233cce487a34818c",
       "merged_ids": [
         "233cce487a34818c"
-      ]
-    },
-    {
-      "title_raw": "《親愛的愛麗絲們：Parallel 》",
-      "headliners": [],
-      "lineup": [],
-      "is_festival": false,
-      "venue": "樹德科技大學 行政大樓 AB208實驗劇場",
-      "city": "高雄",
-      "date": "2026-12-28",
-      "time": "19:30",
-      "on_sale_at": null,
-      "price_min": null,
-      "price_max": null,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [],
-      "is_lottery": false,
-      "ticket_url": "https://forallthealices.kktix.cc/events/99273ef9",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://forallthealices.kktix.cc/events/99273ef9",
-          "raw_id": "99273ef9"
-        }
-      ],
-      "first_seen_at": "2026-12-16T01:53:58.393Z",
-      "updated_at": "2026-12-16T01:53:58.393Z",
-      "id": "1e20b7f4a338b569",
-      "merged_ids": [
-        "1e20b7f4a338b569"
-      ]
-    },
-    {
-      "title_raw": "【1月份】《光影餐桌 THE LUMINOUS TABLE》夢境與孤寂的邊界 The Boundary of Dreams and Solitude",
-      "headliners": [],
-      "lineup": [],
-      "is_festival": false,
-      "venue": "eoi 極致餐飲",
-      "city": "台北",
-      "date": "2027-01-08",
-      "time": "19:30",
-      "on_sale_at": null,
-      "price_min": 2990,
-      "price_max": 4680,
-      "status": "on_sale",
-      "tags_type": [
-        "專場"
-      ],
-      "tags_origin": [],
-      "is_lottery": false,
-      "ticket_url": "https://eoidining.kktix.cc/events/al2etr7t",
-      "sources": [
-        {
-          "name": "KKTIX",
-          "url": "https://eoidining.kktix.cc/events/al2etr7t",
-          "raw_id": "al2etr7t"
-        }
-      ],
-      "first_seen_at": "2026-12-08T08:18:31.889Z",
-      "updated_at": "2026-12-16T01:53:58.421Z",
-      "id": "4604efda643ae820",
-      "merged_ids": [
-        "4604efda643ae820"
-      ],
-      "updated_fields": [
-        "status",
-        "on_sale_at"
       ]
     },
     {
@@ -26474,8 +26410,12 @@
     },
     {
       "title_raw": "henÿ 《 兜 The Tinÿ Things 》",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "henÿ"
+      ],
+      "lineup": [
+        "henÿ"
+      ],
       "is_festival": false,
       "venue": "女巫店",
       "city": "台北",
@@ -26488,7 +26428,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "ticket_url": "https://ticketplus.com.tw/activity/bd51a8d8d164e7959050860935071715",
       "sources": [
@@ -26499,7 +26441,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T01:45:32.128Z",
-      "updated_at": "2026-12-16T01:45:32.128Z",
+      "updated_at": "2026-12-16T02:36:11.652Z",
       "id": "c69ecfff4abbe916",
       "merged_ids": [
         "c69ecfff4abbe916"

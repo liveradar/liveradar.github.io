@@ -22,6 +22,10 @@ noise_keywords:
   - "今天換你應援"
   # 2026-12-16 排程：Mr.Children 演唱會官方週邊商品的預約取貨（商品不是演出，無場館，城市未知）
   - "週邊商品 預約取貨"
+  # 2026-12-16 Max 裁定：樹德科技大學校內戲劇製作《親愛的愛麗絲們》（非音樂演出）
+  - "親愛的愛麗絲們"
+  # 2026-12-16 Max 裁定：eoi 極致餐飲的餐廳活動《光影餐桌》（非音樂演出）
+  - "光影餐桌"
   # spectator sports (tixcraft/Ticket Plus sell season/single-game tickets)
   - "例行賽"
   - "季後"

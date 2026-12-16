@@ -3931,3 +3931,10 @@
 - canonical: 小Case
   aliases: ["XiaoCase"]
   tags_origin_default: 本地
+# 2026-12-16 Max 裁定：MIRAI STUDIO → 本地；henÿ（連漢翔，高雄出生、新北現居的台灣獨立歌手）→ 本地。
+- canonical: MIRAI STUDIO
+  aliases: []
+  tags_origin_default: 本地
+- canonical: henÿ
+  aliases: ["連漢翔"]
+  tags_origin_default: 本地

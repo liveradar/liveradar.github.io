@@ -81,6 +81,24 @@
       "reason": "non_music_noise",
       "checked_at": "2026-12-11T01:54:28.467Z"
     },
+    "KKTIX|99273ef9": {
+      "source": "KKTIX",
+      "raw_id": "99273ef9",
+      "title_raw": "《親愛的愛麗絲們：Parallel 》",
+      "url": "https://forallthealices.kktix.cc/events/99273ef9",
+      "venue_raw": "樹德科技大學 行政大樓 AB208實驗劇場",
+      "reason": "non_music_noise",
+      "checked_at": "2026-12-16T02:36:11.621Z"
+    },
+    "KKTIX|al2etr7t": {
+      "source": "KKTIX",
+      "raw_id": "al2etr7t",
+      "title_raw": "【1月份】《光影餐桌 THE LUMINOUS TABLE》夢境與孤寂的邊界 The Boundary of Dreams and Solitude",
+      "url": "https://eoidining.kktix.cc/events/al2etr7t",
+      "venue_raw": "eoi 極致餐飲",
+      "reason": "non_music_noise",
+      "checked_at": "2026-12-16T02:36:11.622Z"
+    },
     "KKTIX|angela-hk-2027": {
       "source": "KKTIX",
       "raw_id": "angela-hk-2027",
