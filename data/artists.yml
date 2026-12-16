@@ -3938,3 +3938,7 @@
 - canonical: henÿ
   aliases: ["連漢翔"]
   tags_origin_default: 本地
+# 2026-12-16 Max 裁定：KOLOR 為香港搖滾樂隊 → 亞洲其他（港澳歸亞洲其他）。
+- canonical: KOLOR
+  aliases: []
+  tags_origin_default: 亞洲其他

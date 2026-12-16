@@ -17433,8 +17433,12 @@
     },
     {
       "title_raw": "KOLOR WE ARE YOU TOUR 2027  in TAIPEI",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "KOLOR"
+      ],
+      "lineup": [
+        "KOLOR"
+      ],
       "is_festival": false,
       "venue": "CLAPPER STUDIO",
       "city": "台北",
@@ -17447,7 +17451,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "亞洲其他"
+      ],
       "is_lottery": false,
       "ticket_url": "https://wandlive.kktix.cc/events/3fd2t03b",
       "sources": [
@@ -17458,7 +17464,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T01:53:58.391Z",
-      "updated_at": "2026-12-16T01:53:58.391Z",
+      "updated_at": "2026-12-16T02:37:30.635Z",
       "id": "3411aac40f64222f",
       "merged_ids": [
         "3411aac40f64222f"
