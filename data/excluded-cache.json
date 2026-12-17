@@ -34,7 +34,7 @@
       "url": "https://www.indievox.com/activity/detail/26_iv042892b",
       "venue_raw": "LIVE WAREHOUSE",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-16T01:44:19.504Z"
+      "checked_at": "2026-12-17T01:43:59.364Z"
     },
     "iNDIEVOX|26_iv042892b#1": {
       "source": "iNDIEVOX",
@@ -43,7 +43,7 @@
       "url": "https://www.indievox.com/activity/detail/26_iv042892b",
       "venue_raw": "LIVE WAREHOUSE",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-16T01:44:19.530Z"
+      "checked_at": "2026-12-17T01:43:59.364Z"
     },
     "KKTIX|1218jazz": {
       "source": "KKTIX",
@@ -439,7 +439,7 @@
       "url": "https://www.opentix.life/event/2112807762577281025",
       "venue_raw": "國家兩廳院演奏廳 / 臺北",
       "reason": "classical",
-      "checked_at": "2026-12-16T01:45:53.066Z"
+      "checked_at": "2026-12-17T01:45:34.145Z"
     },
     "OPENTIX|2115984324553142273_1798196400000": {
       "source": "OPENTIX",
@@ -448,7 +448,7 @@
       "url": "https://www.opentix.life/event/2115984324553142273",
       "venue_raw": "功學社音樂廳 / 新北",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-16T01:45:53.061Z"
+      "checked_at": "2026-12-17T01:45:34.140Z"
     },
     "OPENTIX|2116103638126772225_1799494200000": {
       "source": "OPENTIX",
@@ -457,7 +457,7 @@
       "url": "https://www.opentix.life/event/2116103638126772225",
       "venue_raw": "禾禾文化空間 / 臺北",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-16T01:45:53.066Z"
+      "checked_at": "2026-12-17T01:45:34.145Z"
     },
     "OPENTIX|2116108060006703105_1799564400000": {
       "source": "OPENTIX",
@@ -466,7 +466,25 @@
       "url": "https://www.opentix.life/event/2116108060006703105",
       "venue_raw": "禾禾文化空間 / 臺北",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-16T01:45:53.066Z"
+      "checked_at": "2026-12-17T01:45:34.145Z"
+    },
+    "OPENTIX|2121577100754407424_1805283000000": {
+      "source": "OPENTIX",
+      "raw_id": "2121577100754407424_1805283000000",
+      "title_raw": "小巨人絲竹室內樂系列【 絲弦情 LXXVI 】",
+      "url": "https://www.opentix.life/event/2121577100754407424",
+      "venue_raw": "國家兩廳院演奏廳 / 臺北",
+      "reason": "classical",
+      "checked_at": "2026-12-17T01:45:34.146Z"
+    },
+    "OPENTIX|2121596134416351233_1805369400000": {
+      "source": "OPENTIX",
+      "raw_id": "2121596134416351233_1805369400000",
+      "title_raw": "小巨人絲竹樂團-青年演奏家系列【 綻放 XX 】",
+      "url": "https://www.opentix.life/event/2121596134416351233",
+      "venue_raw": "國家兩廳院演奏廳 / 臺北",
+      "reason": "classical",
+      "checked_at": "2026-12-17T01:45:34.146Z"
     },
     "OPENTIX|2122541482163834881_1804159800000": {
       "source": "OPENTIX",
@@ -475,7 +493,7 @@
       "url": "https://www.opentix.life/event/2122541482163834881",
       "venue_raw": "國家兩廳院演奏廳 / 臺北",
       "reason": "classical",
-      "checked_at": "2026-12-16T01:45:53.067Z"
+      "checked_at": "2026-12-17T01:45:34.145Z"
     },
     "Ticket Plus|14b8fa508474e0afd8f0f29ec01f5990_26f68ede8bb53d70ee09dca603468a46": {
       "source": "Ticket Plus",
@@ -1114,7 +1132,7 @@
       "url": "https://ticket.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P1J0YDF5",
       "venue_raw": "WESTAR / 台北市萬華區漢中街116號8樓WESTAR",
       "reason": "non_music_noise",
-      "checked_at": "2026-12-16T01:43:19.677Z"
+      "checked_at": "2026-12-17T01:43:06.225Z"
     },
     "拓元|26_bus5525d": {
       "source": "拓元",

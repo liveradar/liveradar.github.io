@@ -3,34 +3,34 @@
     {
       "name": "KKTIX",
       "last_success": "2026-12-16T01:53:58.328Z",
-      "last_error": null,
+      "last_error": "browserType.launch: Executable doesn't exist at /Users/megamount/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
       "last_count": 240,
-      "status": "ok",
+      "status": "error",
       "stats": {
         "register_info": {
-          "jsonld_resolved": 214,
-          "children_resolved": 6,
+          "jsonld_resolved": 0,
+          "children_resolved": 0,
           "table_resolved": 0,
-          "checked": 5,
-          "ok_first_try": 2,
+          "checked": 0,
+          "ok_first_try": 0,
           "ok_on_retry": 0,
-          "failed": 3,
-          "blocked_403": 4,
-          "skipped_known": 26,
-          "skipped_excluded": 39
+          "failed": 0,
+          "blocked_403": 0,
+          "skipped_known": 0,
+          "skipped_excluded": 0
         }
       }
     },
     {
       "name": "拓元",
       "last_success": "2026-12-16T01:47:11.663Z",
-      "last_error": null,
+      "last_error": "browserType.launch: Executable doesn't exist at /Users/megamount/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
       "last_count": 58,
-      "status": "ok"
+      "status": "error"
     },
     {
       "name": "iNDIEVOX",
-      "last_success": "2026-12-16T01:44:19.467Z",
+      "last_success": "2026-12-17T01:43:59.356Z",
       "last_error": null,
       "last_count": 76,
       "status": "ok"
@@ -38,20 +38,20 @@
     {
       "name": "FANSI GO",
       "last_success": "2026-12-16T01:47:21.289Z",
-      "last_error": null,
+      "last_error": "browserType.launch: Executable doesn't exist at /Users/megamount/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
       "last_count": 42,
-      "status": "ok"
+      "status": "error"
     },
     {
       "name": "Ticket Plus",
       "last_success": "2026-12-16T01:45:32.102Z",
-      "last_error": null,
+      "last_error": "browserType.launch: Executable doesn't exist at /Users/megamount/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
       "last_count": 171,
-      "status": "ok"
+      "status": "error"
     },
     {
       "name": "Billboard Live",
-      "last_success": "2026-12-16T01:43:20.776Z",
+      "last_success": "2026-12-17T01:43:06.275Z",
       "last_error": null,
       "last_count": 18,
       "status": "ok"
@@ -59,34 +59,34 @@
     {
       "name": "ibon",
       "last_success": "2026-12-16T01:43:29.264Z",
-      "last_error": null,
+      "last_error": "browserType.launch: Executable doesn't exist at /Users/megamount/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
       "last_count": 28,
-      "status": "ok"
+      "status": "error"
     },
     {
       "name": "OPENTIX",
-      "last_success": "2026-12-16T01:45:52.824Z",
+      "last_success": "2026-12-17T01:45:33.939Z",
       "last_error": null,
-      "last_count": 976,
+      "last_count": 988,
       "status": "ok"
     },
     {
       "name": "寬宏",
-      "last_success": "2026-12-16T01:43:20.531Z",
+      "last_success": "2026-12-17T01:43:06.755Z",
       "last_error": null,
       "last_count": 12,
       "status": "ok"
     },
     {
       "name": "年代",
-      "last_success": "2026-12-16T01:43:19.574Z",
+      "last_success": "2026-12-17T01:43:06.211Z",
       "last_error": null,
       "last_count": 18,
       "status": "ok"
     },
     {
       "name": "高雄流行音樂中心",
-      "last_success": "2026-12-16T01:43:23.658Z",
+      "last_success": "2026-12-17T01:43:07.734Z",
       "last_error": null,
       "last_count": 7,
       "status": "ok"
@@ -94,13 +94,13 @@
     {
       "name": "Blue Note Taipei",
       "last_success": "2026-12-16T01:44:03.831Z",
-      "last_error": null,
+      "last_error": "browserType.launch: Executable doesn't exist at /Users/megamount/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
       "last_count": 33,
-      "status": "ok"
+      "status": "error"
     },
     {
       "name": "manual",
-      "last_success": "2026-12-16T01:43:07.522Z",
+      "last_success": "2026-12-17T01:42:56.267Z",
       "last_error": null,
       "last_count": 0,
       "status": "ok"
