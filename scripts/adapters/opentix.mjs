@@ -1,4 +1,5 @@
 import { logProgress } from "../progress-log.mjs";
+import { mergeOrganizers } from "../organizer.mjs";
 import { toTaiwanDateTimeDash, toTaiwanTimestampSlash } from "../taiwan-time.mjs";
 
 /**
@@ -141,13 +142,30 @@ export function parseEventAvailability(html) {
   return entries;
 }
 
+/** JSON-LD `organizer` names from every Event block on an event page ([] when none). */
+export function parseEventOrganizers(html) {
+  const names = [];
+  for (const match of html.matchAll(LD_JSON_RE)) {
+    let data;
+    try {
+      data = JSON.parse(match[1]);
+    } catch {
+      continue;
+    }
+    if (data["@type"] !== "Event") continue;
+    const list = Array.isArray(data.organizer) ? data.organizer : data.organizer ? [data.organizer] : [];
+    names.push(list.map((o) => (typeof o === "string" ? o : o?.name)).filter(Boolean).map((s) => s.trim()));
+  }
+  return mergeOrganizers(...names);
+}
+
 /** Looks up a search-API session's real availability by (start time to the minute, venue name) — never by position, since two real programs 2026-09-25 had a different session count on each side. */
 export function findAvailability(entries, timeStartMs, venueName) {
   const key = taiwanMinuteKey(timeStartMs);
   return entries.find((e) => e.minuteKey === key && e.venueName === venueName)?.availability ?? null;
 }
 
-export function buildRawEvent(program, venue, time, category, signal) {
+export function buildRawEvent(program, venue, time, category, signal, organizers = []) {
   return {
     raw_id: `${program.id}_${time.start}`,
     url: `${BASE_URL}/event/${program.id}`,
@@ -161,6 +179,7 @@ export function buildRawEvent(program, venue, time, category, signal) {
     date_raw: toTaiwanDateTimeDash(new Date(time.start).toISOString()),
     tickets_raw: buildTicketsRaw(time, signal),
     register_status: signal.sale_signal,
+    organizers,
     price_text_raw: "",
     sale_status_text: "",
     source_name: name,
@@ -207,20 +226,19 @@ async function fetchEventPageHtmlOnce(programId) {
 }
 
 // Unlike postSearch, a failure here only affects ONE program's SoldOut
-// detection (falls back to whatever the date-window check alone decides) —
-// never fatal to the whole run, so it's caught here rather than propagated.
-async function fetchAvailabilityEntries(programId) {
-  try {
-    return parseEventAvailability(await fetchEventPageHtmlOnce(programId));
-  } catch (err) {
-    logProgress(`OPENTIX: event page fetch failed for ${programId} (1st try): ${err.message}`);
+// detection and organizer (falls back to whatever the date-window check alone
+// decides, no organizer) — never fatal to the whole run, so it's caught here
+// rather than propagated.
+async function fetchEventPage(programId) {
+  for (const attempt of [1, 2]) {
     try {
-      return parseEventAvailability(await fetchEventPageHtmlOnce(programId));
-    } catch (err2) {
-      logProgress(`OPENTIX: event page fetch failed for ${programId}, giving up: ${err2.message}`);
-      return [];
+      const html = await fetchEventPageHtmlOnce(programId);
+      return { entries: parseEventAvailability(html), organizers: parseEventOrganizers(html) };
+    } catch (err) {
+      logProgress(`OPENTIX: event page fetch failed for ${programId} (try ${attempt}): ${err.message}`);
     }
   }
+  return { entries: [], organizers: [] };
 }
 
 // Pure so pagination can be tested against a real/fake API response shape
@@ -273,20 +291,18 @@ export async function fetch() {
   for (const program of programs) {
     const category = classifyCategory(program.categories);
     const eventVenues = program.eventVenues ?? [];
-    // A program whose every session hasn't reached its own onlineStart yet
-    // can't possibly be sold out — skip the event-page request entirely.
-    const needsPage = eventVenues.some((v) => (v.times ?? []).some((t) => nowMs >= (t.onlineStart ?? Infinity)));
-    let availabilityEntries = [];
-    if (needsPage) {
-      await sleep(PAGE_DELAY_MS);
-      availabilityEntries = await fetchAvailabilityEntries(program.id);
-      pageFetchCount += 1;
-    }
+    // The event page is fetched for every program, not only ones already on
+    // sale: its JSON-LD is the only place OPENTIX discloses the organizer
+    // (2026-12-17); SoldOut detection still only matters once sales opened,
+    // which timeSaleSignal's own date-window check decides.
+    await sleep(PAGE_DELAY_MS);
+    const { entries: availabilityEntries, organizers } = await fetchEventPage(program.id);
+    pageFetchCount += 1;
     for (const venue of eventVenues) {
       for (const time of venue.times ?? []) {
         const availability = findAvailability(availabilityEntries, time.start, venue.name);
         const signal = timeSaleSignal(time, availability, nowMs);
-        results.push(buildRawEvent(program, venue, time, category, signal));
+        results.push(buildRawEvent(program, venue, time, category, signal, organizers));
       }
     }
   }

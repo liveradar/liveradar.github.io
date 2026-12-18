@@ -33,7 +33,7 @@ if (urls.length === 0) {
   process.exit(1);
 }
 
-const FIELDS = [
+const FIELDS = ["organizers", 
   "title_raw", "headliners", "tags_origin", "tags_type", "date", "time", "venue", "city",
   "price_min", "price_max", "status", "on_sale_at", "is_lottery",
 ];

@@ -1,5 +1,6 @@
 import * as cheerio from "cheerio";
 import { logProgress } from "../progress-log.mjs";
+import { parseOrganizers } from "../organizer.mjs";
 
 /**
  * 高雄流行音樂中心 (kpmc.com.tw) adapter — 音浪塔 only. Added 2026-10-30.
@@ -92,6 +93,19 @@ export function parsePriceLines(html) {
   return lines.filter(Boolean);
 }
 
+/** Paragraphs under the detail page's 「主辦單位」 heading, e.g. ["爵式 WiJazz Records"]. */
+export function parseOrganizerLines(html) {
+  const $ = cheerio.load(html);
+  const lines = [];
+  $(".m-single-info__item").each((_, item) => {
+    if ($(item).find(".m-single-info__title").first().text().trim() !== "主辦單位") return;
+    $(item)
+      .find(".m-single-info__paragraph")
+      .each((__, p) => lines.push($(p).text().trim()));
+  });
+  return parseOrganizers(`主辦單位：${lines.filter(Boolean).join("、")}`);
+}
+
 // "門票含100元餐飲抵用券" / "單人400元 含150元午茶飲品": the 含-clause is a
 // voucher inside the ticket price, not a cheaper ticket — left in, it became
 // price_min (real: Jun Iida 11/1 showed 100–700 instead of 700).
@@ -100,7 +114,7 @@ const INCLUDED_ITEM_RE = /(?:門票)?含\s*\d[\d,]*\s*元\S*/g;
 // price_max (Billboard Live's "pair" tiers are dropped for the same reason).
 const PAIR_PRICE_RE = /雙人\s*\d[\d,]*\s*元/g;
 
-export function itemToRawEvent(item, priceLines) {
+export function itemToRawEvent(item, priceLines, organizers = []) {
   const dateRaw = toDateRaw(item);
   if (!dateRaw) return null;
   return {
@@ -115,6 +129,7 @@ export function itemToRawEvent(item, priceLines) {
     price_text_raw: priceLines.length ? `票價：${priceLines.join(" ").replace(INCLUDED_ITEM_RE, "").replace(PAIR_PRICE_RE, "").replace(/\s+/g, " ").trim()}` : "",
     sale_status_text: "",
     register_status: item.state === "soldout" ? "SOLD_OUT" : null,
+    organizers,
     source_name: name,
   };
 }
@@ -141,13 +156,16 @@ export async function fetch() {
   const results = [];
   for (const item of shows) {
     let priceLines = [];
+    let organizers = [];
     try {
       await sleep(REQUEST_DELAY_MS);
-      priceLines = parsePriceLines(await getHtml(item.link));
+      const html = await getHtml(item.link);
+      priceLines = parsePriceLines(html);
+      organizers = parseOrganizerLines(html);
     } catch (err) {
       logProgress(`高雄流行音樂中心: price fetch failed for ${item.link}: ${err.message}`);
     }
-    const raw = itemToRawEvent(item, priceLines);
+    const raw = itemToRawEvent(item, priceLines, organizers);
     if (raw) results.push(raw);
   }
   logProgress(`高雄流行音樂中心: ${results.length} 音浪塔 show(s)`);

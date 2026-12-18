@@ -3,6 +3,7 @@ import { logProgress } from "../progress-log.mjs";
 import { withBrowser, newPage } from "../browser.mjs";
 import { normalizeTraditionalChars, exclusionReason } from "../normalize.mjs";
 import { needsStatusCheck, saleStatusFromOffers } from "../sale-signal.mjs";
+import { parseOrganizers } from "../organizer.mjs";
 
 /**
  * KKTIX adapter (SPEC §5, §5.1, §5.2). Two fetch strategies, decided during
@@ -793,6 +794,7 @@ export async function fetchEventDetail(url, browser, knownRegisterStatus) {
   const _childIds = findChildEventIds($, url);
   return {
     raw_id, url, title_raw, date_raw, venue_raw, tickets_raw, register_status, source_name: name, _childIds,
+    organizers: parseOrganizers($(".description").first().html() ?? $("body").html() ?? ""),
     ...(COMEDY_ORG_RE.test(url) ? { category: "喜劇" } : {}),
   };
 }

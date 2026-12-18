@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { load as loadYaml } from "js-yaml";
+import { parseOrganizers } from "./organizer.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ARTISTS_PATH = path.join(__dirname, "..", "data", "artists.yml");
@@ -1340,6 +1341,8 @@ export function normalize(rawEvent, artistsYml, venuesYml = []) {
       tags_type: rawEvent.category ? [rawEvent.category] : guessTagsType(rawEvent.title_raw, headliners.length),
       tags_origin: originTags,
       is_lottery: isGeneralTicketLottery(rawEvent.title_raw, rawEvent.price_text_raw ?? ""),
+      // 主辦單位: structured sources (OPENTIX/KKTIX/KPMC adapters) pass `organizers`; the rest disclose it as free text in the intro.
+      organizers: rawEvent.organizers ?? parseOrganizers(rawEvent.price_text_raw ?? ""),
       ticket_url: rawEvent.url,
       sources: [{ name: rawEvent.source_name, url: rawEvent.url, raw_id: rawEvent.raw_id }],
       first_seen_at: new Date().toISOString(),

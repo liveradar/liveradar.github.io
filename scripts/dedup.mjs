@@ -1,4 +1,5 @@
 import crypto from "node:crypto";
+import { mergeOrganizers } from "./organizer.mjs";
 
 /**
  * ID computation + cross-source merge (SPEC §4.1).
@@ -122,6 +123,7 @@ function mergeGroup(group, id) {
     result.lineup = Array.from(new Set([...result.lineup, ...event.lineup]));
     result.tags_type = Array.from(new Set([...result.tags_type, ...event.tags_type]));
     result.tags_origin = Array.from(new Set([...result.tags_origin, ...event.tags_origin]));
+    result.organizers = mergeOrganizers(result.organizers, event.organizers);
     if (event.price_min != null && (result.price_min == null || event.price_min < result.price_min)) {
       result.price_min = event.price_min;
     }

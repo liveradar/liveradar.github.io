@@ -1,4 +1,5 @@
 import { computeId } from "./dedup.mjs";
+import { mergeOrganizers } from "./organizer.mjs";
 import { taiwanTodayDateStr } from "./normalize.mjs";
 
 /**
@@ -91,6 +92,7 @@ export function groupRuns(events, todayStr = taiwanTodayDateStr()) {
       date: first.date,
       time: first.time,
       date_end: last.date,
+      organizers: mergeOrganizers(...sorted.map((e) => e.organizers)),
       status,
       on_sale_at,
       price_min: prices.length > 0 ? Math.min(...prices) : null,
