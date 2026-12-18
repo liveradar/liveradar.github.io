@@ -3942,3 +3942,59 @@
 - canonical: KOLOR
   aliases: []
   tags_origin_default: 亞洲其他
+# 2026-12-18 排程查證（WebSearch 對照票券頁標題與外部來源）：
+# HANABIE.（WebSearch：官方網站 hanabie.jp、官方 X；東京女子樂團；票券標題「HANABIE. ASIA TOUR 2027 – TAIPEI」）→ 日本；
+# 水曜日のカンパネラ（WebSearch：官方網站 g.wed-camp.com、Real Sound/Billboard JAPAN 報導；日本音樂團體；票券標題「水曜日のカンパネラ live in Taipei 2027」）→ 日本；
+# SEO EUNKWANG（WebSearch：Sports Kyunghyang、Topstar 報導；BTOB 成員 Seo Eun-kwang 個人演唱會；票券標題「2027 SEO EUNKWANG CONCERT」）→ 韓國；
+# 頑童MJ116（WebSearch：Blow 吹音樂、台新銀行冠名報導；台灣三人組合，台北大巨蛋演唱會；票券標題「頑童MJ116 OGS 台北大巨蛋演唱會」）→ 本地；
+# TAEMIN（WebSearch：bandwagon.asia、Korea JoongAng Daily 報導；SHINee 成員、韓國歌手；票券標題「2026-27 TAEMIN WORLD TOUR〈LiMiNaL〉」）→ 韓國；
+# 鼓童（WebSearch：鼓童官網 kodo.or.jp；日本太鼓表演團體；票券標題「鼓童One Earth Tour 2027：Luminance台灣ツアー」）→ 日本；
+# LATENCY（WebSearch：ctinews、Yahoo、Life 等報導；QWER 吉他導師熙淵領軍的韓國女團；票券標題「2027 LATENCY LIVE [OUR TIME] IN TAIPEI」）→ 韓國；
+# SADOG（WebSearch：StreetVoice、Legacy 頁面；台灣藍調龐克樂團，十四年樂團史，票券標題「SADOG 年度專場－十五歲差不多叛逆期了吧」）→ 本地；
+# underscores（WebSearch：bandwagon.asia 報導；美國 hyperpop 歌手 April Harper Grey，Galleria Asian Chapter 亞洲巡迴；票券標題「underscores 亞洲巡迴．台北首演」對照亞洲巡迴）→ 歐美；
+# 狗才樂團（WebSearch：StreetVoice、Golden Melody 報導；台灣樂團，2019 年成立）→ 本地；
+# 夢迴、浪犬（WebSearch：2026 台灣祭南方大唱複賽入選名單，台灣本土樂團；票券標題「夢迴、浪犬、狗才樂團」）→ 本地；
+# 魔物獵人（WebSearch：多家媒體報導；Capcom 遊戲系列，指揮和田一樹為日本籍，演出長榮交響樂團）→ 日本。⚠ 需 Max 確認：演出者混合（日本指揮＋台灣樂團），依 IP 來源地登記日本；
+# TEMPLE XMAS（票券標題列出 🇩🇪 Kø:lab 與 🇬🇧 NLI，演出者皆為歐洲；WebSearch 未查到此活動的其他資料）→ 歐美。⚠ 需 Max 確認：派對品牌原規則為本地，比照 TEMPLE TAIPEI 的 Max 裁定改歸歐美。
+- canonical: HANABIE.
+  aliases: []
+  tags_origin_default: 日本
+- canonical: 水曜日のカンパネラ
+  aliases: []
+  tags_origin_default: 日本
+- canonical: SEO EUNKWANG
+  aliases: ["Seo Eunkwang"]
+  tags_origin_default: 韓國
+- canonical: 頑童MJ116
+  aliases: []
+  tags_origin_default: 本地
+- canonical: TAEMIN
+  aliases: []
+  tags_origin_default: 韓國
+- canonical: 鼓童
+  aliases: []
+  tags_origin_default: 日本
+- canonical: LATENCY
+  aliases: []
+  tags_origin_default: 韓國
+- canonical: SADOG
+  aliases: []
+  tags_origin_default: 本地
+- canonical: underscores
+  aliases: []
+  tags_origin_default: 歐美
+- canonical: 狗才樂團
+  aliases: ["SoDoesTheDog"]
+  tags_origin_default: 本地
+- canonical: 夢迴
+  aliases: []
+  tags_origin_default: 本地
+- canonical: 浪犬
+  aliases: []
+  tags_origin_default: 本地
+- canonical: 魔物獵人
+  aliases: []
+  tags_origin_default: 日本
+- canonical: TEMPLE XMAS
+  aliases: []
+  tags_origin_default: 歐美
