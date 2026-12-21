@@ -3998,3 +3998,31 @@
 - canonical: TEMPLE XMAS
   aliases: []
   tags_origin_default: 歐美
+# 2026-12-21 排程查證：
+# JILUKA（Wikipedia：日本 visual kei 金屬樂團；Ticket Plus 售票頁 The Wall 2027-05-07，團員 Ricko／Sena／Boogie／Zyean 與 Wikipedia 相符）→ 日本；
+# milet（Wikipedia、萌娘百科、Last.fm：日本東京出身創作歌手）→ 日本；
+# Sponge Cola（Wikipedia、Apple Music：菲律賓 Quezon City 搖滾樂團）→ 亞洲其他；
+# 5566（三立新聞網、TVBS 報導：台灣男子團體）→ 本地；
+# 以下為多位演出者的活動／派對品牌（比照 Jam人派對、台北藍調 週一特演規則）→ 本地：
+# Jazz Jam Session（Riff Bar 售票頁：多位 host 輪流演出的 Jam 派對）；Jazz House & Groove（Riff Bar 跨年夜售票頁：多位台灣爵士演出者）；台北藍調 週四特演（Blue Note Taipei 週四特演系列名稱）。
+- canonical: JILUKA
+  aliases: []
+  tags_origin_default: 日本
+- canonical: milet
+  aliases: []
+  tags_origin_default: 日本
+- canonical: Sponge Cola
+  aliases: []
+  tags_origin_default: 亞洲其他
+- canonical: "5566"
+  aliases: []
+  tags_origin_default: 本地
+- canonical: Jazz Jam Session
+  aliases: []
+  tags_origin_default: 本地
+- canonical: "Jazz House & Groove"
+  aliases: []
+  tags_origin_default: 本地
+- canonical: 台北藍調 週四特演
+  aliases: []
+  tags_origin_default: 本地
