@@ -4033,6 +4033,10 @@
 - canonical: 還我冬天
   aliases: []
   tags_origin_default: 本地
+# 2026-12-21 Max 指定：Roy & Jimmy 二重奏以 Roy Patterson（加拿大）為主，歸歐美。
+- canonical: Roy & Jimmy
+  aliases: []
+  tags_origin_default: 歐美
 # 2026-12-21 Max 指定：FUN-FARE（日本）；Dazzee（本地）。
 - canonical: FUN-FARE
   aliases: []
