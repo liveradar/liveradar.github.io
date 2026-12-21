@@ -4026,3 +4026,17 @@
 - canonical: 台北藍調 週四特演
   aliases: []
   tags_origin_default: 本地
+# 2026-12-21 Max 指定：TMAN XPRESS（南非團體，歸歐美）；還我冬天（本地）。
+- canonical: TMAN XPRESS
+  aliases: []
+  tags_origin_default: 歐美
+- canonical: 還我冬天
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-21 Max 指定：FUN-FARE（日本）；Dazzee（本地）。
+- canonical: FUN-FARE
+  aliases: []
+  tags_origin_default: 日本
+- canonical: Dazzee
+  aliases: []
+  tags_origin_default: 本地

@@ -14196,8 +14196,12 @@
     },
     {
       "title_raw": "還我冬天 GiVE MY WiNTER BACK!",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "還我冬天"
+      ],
+      "lineup": [
+        "還我冬天"
+      ],
       "is_festival": false,
       "venue": "THE WALL LIVE HOUSE",
       "city": "台北",
@@ -14210,7 +14214,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://thewalllivehouse.kktix.cc/events/givemywinterback",
@@ -14222,7 +14228,7 @@
         }
       ],
       "first_seen_at": "2026-12-17T03:21:02.437Z",
-      "updated_at": "2026-12-17T03:21:02.437Z",
+      "updated_at": "2026-12-21T03:12:31.689Z",
       "id": "c80c570034c80379",
       "merged_ids": [
         "c80c570034c80379"
@@ -16401,8 +16407,12 @@
     },
     {
       "title_raw": "【南非神曲製造機 Tman Xpress 獨家登台】TMAN XPRESS TAIWAN DEBUT — LIVE IN TAICHUNG",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "TMAN XPRESS"
+      ],
+      "lineup": [
+        "TMAN XPRESS"
+      ],
       "is_festival": false,
       "venue": "SUPERHOUSE",
       "city": "台中",
@@ -16415,7 +16425,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "歐美"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://superhouseoffcial.kktix.cc/events/df1fdd68",
@@ -16427,7 +16439,7 @@
         }
       ],
       "first_seen_at": "2026-12-21T01:52:51.483Z",
-      "updated_at": "2026-12-21T01:52:51.483Z",
+      "updated_at": "2026-12-21T03:12:31.704Z",
       "id": "65b00a6683d93c74",
       "merged_ids": [
         "65b00a6683d93c74"
@@ -21244,8 +21256,12 @@
     },
     {
       "title_raw": "FUN-FARE Vol.4",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "FUN-FARE"
+      ],
+      "lineup": [
+        "FUN-FARE"
+      ],
       "is_festival": false,
       "venue": "MOONDOG",
       "city": "台北",
@@ -21258,7 +21274,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "日本"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://go.fansi.me/events/690011",
@@ -21270,7 +21288,7 @@
         }
       ],
       "first_seen_at": "2026-12-21T01:46:11.654Z",
-      "updated_at": "2026-12-21T01:46:11.654Z",
+      "updated_at": "2026-12-21T03:13:16.666Z",
       "id": "8b5a0dd3caa79e20",
       "merged_ids": [
         "8b5a0dd3caa79e20"
@@ -24278,8 +24296,12 @@
     },
     {
       "title_raw": "Dazzee《 A Little piece of … 》首場個人創作專場",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Dazzee"
+      ],
+      "lineup": [
+        "Dazzee"
+      ],
       "is_festival": false,
       "venue": "女巫店",
       "city": "台北",
@@ -24292,7 +24314,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://ticketplus.com.tw/activity/ce175b46039398b9b6f4aefba0fb73d8",
@@ -24304,7 +24328,7 @@
         }
       ],
       "first_seen_at": "2026-12-17T03:12:28.698Z",
-      "updated_at": "2026-12-17T03:12:28.698Z",
+      "updated_at": "2026-12-21T03:13:16.667Z",
       "id": "785996ef4521796e",
       "merged_ids": [
         "785996ef4521796e"
