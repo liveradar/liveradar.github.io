@@ -4044,3 +4044,31 @@
 - canonical: Dazzee
   aliases: []
   tags_origin_default: 本地
+# 2026-12-22 排程查證：Centimillimental 為 Sony Music Japan 旗下日本樂團（artist 頁 sonymusic.co.jp），本場為 Zepp Asia Tour 2027 台北站
+- canonical: Centimillimental
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-22 排程查證：HACHI 為 RK Music 旗下日本歌手（hachi-official.jp），本場為 5th ONE-MAN Live Tour「NOCTILICA」台北場
+- canonical: HACHI
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-22 排程查證：Chilli Beans. 為日本樂團（natalie.mu 新聞、blow.streetvoice.com 報導），本場為 HONESTY 巡演台北最終站
+- canonical: Chilli Beans.
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-22 排程查證：IU 為韓國歌手（en.koreadaily.com、popbee 報導 2027 世界巡演含高雄 2/13-14 場）
+- canonical: IU
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-22 排程查證：徐佳瑩為台灣華語歌手，本場為台北小巨蛋《人為什麼要唱歌》巡迴台北場（life.tw、blow.streetvoice.com 報導），在台灣樂壇成名 → 本地
+- canonical: 徐佳瑩
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-22 排程查證：2027 KOREA HOT TAIPEI 演出者 GOT7 BamBam、MARK、tripleS、WONDER ATTACK 皆為韓國藝人（鏡週刊、Yahoo 新聞報導，寬宏售票），比照「國外品牌拼盤全員同國」例外歸韓國（同 TRIANGLE 系列先例）
+- canonical: KOREA HOT TAIPEI
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-22 排程查證：中央大學畢聯會主辦的校園音樂節品牌（多團演出），音樂節一律本地規則；2027 陣容查無公開資料
+- canonical: 上岸音樂節
+  aliases: ["AshoreMusicFest"]
+  tags_origin_default: 本地

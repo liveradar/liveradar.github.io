@@ -84,6 +84,12 @@
   city: 新北
 - match: "桃園陽光劇場"
   city: 桃園
+# 2026-12-22 排程查證：國立中央大學位於桃園市中壢區（ibon 場地欄位「國立中央大學」，上岸音樂節主辦校）
+- match: "國立中央大學"
+  city: 桃園
+# 2026-12-22 排程查證：FANSI 場次標題明載「Additional Show (Taoyuan)」，場地 EGP Superclub 位於桃園
+- match: "EXTREME GIMIK PINOY SUPER CLUB"
+  city: 桃園
 
 # 2026-09-21：Max 質疑「未知」城市裡有好幾個明明看得出城市，追出兩個根因
 # （見 normalize.mjs 的 cityFromAddress/parseKktixVenue/parseTixcraftVenue 註解：
