@@ -1124,6 +1124,12 @@ const ADDRESS_VENUES = [
 ];
 const VENUE_OVERRIDES = {
   "iNDIEVOX|26_iv0421171": "台北大佳河濱公園", // 國語作業簿 歡樂耶誕城：場地欄位整段是宣傳文字，地點在其中的 #台北大佳河濱公園
+  // 2026-12-22 Max 要求補場館：iNDIEVOX 場地欄位空白，場館取自活動頁「場次」或「場地」文字（page-text 查證）
+  "iNDIEVOX|26_iv0427142": "臺北表演藝術中心 球劇場", // 淺堤 Part 2 台北場：活動頁場地「台北 表演藝術中心球劇場」
+  "iNDIEVOX|27_iv04272a6": "高雄市文化中心至善廳", // 淺堤 Part 2 高雄場：活動頁場地「高雄 文化中心至善廳」
+  "iNDIEVOX|27_iv0430037": "迴響音樂展演空間 SOUND Live House", // Eüreka 台中場：活動頁場地「SOUND迴響音樂展演空間」
+  "iNDIEVOX|27_iv04315d3": "迴響音樂展演空間 SOUND Live House", // The Salitus 台中場：活動頁場地「台中 迴響音樂展演空間」
+  "iNDIEVOX|26_iv0434298": "迴響音樂展演空間 SOUND Live House", // 12.25 您好，我聽一下：活動頁場地「迴響音樂展演空間SOUND Live House」
 };
 const squash = (t) => String(t ?? "").toLowerCase().replace(/[\s\p{P}\p{S}]/gu, "");
 export function cleanVenueRaw(venueRaw, titleRaw, key) {
