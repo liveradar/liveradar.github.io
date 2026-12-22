@@ -1,5 +1,6 @@
 import * as cheerio from "cheerio";
 import { needsStatusCheck, TICKET_TERMINAL_TEXT_RE } from "../sale-signal.mjs";
+import { listingTitleChanged } from "../source-fallback.mjs";
 import { logProgress } from "../progress-log.mjs";
 
 /**
@@ -310,6 +311,7 @@ async function fetchEventDetail(item) {
     raw_id,
     url: item.url,
     title_raw: item.title_raw,
+    source_title: item.title_raw,
     date_raw,
     venue_raw,
     tickets_raw: [],
@@ -372,9 +374,9 @@ export async function fetch(knownRawIds = new Set()) {
       // there's no request to pace) — fetch.mjs reuses its previous
       // normalized data instead (see reuse_previous in runAdapter()).
       const raw_id = item.url.split("/").filter(Boolean).pop();
-      if (knownRawIds.has(raw_id)) {
+      if (knownRawIds.has(raw_id) && !listingTitleChanged(knownRawIds.get?.(raw_id), item.title_raw)) {
         skippedKnown += 1;
-        const stub = { raw_id, url: item.url, title_raw: item.title_raw, source_name: name, reuse_previous: true };
+        const stub = { raw_id, url: item.url, title_raw: item.title_raw, source_title: item.title_raw, source_name: name, reuse_previous: true };
         // 2026-09-24: re-check sale status for known events too (see
         // sale-signal.mjs) — fetchTicketStatusText is one plain GET, no
         // anti-bot wall. Only a terminal text is a positive signal; an empty
@@ -391,6 +393,7 @@ export async function fetch(knownRawIds = new Set()) {
         continue;
       }
 
+      if (knownRawIds.has(raw_id)) logProgress(`indievox: ${raw_id} listing title changed, re-fetching detail: ${item.title_raw}`);
       await sleep(REQUEST_DELAY_MS);
       try {
         results.push(...(await fetchEventDetail(item)));

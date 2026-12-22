@@ -1,5 +1,6 @@
 import { createDecipheriv } from "node:crypto";
 import { needsStatusCheck } from "../sale-signal.mjs";
+import { listingTitleChanged } from "../source-fallback.mjs";
 import { logProgress } from "../progress-log.mjs";
 import { withBrowser, newPage } from "../browser.mjs";
 
@@ -244,10 +245,10 @@ export async function fetch(knownRawIds = new Set()) {
       // (that's the one that used to double Ticket Plus's own fetch time) and
       // let fetch.mjs reuse each session's previous normalized data instead.
       const sessionRawIds = sessions.map((s) => `${eventId}_${s.sessionId}`);
-      if (sessionRawIds.every((rawId) => knownRawIds.has(rawId))) {
+      if (sessionRawIds.every((rawId, i) => knownRawIds.has(rawId) && !listingTitleChanged(knownRawIds.get?.(rawId), sessions[i].name))) {
         skippedEventCount += 1;
-        for (const rawId of sessionRawIds) {
-          const stub = { raw_id: rawId, source_name: name, reuse_previous: true };
+        for (const [i, rawId] of sessionRawIds.entries()) {
+          const stub = { raw_id: rawId, source_name: name, source_title: sessions[i].name, reuse_previous: true };
           if (needsStatusCheck(knownRawIds.get?.(rawId))) {
             await sleep(STATUS_CHECK_DELAY_MS);
             Object.assign(stub, await fetchSessionSaleSignal(rawId));
@@ -296,6 +297,7 @@ export async function fetch(knownRawIds = new Set()) {
           raw_id: `${eventId}_${session.sessionId}`,
           url: `https://ticketplus.com.tw/activity/${eventId}`,
           title_raw: session.name,
+          source_title: session.name,
           // "location / address" mirrors KKTIX's venue_raw shape exactly, so
           // normalize.mjs reuses parseKktixVenue for this source too.
           venue_raw: `${session.location ?? ""} / ${session.address ?? ""}`,

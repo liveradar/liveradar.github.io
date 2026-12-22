@@ -1,4 +1,5 @@
 import { needsStatusCheck, saleStatusFromOffers } from "../sale-signal.mjs";
+import { listingTitleChanged } from "../source-fallback.mjs";
 import { withBrowser, newPage } from "../browser.mjs";
 import { logProgress } from "../progress-log.mjs";
 
@@ -180,6 +181,7 @@ export async function fetch(knownRawIds = new Set()) {
           raw_id: c.url.split("/").filter(Boolean).pop(),
           url: c.url,
           title_raw: c.title,
+          source_title: c.title, // baseline for listingTitleChanged
           date_raw: c.date_raw,
           venue_raw: c.organizer,
           tickets_raw: [],
@@ -192,7 +194,7 @@ export async function fetch(knownRawIds = new Set()) {
       // identical comment — same fetch.mjs-level reuse_previous mechanism).
       const toFetch = [];
       for (const event of events) {
-        if (knownRawIds.has(event.raw_id)) {
+        if (knownRawIds.has(event.raw_id) && !listingTitleChanged(knownRawIds.get?.(event.raw_id), event.title_raw)) {
           event.reuse_previous = true;
         } else {
           toFetch.push(event);
@@ -302,13 +304,15 @@ export async function fetch(knownRawIds = new Set()) {
       // own raw_id is new becomes a fresh event; known ones are reused.
       for (const event of events) {
         if (!event.reuse_previous) continue;
+        const isReusableExtra = (x) =>
+          knownRawIds.has(x.raw_id) && !listingTitleChanged(knownRawIds.get?.(x.raw_id), event.title_raw);
         await sleep(PRICE_REQUEST_DELAY_MS);
         const page = await newPage(browser);
         try {
           await page.goto(event.url, { waitUntil: "domcontentloaded", timeout: PRICE_NAV_TIMEOUT_MS });
           const sessions = await readSessions(page);
           let priceText = "";
-          if (extraSessions(event.raw_id, sessions, todayTW()).some((x) => !knownRawIds.has(x.raw_id))) {
+          if (extraSessions(event.raw_id, sessions, todayTW()).some((x) => !isReusableExtra(x))) {
             await page.waitForSelector(".prose", { timeout: PRICE_NAV_TIMEOUT_MS });
             priceText = await page.$eval(".prose", (el) => el.innerHTML);
           }
@@ -326,8 +330,8 @@ export async function fetch(knownRawIds = new Set()) {
         const found = sessionsById.get(event.raw_id);
         if (!found) continue;
         for (const x of extraSessions(event.raw_id, found.sessions, todayTW())) {
-          if (knownRawIds.has(x.raw_id)) {
-            const stub = { raw_id: x.raw_id, source_name: name, reuse_previous: true };
+          if (knownRawIds.has(x.raw_id) && !listingTitleChanged(knownRawIds.get?.(x.raw_id), event.title_raw)) {
+            const stub = { raw_id: x.raw_id, source_name: name, source_title: event.title_raw, reuse_previous: true };
             if (event.sale_signal !== undefined) stub.sale_signal = event.sale_signal;
             extras.push(stub);
           } else {
@@ -335,6 +339,7 @@ export async function fetch(knownRawIds = new Set()) {
               raw_id: x.raw_id,
               url: event.url,
               title_raw: event.title_raw,
+              source_title: event.title_raw,
               date_raw: x.date_raw,
               venue_raw: x.venue_raw,
               tickets_raw: [],

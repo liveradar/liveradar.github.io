@@ -75,3 +75,19 @@ export function readPrevious(filePath, key) {
     throw new Error(`${filePath} 無法解析（${err.message}）——先用 git 還原這個檔案再重跑，這次不抓取。`);
   }
 }
+
+/**
+ * 2026-12-21 real miss (iNDIEVOX 26_iv042677b): the lineup was swapped (Khaki
+ * out, HOME in) and the listing title changed with it, but a known event is
+ * only ever reused + status-rechecked, so the stored lineup stayed stale. A
+ * known event whose current listing title differs from the one stored on its
+ * source entry (`source_title`, from data/events.json sources[].title_raw)
+ * must be re-fetched. No stored title yet (legacy data) = no baseline, so
+ * reuse; fetch.mjs backfills it from the stub's `source_title`.
+ * Used by iNDIEVOX, tixcraft, FANSI GO and Ticket Plus — the adapters whose
+ * known-event path already has a listing title for free.
+ * @param {{source_title?: string}|undefined} known - knownRawIds.get(raw_id)
+ */
+export function listingTitleChanged(known, listingTitle) {
+  return Boolean(known?.source_title) && known.source_title !== listingTitle;
+}

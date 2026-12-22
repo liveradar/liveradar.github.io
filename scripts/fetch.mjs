@@ -67,7 +67,7 @@ function buildKnownRawIdsBySource(previousEvents) {
       // uses it to skip register_info checks that can't change anything
       // (see needsRegisterCheck in kktix.mjs). Every other adapter only ever
       // calls .has(), which a Map supports the same as the Set this used to be.
-      map.get(source.name).set(source.raw_id, { status: event.status, on_sale_at: event.on_sale_at });
+      map.get(source.name).set(source.raw_id, { status: event.status, on_sale_at: event.on_sale_at, source_title: source.title_raw });
     }
   }
   return map;
@@ -143,10 +143,12 @@ async function runAdapter(adapter, context) {
   // rather than re-running normalize() on the deliberately-incomplete stub.
   const reuseRawIds = new Set();
   const reuseSignals = new Map(); // raw_id -> { sale_signal, on_sale_at } (see sale-signal.mjs)
+  const reuseTitles = new Map(); // raw_id -> listing title, to backfill source.title_raw (see indievox listingTitleChanged)
   const freshRawEvents = [];
   for (const raw of rawEvents) {
     if (raw.reuse_previous) {
       reuseRawIds.add(raw.raw_id);
+      if (raw.source_title) reuseTitles.set(raw.raw_id, raw.source_title);
       if (raw.sale_signal !== undefined) reuseSignals.set(raw.raw_id, raw);
     } else {
       freshRawEvents.push(raw);
@@ -158,6 +160,7 @@ async function runAdapter(adapter, context) {
     // adapter's fresh sale signal (if it checked one) — see sale-signal.mjs.
     let statusChanged = 0;
     for (const event of reused) {
+      for (const s of event.sources) if (!s.title_raw && reuseTitles.has(s.raw_id)) s.title_raw = reuseTitles.get(s.raw_id);
       // 2026-09-25 real bug: a merged card can carry a fresh signal on MORE
       // THAN ONE of its sources this run (e.g. a VIP tier + a plain tier,
       // each their own KKTIX raw_id) — only checking sources[0] meant

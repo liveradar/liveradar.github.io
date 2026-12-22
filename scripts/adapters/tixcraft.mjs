@@ -1,4 +1,5 @@
 import { needsStatusCheck, TICKET_TERMINAL_TEXT_RE } from "../sale-signal.mjs";
+import { listingTitleChanged } from "../source-fallback.mjs";
 import * as cheerio from "cheerio";
 import { logProgress } from "../progress-log.mjs";
 import { withBrowser, newPage } from "../browser.mjs";
@@ -223,7 +224,8 @@ export async function fetch(knownRawIds = new Set()) {
   // events showed up today", which is normally a handful.
   const toFetch = [];
   for (const event of results) {
-    if (knownRawIds.has(event.raw_id)) {
+    event.source_title = event.title_raw; // baseline for listingTitleChanged, stored on sources[].title_raw
+    if (knownRawIds.has(event.raw_id) && !listingTitleChanged(knownRawIds.get?.(event.raw_id), event.title_raw)) {
       event.reuse_previous = true;
     } else {
       toFetch.push(event);

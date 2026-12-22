@@ -1344,7 +1344,7 @@ export function normalize(rawEvent, artistsYml, venuesYml = []) {
       // 主辦單位: structured sources (OPENTIX/KKTIX/KPMC adapters) pass `organizers`; the rest disclose it as free text in the intro.
       organizers: rawEvent.organizers ?? parseOrganizers(rawEvent.price_text_raw ?? ""),
       ticket_url: rawEvent.url,
-      sources: [{ name: rawEvent.source_name, url: rawEvent.url, raw_id: rawEvent.raw_id }],
+      sources: [{ name: rawEvent.source_name, url: rawEvent.url, raw_id: rawEvent.raw_id, ...(rawEvent.source_title ? { title_raw: rawEvent.source_title } : {}) }],
       first_seen_at: new Date().toISOString(),
       updated_at: new Date().toISOString(),
       // Only present for a theater/musical listing — see scripts/runs.mjs's
