@@ -4060,6 +4060,31 @@
 - canonical: IU
   aliases: []
   tags_origin_default: 韓國
+# 2026-12-23 排程查證（WebSearch＋票券頁對照）：
+# 一杯咖啡聽我彈爵士樂（Basilica KKTIX 票券頁 1224jazz，主辦巴西利卡藝文生活工作室，台北大同區；與 2026-12-15 登記的「一杯咖啡聽我們的爵士樂」同一系列）→ 本地；
+# HAVANA NIGHTS（河岸留言 KKTIX 票券頁 270123-0815-b-copy-4；演出為臺灣拉丁重擊大樂團＋舞會，2018 年於台灣成立）→ 本地（派對品牌名登記）；
+# 袁語笙（Viberate：台北出身 R&B 歌手；票券頁為華語、台北灰棚、聚豐娛樂主辦）→ 本地。⚠ 出道資料只查到 Viberate 一個來源，需 Max 確認；
+# Fuck That Shit（FANSI GO 票券頁 590011：演出者 COUNTRY YARD／KUZIRA／FIVE STATE DRIVE／HONEST 皆為日本樂團，廠牌 PIZZA OF DEATH 為日本）→ 日本（品牌系列，同國陣容）；
+# hrtz.wav（Ticket Plus 票券頁 9d33adaf…：韓國新人樂團，Korea JoongAng Daily、allkpop 等報導；由韓國選秀節目出道）→ 韓國；
+# 時代櫻花季（ibon 票券頁 40184：統一超商主辦，高雄夢時代「春日音樂盛典」，台灣、韓國、日本歌手混合）→ 本地（多位音樂人活動規則）。⚠ 需 Max 確認：陣容混合國籍。
+- canonical: 一杯咖啡聽我彈爵士樂
+  aliases: []
+  tags_origin_default: 本地
+- canonical: HAVANA NIGHTS
+  aliases: []
+  tags_origin_default: 本地
+- canonical: 袁語笙
+  aliases: []
+  tags_origin_default: 本地
+- canonical: Fuck That Shit
+  aliases: []
+  tags_origin_default: 日本
+- canonical: hrtz.wav
+  aliases: []
+  tags_origin_default: 韓國
+- canonical: 時代櫻花季
+  aliases: []
+  tags_origin_default: 本地
 # 2026-12-22 排程查證：徐佳瑩為台灣華語歌手，本場為台北小巨蛋《人為什麼要唱歌》巡迴台北場（life.tw、blow.streetvoice.com 報導），在台灣樂壇成名 → 本地
 - canonical: 徐佳瑩
   aliases: []

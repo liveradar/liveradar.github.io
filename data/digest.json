@@ -1,39 +1,43 @@
 {
-  "generated_at": "2026-12-22T02:03:53.097Z",
+  "generated_at": "2026-12-23T01:53:31.001Z",
   "added_ids": [
-    "e4a5165febf53e72",
-    "48436bddb3f75097",
-    "1f9f20392d48e09a",
-    "9eaa9ce51e894e71",
-    "4cba5951cdbf1b92",
-    "5a81cef865f8412a",
-    "b76f1cb2e40932a3",
-    "ff88d2d1efcf7ed2",
-    "f564b6f07776ddcb",
-    "b23f6064364bc1c4",
-    "af89f0a45bb473b8",
-    "5d5ac639fef2a2e7",
-    "685cd8124724d0da",
-    "155a04075aa65207"
+    "1f8d67275f21c542",
+    "6661c6ee0af97efd",
+    "ef79010fa835675b",
+    "7a63bed13672a889",
+    "88afbee4525dcbe3",
+    "f23f44ff2784c9d5",
+    "f3dc2be882f0321e",
+    "cc107137b06862c4",
+    "238ae0b4a10145ac",
+    "2635c07b00454657",
+    "93eb25a8f601ea8f",
+    "aa5e5e164332684d",
+    "c46ca8ad8364debf",
+    "ed0a6087bd30d84d",
+    "0a75712682b6d046",
+    "7b1c5b2bba93f7c9"
   ],
   "updated": [
+    {
+      "id": "293575e51668ba64",
+      "fields": [
+        "status",
+        "price_min",
+        "price_max",
+        "on_sale_at"
+      ]
+    },
+    {
+      "id": "4319a1c20693f014",
+      "fields": [
+        "status"
+      ]
+    },
     {
       "id": "9fee06c446b3f998",
       "fields": [
         "status"
-      ]
-    },
-    {
-      "id": "0df1902759af0fa9",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "ae66d087d64143b0",
-      "fields": [
-        "status",
-        "price_max"
       ]
     },
     {
@@ -43,38 +47,30 @@
       ]
     },
     {
-      "id": "1e448dc5e11e37cf",
+      "id": "9eaa9ce51e894e71",
       "fields": [
         "status",
-        "price_min",
-        "price_max"
+        "price_max",
+        "on_sale_at"
       ]
     },
     {
-      "id": "7ca8c3fd82450093",
+      "id": "5a81cef865f8412a",
       "fields": [
         "status",
         "on_sale_at"
       ]
     },
     {
-      "id": "c463521e625bd3b1",
+      "id": "ff88d2d1efcf7ed2",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "37851aa501552873",
+      "id": "00c78f7ba579b06e",
       "fields": [
-        "status",
-        "on_sale_at"
-      ]
-    },
-    {
-      "id": "188eddef22bec394",
-      "fields": [
-        "status",
-        "on_sale_at"
+        "status"
       ]
     },
     {
