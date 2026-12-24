@@ -37,6 +37,32 @@
 # FINAL FANTASY XIV ORCHESTRA CONCERT（Ticket Plus 售票頁：Square Enix 監修、指揮栗田博文、過去四屆皆在日本舉辦）→ 日本；
 # 無蒔猶伍（iNDIEVOX 售票頁：台北 LIVE WAREHOUSE，主辦冗員無限公司，演出者伍一）→ 本地（台灣售票與主辦，依台灣現場演出判定）；
 # 台北藍調 週一特演（Blue Note Taipei 活動系列名稱，多位演出者的週一特演品牌）→ 本地（系列品牌規則）。
+# 2026-12-24 排程查證：
+# 高野寛（Pia 新聞：2027/3/19 河岸留言初次台灣單獨公演「虹の都へ — 2027 高野寛 Hiroshi Takano Live in Taipei」，日本音樂人）→ 日本；
+# MoritaSaki in the pool（iNDIEVOX 售票頁：「來自日本京都的四人獨立搖滾樂隊」）→ 日本；
+# HANHEE（KKTIX 售票頁：「韓國藝人 HANHEE」，主辦 LIVE ON AGENCY）→ 韓國；
+# 詹雯如（Ticket Plus 售票頁：女巫店台北場，簡介「聽雨聲長大，此刻由景美溪滋養」；台灣獨立創作歌手，信心中等，Max 可再確認）→ 本地；
+# 鄭進一（年代售票頁：高雄流行音樂中心演唱會；多家台灣媒體報導其台灣歌壇出道約 40 年）→ 本地。
+- canonical: 高野寛
+  aliases: ["Hiroshi Takano"]
+  tags_origin_default: 日本
+
+- canonical: MoritaSaki in the pool
+  aliases: []
+  tags_origin_default: 日本
+
+- canonical: HANHEE
+  aliases: []
+  tags_origin_default: 韓國
+
+- canonical: 詹雯如
+  aliases: ["CHAN WENJU"]
+  tags_origin_default: 本地
+
+- canonical: 鄭進一
+  aliases: []
+  tags_origin_default: 本地
+
 - canonical: FISON
   aliases: ["Fabio Moreira"]
   tags_origin_default: 本地
