@@ -16771,8 +16771,12 @@
     },
     {
       "title_raw": "✦阿超achau 2027 忘年會✦",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "阿超achau"
+      ],
+      "lineup": [
+        "阿超achau"
+      ],
       "is_festival": false,
       "venue": "河岸留言西門紅樓展演館",
       "city": "台北",
@@ -16785,7 +16789,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://riversidelivehouse.kktix.cc/events/270116-0815-b-copy-5",
@@ -16797,7 +16803,7 @@
         }
       ],
       "first_seen_at": "2026-12-24T01:53:12.258Z",
-      "updated_at": "2026-12-24T01:53:12.258Z",
+      "updated_at": "2026-12-24T07:26:12.439Z",
       "id": "c6345435700daadb",
       "merged_ids": [
         "c6345435700daadb"
@@ -16847,8 +16853,12 @@
     },
     {
       "title_raw": "【豪經艙】BikaBreezy 2027台北專場",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "BikaBreezy"
+      ],
+      "lineup": [
+        "BikaBreezy"
+      ],
       "is_festival": false,
       "venue": "三重時藝劇場",
       "city": "新北",
@@ -16861,7 +16871,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "亞洲其他"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://spaceport.kktix.cc/events/bikabreezy-a01",
@@ -16873,7 +16885,7 @@
         }
       ],
       "first_seen_at": "2026-12-24T01:53:12.259Z",
-      "updated_at": "2026-12-24T01:53:12.259Z",
+      "updated_at": "2026-12-24T07:26:12.441Z",
       "id": "e7b2fd14e1333b87",
       "merged_ids": [
         "e7b2fd14e1333b87"
@@ -16881,8 +16893,12 @@
     },
     {
       "title_raw": "【經濟艙】BikaBreezy 2027台北專場",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "BikaBreezy"
+      ],
+      "lineup": [
+        "BikaBreezy"
+      ],
       "is_festival": false,
       "venue": "三重時藝劇場",
       "city": "新北",
@@ -16895,7 +16911,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "亞洲其他"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://spaceport.kktix.cc/events/bikabreezy-b01",
@@ -16907,7 +16925,7 @@
         }
       ],
       "first_seen_at": "2026-12-24T01:53:12.259Z",
-      "updated_at": "2026-12-24T01:53:12.259Z",
+      "updated_at": "2026-12-24T07:26:12.441Z",
       "id": "fa7ff980e265f306",
       "merged_ids": [
         "fa7ff980e265f306"
@@ -22104,8 +22122,12 @@
     },
     {
       "title_raw": "【2027 夜夜秀】THE NIGHT NIGHT SHOW",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "2027 夜夜秀"
+      ],
+      "lineup": [
+        "2027 夜夜秀"
+      ],
       "is_festival": false,
       "venue": "壹電視攝影棚",
       "city": "台北",
@@ -22118,7 +22140,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://go.fansi.me/events/210006",
@@ -22131,7 +22155,7 @@
         }
       ],
       "first_seen_at": "2026-12-24T01:46:28.853Z",
-      "updated_at": "2026-12-24T01:46:28.853Z",
+      "updated_at": "2026-12-24T07:26:12.442Z",
       "id": "471e9ed374e1ee93",
       "merged_ids": [
         "471e9ed374e1ee93"
@@ -27856,8 +27880,12 @@
     },
     {
       "title_raw": "2027男中音丁一憲獨唱會",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "丁一憲"
+      ],
+      "lineup": [
+        "丁一憲"
+      ],
       "is_festival": false,
       "venue": "國家兩廳院演奏廳",
       "city": "台北",
@@ -27870,7 +27898,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "韓國"
+      ],
       "is_lottery": false,
       "organizers": [
         "葡萄樹親子樂集"
@@ -27884,7 +27914,7 @@
         }
       ],
       "first_seen_at": "2026-12-24T01:45:05.910Z",
-      "updated_at": "2026-12-24T01:45:05.910Z",
+      "updated_at": "2026-12-24T07:26:12.442Z",
       "id": "091259495e29038b",
       "merged_ids": [
         "091259495e29038b"

@@ -63,6 +63,24 @@
   aliases: []
   tags_origin_default: 本地
 
+# 2026-12-24 Max 裁定：阿超achau → 本地；BikaBreezy 以哈薩克出身 → 亞洲其他；丁一憲 → 韓國（南韓）；
+# 2027 夜夜秀（薩泰爾 × 壹電視節目品牌，喜劇節目）→ 本地（節目品牌規則）。
+- canonical: 阿超achau
+  aliases: []
+  tags_origin_default: 本地
+
+- canonical: BikaBreezy
+  aliases: []
+  tags_origin_default: 亞洲其他
+
+- canonical: 丁一憲
+  aliases: []
+  tags_origin_default: 韓國
+
+- canonical: 2027 夜夜秀
+  aliases: []
+  tags_origin_default: 本地
+
 - canonical: FISON
   aliases: ["Fabio Moreira"]
   tags_origin_default: 本地
