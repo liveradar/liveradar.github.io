@@ -3443,6 +3443,7 @@
 # 有村竜太朗（e+、Ticket Japan 日本售票頁：日本歌手，巡演名「デも/demo」對上票券）→ 日本；
 # 昆蟲白（報導者：1976 年生台北獨立音樂人，甜梅號吉他手；票券頁「昆蟲白—小白＆包子 insecteens」）→ 本地；
 # 蔡依林 JOLIN（凱基銀行 PLEASURE 巡迴票券頁，本人）→ 本地；
+# A-Lin（WebSearch：維基百科 A-Lin 條目、TVBS／NOWnews 報導：黃麗玲，2006 年以《失戀無罪》於台灣出道；本次為新專輯《你》台東火車之旅，票券頁 sonymusickpop.kktix.cc/events/ki8d3fe 標題「A-Lin『你，來』一起去台東火車之旅」）→ 本地；
 # FIFTY FIFTY（Korea Herald 等韓媒：韓國女團，台北粉絲見面會 2027-01-31）→ 韓國；
 # NAM WOO HYUN（韓媒 Khan：韓國歌手，Infinite 成員，10 週年演唱會 Arbor Day VI）→ 韓國；
 # VERIVERY（Soompi、Khan：韓國男團，Jellyfish Entertainment，台北場 2027-01-10）→ 韓國；
@@ -3468,6 +3469,9 @@
   tags_origin_default: 本地
 - canonical: "蔡依林"
   aliases: ["JOLIN"]
+  tags_origin_default: 本地
+- canonical: "A-Lin"
+  aliases: []
   tags_origin_default: 本地
 - canonical: "FIFTY FIFTY"
   aliases: []
