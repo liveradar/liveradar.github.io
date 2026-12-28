@@ -4145,3 +4145,31 @@
 - canonical: 上岸音樂節
   aliases: ["AshoreMusicFest"]
   tags_origin_default: 本地
+# 2026-12-28 排程查證：KOKIA（Ticket Plus 售票頁明寫「日本創作歌手 KOKIA」，1998 於日本出道）→ 日本
+- canonical: KOKIA
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-28 排程查證：Quubi（WebSearch：LiveOne、TuneCore Japan 資料，KiTSUNE WORKS 旗下大阪女子偶像團體，活動以日本為主）；售票頁標題「Quubi Japan Tour」→ 日本
+- canonical: Quubi
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-28 排程查證：yosugala（WebSearch：Last.fm、UtaTen、LiveFans 日本資料，四人女子偶像搖滾團，2022 於東京 Liquidroom 出道）；售票頁為日文、日本時間 → 日本
+- canonical: yosugala
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-28 排程查證：N.TOP（KKTIX 售票頁明寫「韓國新生代男團 N.TOP」，主辦 LIVE ON AGENCY；Korea JoongAng Daily 報導為韓國男團）→ 韓國
+- canonical: N.TOP
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-28 排程查證：AnLi Fan Club（Riff Bar 售票頁：彭安麗、陳子彰、溫珞妤三人台灣爵士三重奏，台北演出）→ 本地
+- canonical: AnLi Fan Club
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-28 排程查證：Paul Zaborac（售票頁「American saxophonist」，WebSearch：All About Jazz 報導其生於 Iowa、定居 Dallas；成名於美國爵士圈）→ 歐美。演出組合含台灣節奏組，但主理人為美國樂手
+- canonical: Paul Zaborac
+  aliases: []
+  tags_origin_default: 歐美
+# 2026-12-28 排程查證：DIVISION（FANSI 售票頁標題「« DIVISION »」，多位演出者拼盤系列品牌；陣容含 Illuvan(KR) 與台灣藝人）→ 多位音樂人拼盤品牌，依規則本地
+- canonical: DIVISION
+  aliases: []
+  tags_origin_default: 本地
