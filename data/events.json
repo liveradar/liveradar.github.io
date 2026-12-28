@@ -19714,8 +19714,12 @@
     },
     {
       "title_raw": "【台北場】Keep Being Kind， Message From ORio",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "ORio"
+      ],
+      "lineup": [
+        "ORio"
+      ],
       "is_festival": false,
       "venue": "",
       "city": "台北",
@@ -19728,7 +19732,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://www.indievox.com/activity/detail/27_iv04346c0",
@@ -19741,7 +19747,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T02:25:18.277Z",
-      "updated_at": "2026-12-28T02:25:18.277Z",
+      "updated_at": "2026-12-28T03:56:09.003Z",
       "id": "9b24cbf0195e5c6d",
       "merged_ids": [
         "9b24cbf0195e5c6d"
@@ -19790,8 +19796,12 @@
     },
     {
       "title_raw": "【高雄場】Keep Being Kind， Message From ORio",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "ORio"
+      ],
+      "lineup": [
+        "ORio"
+      ],
       "is_festival": false,
       "venue": "",
       "city": "高雄",
@@ -19804,7 +19814,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://www.indievox.com/activity/detail/27_iv04347fd",
@@ -19817,7 +19829,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T02:25:18.279Z",
-      "updated_at": "2026-12-28T02:25:18.279Z",
+      "updated_at": "2026-12-28T03:56:09.005Z",
       "id": "17daf1f1a6f0c3a3",
       "merged_ids": [
         "17daf1f1a6f0c3a3"

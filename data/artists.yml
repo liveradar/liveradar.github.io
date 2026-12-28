@@ -4173,3 +4173,7 @@
 - canonical: DIVISION
   aliases: []
   tags_origin_default: 本地
+# 2026-12-28 Max 確認：ORio（iNDIEVOX 售票頁「Keep Being Kind， Message From ORio」不插電小巡迴）→ 本地
+- canonical: ORio
+  aliases: []
+  tags_origin_default: 本地
