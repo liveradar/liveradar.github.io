@@ -4193,3 +4193,12 @@
 - canonical: 超級巨星紅白藝能大賞
   aliases: []
   tags_origin_default: 本地
+# 2026-12-29 Max 確認：超級巨星紅白藝能大賞 → 本地
+# 2026-12-29 Max 提供：Ivoris 為來自澳洲墨爾本的音樂人（FANSI 標題「Ivoris- A Special, Intimate Fan Event」）。澳洲不在五分類內，依「非亞洲」歸歐美，待 Max 確認是否正確
+- canonical: Ivoris
+  aliases: []
+  tags_origin_default: 歐美
+# 2026-12-29 Max 確認：Noise Report → 本地
+- canonical: Noise Report
+  aliases: []
+  tags_origin_default: 本地

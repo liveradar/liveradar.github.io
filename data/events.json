@@ -21907,8 +21907,12 @@
     },
     {
       "title_raw": "Ivoris- A Special, Intimate Fan Event",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Ivoris"
+      ],
+      "lineup": [
+        "Ivoris"
+      ],
       "is_festival": false,
       "venue": "聲色咖啡廳 Sounds Good Cafe",
       "city": "台北",
@@ -21921,7 +21925,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "歐美"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://go.fansi.me/events/150014",
@@ -21934,7 +21940,7 @@
         }
       ],
       "first_seen_at": "2026-12-29T01:47:11.180Z",
-      "updated_at": "2026-12-29T01:47:11.180Z",
+      "updated_at": "2026-12-29T02:10:09.778Z",
       "id": "22d1b1bdd30d54fc",
       "merged_ids": [
         "22d1b1bdd30d54fc"
@@ -22024,8 +22030,12 @@
     },
     {
       "title_raw": "Noise Report",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Noise Report"
+      ],
+      "lineup": [
+        "Noise Report"
+      ],
       "is_festival": false,
       "venue": "野地方 Wild Lab",
       "city": "台北",
@@ -22038,7 +22048,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://go.fansi.me/events/440049",
@@ -22051,7 +22063,7 @@
         }
       ],
       "first_seen_at": "2026-12-29T01:47:11.187Z",
-      "updated_at": "2026-12-29T01:47:11.187Z",
+      "updated_at": "2026-12-29T02:10:09.779Z",
       "id": "9469cc83f4673368",
       "merged_ids": [
         "9469cc83f4673368"
