@@ -4177,3 +4177,19 @@
 - canonical: ORio
   aliases: []
   tags_origin_default: 本地
+# 2026-12-29 排程查證：EXO-KASE（EXO 成員 Kai、Sehun 組成的組合；WebSearch：GMA News、Soompi 報導 2027 SILENT CITY 巡演）；tixcraft 標題「EXO-KASE Fancon Tour - SILENT CITY in TAIPEI」，日期 2/20 與報導一致 → 韓國
+- canonical: EXO-KASE
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-29 排程查證：我是機車少女（WebSearch：Blow 吹音樂、VERSE、立報報導，台灣實驗波普樂團，2018 成軍）；FANSI 標題「我是機車少女 I'mdifficult 《Fighter 巡迴台北前哨站》」對得上專輯《Fighter》 → 本地
+- canonical: 我是機車少女
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-29 排程查證：京英一 Eiichi Kyo（WebSearch：x.com/eiichi_kyo、lit.link/en/eiichikyo，東京出生的日本歌手、雪國主唱；「放心室」為其個人活動系列）；FANSI 標題「京 英一 “放心室” Asia Tour 2027」對得上 → 日本
+- canonical: "京 英一"
+  aliases: []
+  tags_origin_default: 日本
+# 2026-12-29 排程查證：台視《2027超級巨星紅白藝能大賞》為多位演出者的電視節目，依「多位音樂人參與的活動一律本地」規則登記；待 Max 確認是否適用
+- canonical: 超級巨星紅白藝能大賞
+  aliases: []
+  tags_origin_default: 本地
