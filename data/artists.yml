@@ -4210,10 +4210,10 @@
 - canonical: ATLANTIX
   aliases: []
   tags_origin_default: 本地
-# 2026-12-30 排程查證：REDRUM SEASON 紅色蘭姆季（ALTA Taichung 夜店電音派對系列品牌，售票頁 altanightclub.kktix.cc，依「夜店派對品牌名登記本地」規則）；ft. 泰格西（長沙 CSC 說唱歌手）→ 本地，待 Max 確認（若依主講者來源地應為亞洲其他）
+# 2026-12-30 Max 確認：REDRUM SEASON ft. 泰格西（ALTA Taichung 售票頁，主講者泰格西為長沙 CSC 說唱歌手，中國大陸；單人演出）→ 亞洲其他
 - canonical: REDRUM SEASON
   aliases: []
-  tags_origin_default: 本地
+  tags_origin_default: 亞洲其他
 # 2026-12-30 排程查證：玩具夢工廠（FANSI 售票頁 PIPE Live Music，多位演出者「夢遊旅人、玖零、玩具獸人」拼盤系列品牌）→ 本地（多位音樂人活動規則）
 - canonical: 玩具夢工廠
   aliases: []
