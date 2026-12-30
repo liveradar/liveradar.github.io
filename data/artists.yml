@@ -4202,3 +4202,19 @@
 - canonical: Noise Report
   aliases: []
   tags_origin_default: 本地
+# 2026-12-30 排程查證：樋口愛（welcome-music 售票頁自述「日本實力派創作歌手樋口愛（ヒグチアイ）」，〈悪魔の子〉為《進擊的巨人》片尾曲；4gamers 2024 台灣首場個人演出報導）→ 日本
+- canonical: 樋口愛
+  aliases: ["HIGUCHIAI", "ヒグチアイ"]
+  tags_origin_default: 日本
+# 2026-12-30 排程查證：ATLANTIX（KKTIX 售票頁主辦「阿特拉斯帝國股份有限公司」、2/13 嘻哈主題；WebSearch：鏡週刊、TTShow 報導《原子少年》台灣男團「亞特蘭提斯 ΛTLΛNTIX」，嘻哈創作團體）→ 本地
+- canonical: ATLANTIX
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-30 排程查證：REDRUM SEASON 紅色蘭姆季（ALTA Taichung 夜店電音派對系列品牌，售票頁 altanightclub.kktix.cc，依「夜店派對品牌名登記本地」規則）；ft. 泰格西（長沙 CSC 說唱歌手）→ 本地，待 Max 確認（若依主講者來源地應為亞洲其他）
+- canonical: REDRUM SEASON
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-30 排程查證：玩具夢工廠（FANSI 售票頁 PIPE Live Music，多位演出者「夢遊旅人、玖零、玩具獸人」拼盤系列品牌）→ 本地（多位音樂人活動規則）
+- canonical: 玩具夢工廠
+  aliases: []
+  tags_origin_default: 本地
