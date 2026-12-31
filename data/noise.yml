@@ -229,6 +229,8 @@ noise_keywords:
   # real public concerts too, unlike the junk-only accounts above.
   - "羽球大師賽"
   - "全民運動會"
+  # 2026-12-31 排程：KKTIX「[免費報名]主日聚會&豐富愛筵＆手作馬賽克杯墊/富陽生態踏青」— 教會聚會＋手作／踏青活動，非演出（grep events.json 只命中這一筆）
+  - "主日聚會"
 
 classical_keywords:
   # 古典吉他、《古典・當代・跨界》… (title says it)

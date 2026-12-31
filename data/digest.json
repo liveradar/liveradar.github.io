@@ -1,84 +1,87 @@
 {
-  "generated_at": "2026-12-30T01:53:03.386Z",
+  "generated_at": "2026-12-31T01:52:47.970Z",
   "added_ids": [
-    "cc95adbfa2ffbdb4",
-    "cd3bf7235ce39e3c",
-    "2a07d27fb26bd5f4",
-    "129aa87c79fac7c3",
-    "7fda7a0a8a617608",
-    "60c5de49d4005d69",
-    "a28f2ee3461bc988",
-    "0e0e973e023deb29",
-    "5d4875e005f8da16",
-    "94264b12e95d8bdc",
-    "58012246279d7a49"
+    "d8f4ca23aa59d668",
+    "5a77f0022401e1e8",
+    "6e629ac529adf639",
+    "4d688f9c4c08d4e9",
+    "2083c78c5f3f7852",
+    "99cba6325b3f31be",
+    "462acf3d88b4ad04",
+    "62c813251d764e02",
+    "a6ec24f7f824e6ce",
+    "be6c673cd9b5086f",
+    "adb612af95a32479",
+    "a199c10bc345da9c",
+    "514d41351d4fada1",
+    "0d784d4b3210e0fb",
+    "f96945ec7be3f484",
+    "0a1453bd10c64ced",
+    "97ddc0f024b589b1",
+    "40bbbbae1e6683ec",
+    "d02925e4cd335696"
   ],
   "updated": [
     {
-      "id": "ef8011764c24edbe",
+      "id": "8a08e4571cf90f45",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "b5ad021bad661fa2",
-      "fields": [
-        "price_max"
-      ]
-    },
-    {
-      "id": "47fb5b57328e568c",
+      "id": "3fc67b8cb9edb456",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "698c71fa86f0fb96",
+      "id": "129aa87c79fac7c3",
+      "fields": [
+        "price_min"
+      ]
+    },
+    {
+      "id": "61f93bf9ad8809fd",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "f836dea9a74e7afc",
+      "id": "2f01afc04a700393",
       "fields": [
         "status",
         "on_sale_at"
       ]
     },
     {
-      "id": "2f029c8f7b9a757a",
+      "id": "af0c594b64d623f6",
+      "fields": [
+        "price_max"
+      ]
+    },
+    {
+      "id": "094baf21a8905f15",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "4931795f216eb4ff",
+      "id": "1783ef47c05da48c",
       "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "44731eb0f64ba0de",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "67c6dd6a0b8acbd7",
-      "fields": [
-        "status"
-      ]
-    },
-    {
-      "id": "1bdea6f5e41e710e",
-      "fields": [
+        "status",
         "price_min"
       ]
     },
     {
-      "id": "1c0369bc2c419aad",
+      "id": "3bd53d913d3c221b",
       "fields": [
-        "price_max"
+        "status"
+      ]
+    },
+    {
+      "id": "901c79d6a07d8b9e",
+      "fields": [
+        "price_min"
       ]
     }
   ]

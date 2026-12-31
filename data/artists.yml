@@ -4218,3 +4218,19 @@
 - canonical: 玩具夢工廠
   aliases: []
   tags_origin_default: 本地
+# 2026-12-31 排程查證：OMEGA X（WebSearch：concertarchives、technosports 報導「BEYOND」亞巡含首爾場；韓國男團）；KKTIX 票券頁 lingchenpai《2027 OMEGA X SPECIAL CONCERT [IGNITION] IN TAIPEI》團名對得上 → 韓國
+- canonical: OMEGA X
+  aliases: []
+  tags_origin_default: 韓國
+# 2026-12-31 排程查證：Konomi Suzuki（鈴木このみ，WebSearch：anihk、koubo 報導，日本歌手，LISANI! TAIPEI 2026 出演）；Ticket Plus 票券頁《Konomi Suzuki Asia Tour 2027 in Taipei》（Zepp New Taipei）對得上 → 日本
+- canonical: Konomi Suzuki
+  aliases: ["鈴木このみ"]
+  tags_origin_default: 日本
+# 2026-12-31 排程查證：Gabriel Zucker（美國鋼琴家）與 Attila Gyárfás（匈牙利鼓手）、Bam Rodriguez（委內瑞拉／美國貝斯手）組成的三人組（WebSearch：telekomspots、eventbook 列 "Gabriel Zucker (US) & Gyárfás Attila (HU) feat. Bam Rodriguez"，皆為歐洲／美國演出紀錄）；票券頁標題「迷幻聲景：Zucker、Gyárfás、Rodríguez Trio」對得上 → 歐美（Zucker 為該組合主導者，以 Zucker 作 alias）
+- canonical: Gabriel Zucker
+  aliases: ["Zucker"]
+  tags_origin_default: 歐美
+# 2026-12-31 派對／Jam 系列規則：高流（KPMC）爵式 Open Jam 每期多位爵士樂手參與的 jam 系列，同 Jam人派對 → 本地
+- canonical: 爵式Open Jam
+  aliases: []
+  tags_origin_default: 本地
