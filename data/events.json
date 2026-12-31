@@ -28927,8 +28927,14 @@
     },
     {
       "title_raw": "Pure Love & Making Peace: A New Year’s Duo｜林奕銘＆吳彥妮",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Iming Lin",
+        "吳彥妮"
+      ],
+      "lineup": [
+        "Iming Lin",
+        "吳彥妮"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -28939,9 +28945,11 @@
       "price_max": 600,
       "status": "on_sale",
       "tags_type": [
-        "專場"
+        "拼盤"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [
         "爵式 WiJazz Records"
@@ -28955,7 +28963,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T01:42:25.970Z",
-      "updated_at": "2026-12-31T01:42:25.970Z",
+      "updated_at": "2026-12-31T03:24:54.272Z",
       "id": "be6c673cd9b5086f",
       "merged_ids": [
         "be6c673cd9b5086f"
@@ -29005,8 +29013,12 @@
     },
     {
       "title_raw": "5BC三重奏",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "5BC三重奏"
+      ],
+      "lineup": [
+        "5BC三重奏"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -29019,7 +29031,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [
         "爵式 WiJazz Records"
@@ -29033,7 +29047,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T01:42:25.971Z",
-      "updated_at": "2026-12-31T01:42:25.971Z",
+      "updated_at": "2026-12-31T03:24:54.273Z",
       "id": "a199c10bc345da9c",
       "merged_ids": [
         "a199c10bc345da9c"
@@ -29041,8 +29055,12 @@
     },
     {
       "title_raw": "3BC",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "3BC"
+      ],
+      "lineup": [
+        "3BC"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -29055,7 +29073,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [
         "爵式 WiJazz Records"
@@ -29069,7 +29089,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T01:42:25.971Z",
-      "updated_at": "2026-12-31T01:42:25.971Z",
+      "updated_at": "2026-12-31T03:24:54.274Z",
       "id": "514d41351d4fada1",
       "merged_ids": [
         "514d41351d4fada1"
@@ -29077,8 +29097,12 @@
     },
     {
       "title_raw": "李沅諺四重奏",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "李沅諺"
+      ],
+      "lineup": [
+        "李沅諺"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -29091,7 +29115,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [
         "爵式 WiJazz Records"
@@ -29105,7 +29131,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T01:42:25.971Z",
-      "updated_at": "2026-12-31T01:42:25.971Z",
+      "updated_at": "2026-12-31T03:24:54.274Z",
       "id": "0d784d4b3210e0fb",
       "merged_ids": [
         "0d784d4b3210e0fb"
@@ -29113,8 +29139,12 @@
     },
     {
       "title_raw": "3BC feat. YanNi",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "3BC"
+      ],
+      "lineup": [
+        "3BC"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -29127,7 +29157,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [
         "爵式 WiJazz Records"
@@ -29141,7 +29173,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T01:42:25.972Z",
-      "updated_at": "2026-12-31T01:42:25.972Z",
+      "updated_at": "2026-12-31T03:24:54.275Z",
       "id": "f96945ec7be3f484",
       "merged_ids": [
         "f96945ec7be3f484"
@@ -29149,8 +29181,12 @@
     },
     {
       "title_raw": "I’d say “Afro, Jazz & Me”｜VLLEE Quintet",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "VLLEE"
+      ],
+      "lineup": [
+        "VLLEE"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -29163,7 +29199,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "歐美"
+      ],
       "is_lottery": false,
       "organizers": [
         "爵式 WiJazz Records"
@@ -29177,7 +29215,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T01:42:25.972Z",
-      "updated_at": "2026-12-31T01:42:25.972Z",
+      "updated_at": "2026-12-31T03:25:29.784Z",
       "id": "0a1453bd10c64ced",
       "merged_ids": [
         "0a1453bd10c64ced"
@@ -29185,8 +29223,12 @@
     },
     {
       "title_raw": "爵士打工仔的假期｜陳書緯、湯銘鴻、王劭威",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "爵士打工仔的假期"
+      ],
+      "lineup": [
+        "爵士打工仔的假期"
+      ],
       "is_festival": false,
       "venue": "音浪塔 高音塔",
       "city": "高雄",
@@ -29199,7 +29241,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "本地"
+      ],
       "is_lottery": false,
       "organizers": [
         "爵式 WiJazz Records"
@@ -29213,7 +29257,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T01:42:25.973Z",
-      "updated_at": "2026-12-31T01:42:25.973Z",
+      "updated_at": "2026-12-31T03:24:54.275Z",
       "id": "97ddc0f024b589b1",
       "merged_ids": [
         "97ddc0f024b589b1"
@@ -29705,8 +29749,12 @@
     },
     {
       "title_raw": "台北藍調 週三特演 Will Lyle Guitar Trio",
-      "headliners": [],
-      "lineup": [],
+      "headliners": [
+        "Will Lyle"
+      ],
+      "lineup": [
+        "Will Lyle"
+      ],
       "is_festival": false,
       "venue": "Blue Note Taipei 台北藍調",
       "city": "台北",
@@ -29719,7 +29767,9 @@
       "tags_type": [
         "專場"
       ],
-      "tags_origin": [],
+      "tags_origin": [
+        "歐美"
+      ],
       "is_lottery": false,
       "organizers": [],
       "ticket_url": "https://www.bluenotetaipei.com/events/tai-bei-lan-diao-zhou-san-te-yan-21",
@@ -29731,7 +29781,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T01:42:52.166Z",
-      "updated_at": "2026-12-31T01:42:52.166Z",
+      "updated_at": "2026-12-31T03:24:54.276Z",
       "id": "d02925e4cd335696",
       "merged_ids": [
         "d02925e4cd335696"

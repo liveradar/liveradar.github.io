@@ -146,7 +146,7 @@
   tags_origin_default: 本地
 
 - canonical: Iming Lin
-  aliases: []
+  aliases: ["林奕銘"]
   tags_origin_default: 本地
 
 - canonical: Roy Patterson
@@ -4234,3 +4234,31 @@
 - canonical: 爵式Open Jam
   aliases: []
   tags_origin_default: 本地
+# 2026-12-31 Max 提供並自行對照 KPMC 節目頁（音浪塔高音塔，主辦爵式 WiJazz Records）：吳彥妮（台南藝大爵士組畢業，活躍台灣爵士現場）→ 本地
+- canonical: 吳彥妮
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-31 KPMC 節目頁「5BC三重奏」：林宥任（台南人，台大農藝）、吳秉熙（成大土木，南部音樂圈）、胡舜翔（台灣 Drum Off 冠軍）→ 本地
+- canonical: 5BC三重奏
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-31 KPMC 節目頁「3BC」「3BC feat. YanNi」：吳秉熙、黃得睿（台大爵士社）、林加良（輔仁大學）皆台灣樂手；YanNi 為台南藝大爵士組畢業 → 本地
+- canonical: 3BC
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-31 KPMC 節目頁「李沅諺四重奏」：李沅諺（鼓，台灣樂團裝咖人鼓手、東華大學）、李世鈞、譚天、Kafuu Chu（高雄，東華）皆台灣樂手 → 本地
+- canonical: 李沅諺
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-31 KPMC 節目頁「爵士打工仔的假期」：陳書緯（高雄人，Musician Institute）、湯銘鴻（台南藝大）、王劭威（台南藝大，高雄活動）→ 本地
+- canonical: 爵士打工仔的假期
+  aliases: []
+  tags_origin_default: 本地
+# 2026-12-31 Blue Note Taipei 票券頁「台北藍調 週三特演 Will Lyle Guitar Trio」：Will Lyle 介紹為「來自美國加州橘郡，現居紐約與曼谷的貝斯手⊹吉他手」，領軍者 → 歐美（同場樂手紀安、Teemu Mustonen 非領軍者，不影響分類）
+- canonical: Will Lyle
+  aliases: []
+  tags_origin_default: 歐美
+# 2026-12-31 KPMC 節目頁「I'd say “Afro, Jazz & Me”｜VLLEE Quintet」：主唱 VLLEE 薇樂出生於辛巴威、成長於南非（非亞洲），現為台南 WiJazz Singers 成員；Max 2026-12-31 裁定歸歐美
+- canonical: VLLEE
+  aliases: ["薇樂"]
+  tags_origin_default: 歐美
