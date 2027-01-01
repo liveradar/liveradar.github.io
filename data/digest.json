@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-31T01:52:47.970Z",
+  "generated_at": "2027-01-01T03:57:06.054Z",
   "added_ids": [
-    "d8f4ca23aa59d668",
-    "5a77f0022401e1e8",
-    "6e629ac529adf639",
-    "4d688f9c4c08d4e9",
-    "2083c78c5f3f7852",
-    "99cba6325b3f31be",
-    "462acf3d88b4ad04",
-    "62c813251d764e02",
-    "a6ec24f7f824e6ce",
-    "be6c673cd9b5086f",
-    "adb612af95a32479",
-    "a199c10bc345da9c",
-    "514d41351d4fada1",
-    "0d784d4b3210e0fb",
-    "f96945ec7be3f484",
-    "0a1453bd10c64ced",
-    "97ddc0f024b589b1",
-    "40bbbbae1e6683ec",
-    "d02925e4cd335696"
+    "99deef6e54ce2a3d",
+    "c855dd3c57265b6d",
+    "13539243396dcca5",
+    "5de43fbe6a619140",
+    "e27fb4cd768ff7f5",
+    "e424c657c49e2376",
+    "6d450be7234d43d2",
+    "2145d637e8e279c0",
+    "4ea7f74239b97ee9",
+    "2f722777e5444392",
+    "668fa520c7e4283a-20:00",
+    "69db4571e3ef5139",
+    "296b889f5bf49374"
   ],
   "updated": [
-    {
-      "id": "8a08e4571cf90f45",
-      "fields": [
-        "status"
-      ]
-    },
     {
       "id": "3fc67b8cb9edb456",
       "fields": [
@@ -35,22 +23,17 @@
       ]
     },
     {
-      "id": "129aa87c79fac7c3",
-      "fields": [
-        "price_min"
-      ]
-    },
-    {
-      "id": "61f93bf9ad8809fd",
+      "id": "9e672d01d19e8cc8",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "2f01afc04a700393",
+      "id": "a2ae740450fa7744",
       "fields": [
         "status",
-        "on_sale_at"
+        "price_min",
+        "price_max"
       ]
     },
     {
@@ -60,28 +43,22 @@
       ]
     },
     {
-      "id": "094baf21a8905f15",
+      "id": "076da2a68b25b4e7",
       "fields": [
         "status"
       ]
     },
     {
-      "id": "1783ef47c05da48c",
+      "id": "94264b12e95d8bdc",
       "fields": [
         "status",
-        "price_min"
+        "on_sale_at"
       ]
     },
     {
-      "id": "3bd53d913d3c221b",
+      "id": "4682b0a6f7257ee9",
       "fields": [
         "status"
-      ]
-    },
-    {
-      "id": "901c79d6a07d8b9e",
-      "fields": [
-        "price_min"
       ]
     }
   ]

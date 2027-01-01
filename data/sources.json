@@ -2,105 +2,105 @@
   "sources": [
     {
       "name": "KKTIX",
-      "last_success": "2026-12-31T01:52:47.929Z",
+      "last_success": "2027-01-01T03:57:06.014Z",
       "last_error": null,
-      "last_count": 246,
+      "last_count": 224,
       "status": "ok",
       "stats": {
         "register_info": {
-          "jsonld_resolved": 217,
-          "children_resolved": 5,
+          "jsonld_resolved": 196,
+          "children_resolved": 4,
           "table_resolved": 0,
           "checked": 4,
-          "ok_first_try": 3,
-          "ok_on_retry": 0,
-          "failed": 1,
-          "blocked_403": 1,
-          "skipped_known": 35,
-          "skipped_excluded": 34
+          "ok_first_try": 1,
+          "ok_on_retry": 1,
+          "failed": 2,
+          "blocked_403": 3,
+          "skipped_known": 29,
+          "skipped_excluded": 35
         }
       }
     },
     {
       "name": "拓元",
-      "last_success": "2026-12-31T01:46:49.659Z",
+      "last_success": "2027-01-01T02:03:53.638Z",
       "last_error": null,
       "last_count": 93,
       "status": "ok"
     },
     {
       "name": "iNDIEVOX",
-      "last_success": "2026-12-31T01:42:54.341Z",
+      "last_success": "2027-01-01T01:59:00.022Z",
       "last_error": null,
-      "last_count": 46,
+      "last_count": 48,
       "status": "ok"
     },
     {
       "name": "FANSI GO",
-      "last_success": "2026-12-31T01:46:02.584Z",
+      "last_success": "2027-01-01T02:03:54.185Z",
       "last_error": null,
       "last_count": 43,
       "status": "ok"
     },
     {
       "name": "Ticket Plus",
-      "last_success": "2026-12-31T01:44:14.884Z",
+      "last_success": "2027-01-01T02:01:55.913Z",
       "last_error": null,
-      "last_count": 126,
+      "last_count": 125,
       "status": "ok"
     },
     {
       "name": "Billboard Live",
-      "last_success": "2026-12-31T01:42:21.431Z",
+      "last_success": "2027-01-01T01:52:23.556Z",
       "last_error": null,
-      "last_count": 18,
+      "last_count": 6,
       "status": "ok"
     },
     {
       "name": "ibon",
-      "last_success": "2026-12-31T01:42:23.992Z",
+      "last_success": "2027-01-01T01:52:26.359Z",
       "last_error": null,
       "last_count": 24,
       "status": "ok"
     },
     {
       "name": "OPENTIX",
-      "last_success": "2026-12-31T01:44:14.472Z",
+      "last_success": "2027-01-01T02:02:12.851Z",
       "last_error": null,
-      "last_count": 926,
+      "last_count": 938,
       "status": "ok"
     },
     {
       "name": "寬宏",
-      "last_success": "2026-12-31T01:42:22.985Z",
+      "last_success": "2027-01-01T01:52:24.576Z",
       "last_error": null,
       "last_count": 10,
       "status": "ok"
     },
     {
       "name": "年代",
-      "last_success": "2026-12-31T01:42:21.265Z",
+      "last_success": "2027-01-01T01:52:24.370Z",
       "last_error": null,
-      "last_count": 17,
+      "last_count": 18,
       "status": "ok"
     },
     {
       "name": "高雄流行音樂中心",
-      "last_success": "2026-12-31T01:42:25.969Z",
+      "last_success": "2027-01-01T01:52:28.039Z",
       "last_error": null,
       "last_count": 9,
       "status": "ok"
     },
     {
       "name": "Blue Note Taipei",
-      "last_success": "2026-12-31T01:42:52.161Z",
+      "last_success": "2027-01-01T01:59:00.709Z",
       "last_error": null,
-      "last_count": 27,
+      "last_count": 28,
       "status": "ok"
     },
     {
       "name": "manual",
-      "last_success": "2026-12-31T01:42:10.776Z",
+      "last_success": "2027-01-01T01:52:13.770Z",
       "last_error": null,
       "last_count": 0,
       "status": "ok"

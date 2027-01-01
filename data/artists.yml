@@ -4262,3 +4262,7 @@
 - canonical: VLLEE
   aliases: ["薇樂"]
   tags_origin_default: 歐美
+# 2027-01-01 排程查證：Paris death Hilton（KKTIX 售票頁 deaftouch：「Paris death Hilton 是來自東京的雙人樂團」，Deaf Touch Records 主辦，2027 台灣巡迴）→ 日本
+- canonical: Paris death Hilton
+  aliases: []
+  tags_origin_default: 日本
